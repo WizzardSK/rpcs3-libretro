@@ -5779,16 +5779,16 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_STEREO_CHS "立体声"
 #define OPTION_VAL_SURROUND_5_1_CHS "环绕声5.1"
 #define OPTION_VAL_SURROUND_7_1_CHS "7.1 环绕声"
-#define RPCS3_STICK_DEADZONE_LABEL_CHS NULL
-#define RPCS3_STICK_DEADZONE_INFO_0_CHS NULL
+#define RPCS3_STICK_DEADZONE_LABEL_CHS "摇杆抗死区"
+#define RPCS3_STICK_DEADZONE_INFO_0_CHS "摇杆倾斜到多大程度，游戏才判定为移动。在这个范围内，摇杆输出会按摇杆抗死区做缩放，而不是直接截断，轻微漂移的摇杆静置时会保持靠近中心。适用于所有手柄的两个摇杆；RetroArch 自带的模拟摇杆死区优先级高于此项。"
 #define OPTION_VAL_5_CHS NULL
 #define OPTION_VAL_15_CHS NULL
 #define OPTION_VAL_35_CHS NULL
-#define RPCS3_STICK_ANTI_DEADZONE_LABEL_CHS NULL
-#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_CHS NULL
+#define RPCS3_STICK_ANTI_DEADZONE_LABEL_CHS "摇杆抗死区"
+#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_CHS "摇杆越过死区后，信号开始生效的位置。适配 DualShock 3 的游戏本身会忽略小幅倾斜，这是原手柄自带死区；把起始点设在该位置之后，微小摇杆动作也能被识别，方便赛车游戏精细转向。设为 0% 时保留游戏原生死区。摇杆死区为 0% 时，摇杆漂移会导致游戏画面自行移动。"
 #define OPTION_VAL_13_CHS NULL
-#define RPCS3_TRIGGER_THRESHOLD_LABEL_CHS NULL
-#define RPCS3_TRIGGER_THRESHOLD_INFO_0_CHS NULL
+#define RPCS3_TRIGGER_THRESHOLD_LABEL_CHS "扳机键触发阈值"
+#define RPCS3_TRIGGER_THRESHOLD_INFO_0_CHS "L2、R2 需要按到多少行程，游戏才会识别；超过该阈值后，按压程度从无到满线性放大。如果手柄与前端支持扳机行程检测（模拟扳机），游戏会收到对应的压力值，否则 L2、R2 只有按下/未按下两种状态。设为 0% 代表使用扳机全部行程。"
 #define OPTION_VAL_12_CHS NULL
 #define RPCS3_DISK_CACHE_SIZE_LABEL_CHS "磁盘缓存容量上限"
 #define RPCS3_DISK_CACHE_SIZE_INFO_0_CHS "限制游戏在 dev_hdd1 虚拟硬盘上保留的缓存大小（否则缓存会无限制增长）。设定限制后，在加载或关闭游戏时系统会自动删除最久未使用的缓存，直到占用空间符合设定值。“退出时清空”则会在游戏关闭时清除所有缓存（如同 PS3 关机时的行为）。被删除的缓存在游戏下次运行时会重新生成，这可能会导致该游戏下一次启动变慢。"
@@ -5822,10 +5822,10 @@ struct retro_core_options_v2 options_ca = {
 #define RPCS3_ENTER_BUTTON_INFO_0_CHS "用于执行“确认”操作的按键。"
 #define OPTION_VAL_CROSS_CHS "叉号按键 (交叉键/美规)"
 #define OPTION_VAL_CIRCLE_CHS "圆圈按键 (圆圈键/日规)"
-#define RPCS3_USIO_MODE_LABEL_CHS NULL
-#define RPCS3_USIO_MODE_INFO_0_CHS NULL
-#define OPTION_VAL_FIGHTING_CHS NULL
-#define OPTION_VAL_SHOOTER_CHS NULL
+#define RPCS3_USIO_MODE_LABEL_CHS "街机 USIO 模式"
+#define RPCS3_USIO_MODE_INFO_0_CHS "针对南梦宫 System 357/369 街机游戏：设置街机板按键读取方式，两类游戏的读取逻辑不一样。格斗类适用于铁拳、龙珠究极对战等；射击类适用于死亡风暴海盗、黑暗逃脱等用光枪或鼠标瞄准的游戏。射击模式下，RetroArch 的 3、4 端口对应玩家 1、2，也就是 1‑2 端口和 3‑4 端口互换。太鼓达人两种模式都可用。修改后即时生效。"
+#define OPTION_VAL_FIGHTING_CHS "格斗游戏"
+#define OPTION_VAL_SHOOTER_CHS "射击游戏"
 #define RPCS3_SHOW_PPU_COMPILATION_HINT_LABEL_CHS "显示 PPU 编译提示"
 #define RPCS3_SHOW_PPU_COMPILATION_HINT_INFO_0_CHS "在编译 PPU 模块时显示提示信息。"
 #define RPCS3_SHOW_SHADER_COMPILATION_HINT_LABEL_CHS "显示着色器编译提示"
@@ -20821,7 +20821,7 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_NULL_GL NULL
 #define RPCS3_ASPECT_RATIO_LABEL_GL "Relación de aspecto"
 #define RPCS3_ASPECT_RATIO_INFO_0_GL NULL
-#define OPTION_VAL_16_9_GL NULL
+#define OPTION_VAL_16_9_GL "16:9 (predeterminada)"
 #define OPTION_VAL_4_3_GL NULL
 #define RPCS3_FRAME_LIMIT_LABEL_GL NULL
 #define RPCS3_FRAME_LIMIT_INFO_0_GL NULL
@@ -20858,8 +20858,8 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_576P_GL NULL
 #define RPCS3_RESOLUTION_SCALE_LABEL_GL NULL
 #define RPCS3_RESOLUTION_SCALE_INFO_0_GL NULL
-#define OPTION_VAL_25_GL NULL
-#define OPTION_VAL_66_GL NULL
+#define OPTION_VAL_25_GL "25 %"
+#define OPTION_VAL_66_GL "66 %"
 #define OPTION_VAL_100_RPCS3_RESOLUTION_SCALE_GL "100% (Nativo)"
 #define OPTION_VAL_250_GL NULL
 #define OPTION_VAL_400_GL NULL
@@ -20930,7 +20930,7 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_AS_PS3_GL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_GL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_GL NULL
-#define OPTION_VAL_0_GL NULL
+#define OPTION_VAL_0_GL "0 (Predeterminado)"
 #define RPCS3_VBLANK_RATE_LABEL_GL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_GL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_GL NULL
@@ -20954,7 +20954,7 @@ struct retro_core_options_v2 options_ga = {
 #define RPCS3_SHADER_COMPILER_THREADS_INFO_0_GL NULL
 #define RPCS3_PPU_THREADS_LABEL_GL NULL
 #define RPCS3_PPU_THREADS_INFO_0_GL NULL
-#define OPTION_VAL_2_RPCS3_PPU_THREADS_GL NULL
+#define OPTION_VAL_2_RPCS3_PPU_THREADS_GL "2 (Predeterminado)"
 #define RPCS3_MAX_SPURS_THREADS_LABEL_GL NULL
 #define RPCS3_MAX_SPURS_THREADS_INFO_0_GL NULL
 #define RPCS3_MAX_PREEMPT_COUNT_LABEL_GL NULL
@@ -21025,8 +21025,8 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_EMULATOR_GL NULL
 #define RPCS3_MASTER_VOLUME_LABEL_GL "Volume principal"
 #define RPCS3_MASTER_VOLUME_INFO_0_GL NULL
-#define OPTION_VAL_0_RPCS3_MASTER_VOLUME_GL NULL
-#define OPTION_VAL_10_GL NULL
+#define OPTION_VAL_0_RPCS3_MASTER_VOLUME_GL "0 %"
+#define OPTION_VAL_10_GL "10 %"
 #define OPTION_VAL_20_GL NULL
 #define OPTION_VAL_30_RPCS3_MASTER_VOLUME_GL NULL
 #define OPTION_VAL_40_GL NULL
@@ -21041,7 +21041,7 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_SURROUND_7_1_GL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_GL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_GL NULL
-#define OPTION_VAL_5_GL NULL
+#define OPTION_VAL_5_GL "5 %"
 #define OPTION_VAL_15_GL NULL
 #define OPTION_VAL_35_GL NULL
 #define RPCS3_STICK_ANTI_DEADZONE_LABEL_GL NULL
@@ -37389,17 +37389,17 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_STEREO_SK NULL
 #define OPTION_VAL_SURROUND_5_1_SK NULL
 #define OPTION_VAL_SURROUND_7_1_SK NULL
-#define RPCS3_STICK_DEADZONE_LABEL_SK NULL
-#define RPCS3_STICK_DEADZONE_INFO_0_SK NULL
+#define RPCS3_STICK_DEADZONE_LABEL_SK "Mŕtva zóna páčky"
+#define RPCS3_STICK_DEADZONE_INFO_0_SK "Ako ďaleko sa dá páčka nakloniť, kým hra zaznamená pohyb. Vnútri sa výstup páčky namiesto odrezania zmenší na Anti-mŕtvu zónu páčky, takže páčka v pokoji, ktorá trochu driftuje, ostane blízko stredu. Platí pre obe páčky každého ovládača; vlastná Analógová mŕtva zóna RetroArchu sa uplatní pred ňou."
 #define OPTION_VAL_5_SK NULL
 #define OPTION_VAL_15_SK NULL
 #define OPTION_VAL_35_SK NULL
-#define RPCS3_STICK_ANTI_DEADZONE_LABEL_SK NULL
-#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_SK NULL
-#define OPTION_VAL_13_SK NULL
-#define RPCS3_TRIGGER_THRESHOLD_LABEL_SK NULL
-#define RPCS3_TRIGGER_THRESHOLD_INFO_0_SK NULL
-#define OPTION_VAL_12_SK NULL
+#define RPCS3_STICK_ANTI_DEADZONE_LABEL_SK "Anti-mŕtva zóna páčky"
+#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_SK "Kde začína výstup páčky, keď ju nakloníš za Mŕtvu zónu páčky. Hry pre DualShock 3 samy ignorujú malý náklon, mŕtvu zónu ovládača, pre ktorý vznikli; začiatok za ňou spôsobí, že sa počíta aj najmenší náklon, pre jemnejšie zatáčanie v pretekárskych hrách. 0 % ponechá vlastnú mŕtvu zónu hry. Pri Mŕtvej zóne páčky 0 % sa pri driftujúcej páčke hra pohybuje."
+#define OPTION_VAL_13_SK "13 %"
+#define RPCS3_TRIGGER_THRESHOLD_LABEL_SK "Prah spúští"
+#define RPCS3_TRIGGER_THRESHOLD_INFO_0_SK "Ako ďaleko treba stlačiť L2 a R2, kým ich hra zaznamená; za ním sa stlačenie škáluje od nuly po plné. S ovládačom a frontendom, ktoré hlásia, ako ďaleko je spúšť stlačená (analógové spúšte), to hra dostane ako tlak tlačidla, inak L2 a R2 ostanú buď úplne stlačené, alebo vôbec. 0 % dá celý zdvih spúšte."
+#define OPTION_VAL_12_SK "12 %"
 #define RPCS3_DISK_CACHE_SIZE_LABEL_SK "Veľkosť diskovej vyrovnávacej pamäte"
 #define RPCS3_DISK_CACHE_SIZE_INFO_0_SK "Obmedzí vyrovnávaciu pamäť, ktorú si hry ukladajú na dev_hdd1 a ktorá inak len rastie. Pri zvolenej veľkosti sa pri načítaní alebo zatvorení hry mažú vyrovnávacie pamäte hier, ktoré sa najdlhšie nepoužili, kým sa zvyšok nezmestí. Vymazať pri ukončení zmaže všetko pri zatvorení hry, tak ako PS3 pri vypnutí. Zmazanú vyrovnávaciu pamäť si hra vytvorí znova, čo môže jej ďalšie spustenie spomaliť."
 #define OPTION_VAL_UNLIMITED_SK "Neobmedzené"
@@ -45904,7 +45904,7 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_144_VN NULL
 #define OPTION_VAL_240_VN NULL
 #define RPCS3_ANISOTROPIC_FILTER_LABEL_VN "Lọc dị hướng"
-#define RPCS3_ANISOTROPIC_FILTER_INFO_0_VN "Chất lượng lọc kết cấu."
+#define RPCS3_ANISOTROPIC_FILTER_INFO_0_VN "Chất lượng lọc họa tiết."
 #define OPTION_VAL_2_VN NULL
 #define OPTION_VAL_4_VN NULL
 #define OPTION_VAL_8_VN NULL
@@ -45970,8 +45970,8 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_5_4_VN NULL
 #define RPCS3_MULTITHREADED_RSX_LABEL_VN "RSX đa luồng"
 #define RPCS3_MULTITHREADED_RSX_INFO_0_VN "Chuyển một phần tác vụ RSX sang luồng thứ hai. Mặc định tắt, giống như trong RPCS3; có thể cải thiện hiệu năng trên CPU có ít trình giả lập nhưng tốc độ cao, bao gồm cả điện thoại."
-#define RPCS3_ASYNC_TEXTURE_STREAMING_LABEL_VN "Truyền tải kết cấu không đồng bộ"
-#define RPCS3_ASYNC_TEXTURE_STREAMING_INFO_0_VN "Bật truyền kết cấu bất đồng bộ."
+#define RPCS3_ASYNC_TEXTURE_STREAMING_LABEL_VN "Truyền tải họa tiết không đồng bộ"
+#define RPCS3_ASYNC_TEXTURE_STREAMING_INFO_0_VN "Bật truyền họa tiết bất đồng bộ."
 #define RPCS3_HOST_GPU_LABELS_LABEL_VN "Cho phép GPU máy chủ gắn nhãn"
 #define RPCS3_HOST_GPU_LABELS_INFO_0_VN "Cho phép GPU của máy chủ tự báo hiệu các nhãn RSX thay vì để CPU phải chờ chúng. Nhanh hơn trong một số trò chơi nhưng có thể không ổn định ở những trò chơi khác."
 #define RPCS3_DISABLE_BLIT_UPSCALING_LABEL_VN "Tắt nâng độ phân giải bằng bộ máy Blit"
@@ -46052,13 +46052,13 @@ struct retro_core_options_v2 options_val = {
 #define RPCS3_DISABLE_HW_BLENDING_LABEL_VN "Tắt hòa trộn bằng phần cứng"
 #define RPCS3_DISABLE_HW_BLENDING_INFO_0_VN "Buộc sử dụng hòa trộn có thể lập trình trên các bộ Dựng hình hỗ trợ tính năng này, tương tự như thẻ Gỡ lỗi của RPCS3. Chỉ dùng để gỡ lỗi."
 #define RPCS3_DISABLE_HW_COLORSPACE_LABEL_VN "Tắt ánh xạ lại không gian màu bằng phần cứng"
-#define RPCS3_DISABLE_HW_COLORSPACE_INFO_0_VN "Ánh xạ lại không gian màu của kết cấu bằng bộ tạo bóng thay vì bằng phần cứng GPU. Dùng để gỡ lỗi."
+#define RPCS3_DISABLE_HW_COLORSPACE_INFO_0_VN "Ánh xạ lại không gian màu của họa tiết bằng bộ tạo bóng thay vì bằng phần cứng GPU. Dùng để gỡ lỗi."
 #define RPCS3_DISABLE_ZCULL_QUERIES_LABEL_VN "Tắt truy vấn che khuất ZCull"
 #define RPCS3_DISABLE_ZCULL_QUERIES_INFO_0_VN "Xem các truy vấn che khuất như đã vượt qua mà không thực hiện chúng. Nhanh hơn; làm hỏng các trò chơi phụ thuộc vào chúng (lóe sáng kính, khả năng hiển thị)."
 #define RPCS3_CPU_BLIT_LABEL_VN "Buộc mô phỏng sao chép dữ liệu bằng CPU"
 #define RPCS3_CPU_BLIT_INFO_0_VN "Ép mô phỏng xử lý Blit bằng CPU cho một số hiệu ứng nhất định."
-#define RPCS3_GPU_TEXTURE_SCALING_LABEL_VN "Buộc mở rộng kết cấu bằng GPU"
-#define RPCS3_GPU_TEXTURE_SCALING_INFO_0_VN "Mở rộng kết cấu bằng GPU thay vì CPU. Dùng để gỡ lỗi; có thể khiến game bị lỗi."
+#define RPCS3_GPU_TEXTURE_SCALING_LABEL_VN "Buộc mở rộng họa tiết bằng GPU"
+#define RPCS3_GPU_TEXTURE_SCALING_INFO_0_VN "Mở rộng họa tiết bằng GPU thay vì CPU. Dùng để gỡ lỗi; có thể khiến game bị lỗi."
 #define RPCS3_SPU_EVENTS_BUSY_LOOP_LABEL_VN "Bật vòng lặp chờ sự kiện SPU"
 #define RPCS3_SPU_EVENTS_BUSY_LOOP_INFO_0_VN "Cho các luồng SPU liên tục kiểm tra trong khi chờ sự kiện thay vì chuyển sang trạng thái ngủ. Có thể giúp một số trò chơi hoạt động tốt hơn, nhưng sẽ tốn thêm thời gian CPU."
 #define RPCS3_HOOK_STATIC_FUNCS_LABEL_VN "Hook các hàm tĩnh"
