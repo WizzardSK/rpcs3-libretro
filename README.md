@@ -43,6 +43,12 @@ cmake --build build --target rpcs3_libretro
 
 LLVM is needed for the PPU/SPU recompilers (`-DLLVM_DIR=...`, or `-DSTATIC_LINK_LLVM=OFF` with a shared `libLLVM` next to the core).
 
+## Updating from upstream
+
+Upstream is [RPCS3](https://github.com/RPCS3/rpcs3), branch `master`. Upstream is merged in full, not commit by commit, when it has something worth taking (a release, compatibility fixes), and not on a schedule. Each merge is built on a test branch and tested before it reaches the `libretro` branch, as an upstream change can break the libretro side of the core even when it builds.
+
+After a merge, `rpcs3/libretro/upstream.version` names the upstream build merged, which is the version the core reports, and `rpcs3/libretro/config_database.dat` is updated with it in the same change; then a new release is built. The paths in `.upstream-excluded` (the standalone's parts) were deleted on purpose and stay deleted. Right after merging, run `git rm -r -q --ignore-unmatch --pathspec-from-file=.upstream-excluded`, and never resolve a conflict on one of those paths by restoring the file.
+
 ## License
 
 Most files are licensed under the terms of the GNU GPL-2.0-only license; see the LICENSE file for details. Some files may be licensed differently; check the appropriate file headers.
