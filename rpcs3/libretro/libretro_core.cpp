@@ -198,6 +198,9 @@ static bool core_initialized = false;
 static bool game_loaded = false;
 static bool pending_game_boot = false;
 static std::string game_path;
+// The content as the frontend named it, before game_path becomes its EBOOT
+// or folder: its name picks the game's own USB devices (do_boot_game)
+static std::string s_content_path;
 // The disc image a game was loaded from, empty for anything else: a reset
 // mounts it again, as the emulator's stop drops it (Emulator::Kill).
 static std::string s_iso_path;
@@ -2773,6 +2776,7 @@ bool retro_load_game(const struct retro_game_info* game)
     }
 
     game_path = game->path;
+    s_content_path = game->path;
 
     // A PKG is installed, not started, as standalone RPCS3 does: the core says
     // where it went and has RetroArch close the content again (retro_run). The
@@ -3099,7 +3103,7 @@ static bool do_boot_game()
     g_cfg_vfs_usb_override.clear();
     {
         const std::string dir = fs::get_config_dir(true) + "vfs/";
-        for (const std::string& name : {content_name(game->path), game_serial(game_path)})
+        for (const std::string& name : {content_name(s_content_path), game_serial(game_path)})
         {
             if (!name.empty() && fs::is_file(dir + name + ".yml"))
             {
