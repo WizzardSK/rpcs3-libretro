@@ -2,6 +2,10 @@
 
 What changed in the libretro core of this fork, newest first. Changes that come with a merge of upstream RPCS3 are in upstream's own history; a merge is noted here with the upstream build it brought in.
 
+## December 2026
+
+- USB devices per game: `system/rpcs3/config/vfs/<name>.yml`, in the format of `vfs.yml`, replaces `vfs.yml`'s `/dev_usb***/` entries (path, serial, VID, PID) for that game only, so each arcade game gets its own dongle (rockohoward, issue #13). `<name>` is the content file's name without its extension, or for a game folder the folder's name (above `PS3_GAME` and `USRDIR`); a file named by the Title ID is used when there is none by name. The arcade games all share the Title ID SCEEXE000, so for them the name is what tells them apart.
+
 ## November 2026
 
 - The PS3 controller's Sixaxis works: a pad with a motion sensor, which the frontend reports through libretro's sensor interface, tilts and turns the DualShock 3 as standalone RPCS3 does for a DualSense. A pad without one leaves the Sixaxis at rest, as before. The sensors were read but never reached the game, and only when the frontend said at start that port 1 had them. Not tried with a real pad yet.

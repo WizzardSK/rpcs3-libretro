@@ -584,6 +584,7 @@ static float s_display_aspect = 16.0f / 9.0f;
 extern const unsigned char g_libretro_vblank_unlock[];
 extern const std::size_t g_libretro_vblank_unlock_size;
 static std::string game_serial(const std::string& path);
+static std::string_view path_leaf(std::string_view path);
 
 // The frames a second the core shows, when not the VBlank Frequency: 60 for a
 // 30 fps game of the list, whose VBlank runs at 120. 0: the VBlank Frequency.
@@ -1620,6 +1621,34 @@ static void publish_core_options(retro_environment_t cb)
 
 // The serial of the game in a folder (a disc dump's root or PS3_GAME, an HDD
 // game's folder) or of the EBOOT.BIN in it, from its PARAM.SFO
+// The game's name for its own files: the content file's name, or for a
+// game folder (EBOOT.BIN, PARAM.SFO, PS3_DISC.SFB or the folder itself) the
+// folder's, above PS3_GAME and USRDIR. The arcade games all have the Title ID
+// SCEEXE000, so a file per Title ID can't tell them apart (issue #13).
+static std::string content_name(std::string path)
+{
+    while (path.size() > 1 && (path.back() == '/' || path.back() == '\\'))
+        path.pop_back();
+    std::string leaf{path_leaf(path)};
+    const std::string low = fmt::to_lower(leaf);
+    if (fs::is_dir(path) || low == "eboot.bin" || low == "param.sfo" ||
+        low == "ps3_disc.sfb")
+    {
+        std::string dir = fs::is_dir(path) ? path : fs::get_parent_dir(path);
+        while (!dir.empty())
+        {
+            const std::string name = fmt::to_lower(path_leaf(dir));
+            if (name != "usrdir" && name != "ps3_game")
+                break;
+            dir = fs::get_parent_dir(dir);
+        }
+        return std::string(path_leaf(dir));
+    }
+    if (const usz dot = leaf.find_last_of('.'); dot != umax && dot > 0)
+        leaf.resize(dot);
+    return leaf;
+}
+
 static std::string game_serial(const std::string& path)
 {
     std::string dir = fs::is_dir(path) ? path : fs::get_parent_dir(path);
@@ -3063,6 +3092,24 @@ static bool do_boot_game()
         }
     }
 #endif
+
+    // USB devices of this game: config/vfs/<content name>.yml, else
+    // config/vfs/<Title ID>.yml, whose /dev_usb***/ entries replace vfs.yml's
+    // (the arcade games' dongles, issue #13)
+    g_cfg_vfs_usb_override.clear();
+    {
+        const std::string dir = fs::get_config_dir(true) + "vfs/";
+        for (const std::string& name : {content_name(game->path), game_serial(game_path)})
+        {
+            if (!name.empty() && fs::is_file(dir + name + ".yml"))
+            {
+                g_cfg_vfs_usb_override = dir + name + ".yml";
+                if (log_cb)
+                    log_cb(RETRO_LOG_INFO, "RPCS3: USB devices from %s\n", g_cfg_vfs_usb_override.c_str());
+                break;
+            }
+        }
+    }
 
     game_boot_result result = game_boot_result::generic_error;
     try

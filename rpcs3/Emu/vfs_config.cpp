@@ -97,6 +97,8 @@ cfg::device_info cfg_vfs::get_device_info(const cfg::device_entry& _cfg, std::st
 	return {};
 }
 
+std::string g_cfg_vfs_usb_override;
+
 void cfg_vfs::load()
 {
 	const std::string path = cfg_vfs::get_path();
@@ -110,6 +112,29 @@ void cfg_vfs::load()
 	{
 		vfs_log.notice("VFS config missing. Using default settings. Path: %s", path);
 		from_default();
+	}
+
+	if (!g_cfg_vfs_usb_override.empty())
+	{
+		if (fs::file usb_file{g_cfg_vfs_usb_override, fs::read})
+		{
+			cfg_vfs usb;
+			const std::string text = usb_file.to_string();
+			if (text.find("/dev_usb") == umax)
+			{
+				vfs_log.error("No /dev_usb***/ entries in %s", g_cfg_vfs_usb_override);
+			}
+			else if (usb.from_string(text))
+			{
+				vfs_log.notice("USB devices from %s", g_cfg_vfs_usb_override);
+				auto map = usb.dev_usb.get_map();
+				dev_usb.set_map(std::move(map));
+			}
+			else
+			{
+				vfs_log.error("Could not read the USB devices in %s", g_cfg_vfs_usb_override);
+			}
+		}
 	}
 }
 

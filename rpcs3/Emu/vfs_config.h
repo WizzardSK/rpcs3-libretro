@@ -47,3 +47,7 @@ private:
 };
 
 extern cfg_vfs g_cfg_vfs;
+
+// A file whose /dev_usb***/ entries replace vfs.yml's when cfg_vfs::load()
+// reads it (the libretro core: one per game); empty: none
+extern std::string g_cfg_vfs_usb_override;
