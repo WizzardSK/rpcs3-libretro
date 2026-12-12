@@ -4400,56 +4400,56 @@ struct retro_core_options_v2 options_bg = {
 /* RETRO_LANGUAGE_CA */
 
 #define CATEGORY_CPU_LABEL_CA "CPU760%"
-#define CATEGORY_CPU_INFO_0_CA NULL
+#define CATEGORY_CPU_INFO_0_CA "Decodificadors PPU i SPU, precisió i opcions d'emulació per CPU."
 #define CATEGORY_GPU_LABEL_CA NULL
-#define CATEGORY_GPU_INFO_0_CA NULL
+#define CATEGORY_GPU_INFO_0_CA "Opcions de motor de renderització, resolució, shaders i precisió gràfica."
 #define CATEGORY_THREADS_LABEL_CA "Programació"
 #define CATEGORY_THREADS_INFO_0_CA NULL
 #define CATEGORY_NETWORK_LABEL_CA "Xarxa"
 #define CATEGORY_NETWORK_INFO_0_CA "Opcions de xarxa, PSN i RPCN."
 #define CATEGORY_DEBUG_LABEL_CA "Depurador"
-#define CATEGORY_DEBUG_INFO_0_CA NULL
+#define CATEGORY_DEBUG_INFO_0_CA "Opcions de la pestanya «Debug» de RPCS3: per diagnosticar problemes; rarament per jugar."
 #define CATEGORY_CORE_LABEL_CA "Nucli"
-#define CATEGORY_CORE_INFO_0_CA NULL
+#define CATEGORY_CORE_INFO_0_CA "Idioma, regió, superposició, ritme de fotogrames, volum i altres opcions del nucli en si."
 #define RPCS3_PPU_DECODER_LABEL_CA "Descodificador de PPU"
-#define RPCS3_PPU_DECODER_INFO_0_CA NULL
+#define RPCS3_PPU_DECODER_INFO_0_CA "Descodificador de la PPU (CPU principal). El recompilador LLVM és el més ràpid."
 #define OPTION_VAL_LLVM_CA "Recompilador (LLVM)"
 #define OPTION_VAL_INTERPRETER_CA "Intèrpret (estàtic)"
 #define RPCS3_SPU_DECODER_LABEL_CA "Descodificador de SPU"
-#define RPCS3_SPU_DECODER_INFO_0_CA NULL
+#define RPCS3_SPU_DECODER_INFO_0_CA "Descodificador SPU (coprocessador). El recompilador LLVM és el més ràpid."
 #define OPTION_VAL_ASMJIT_CA "Recompilador (ASMJIT)"
 #define OPTION_VAL_DYNAMIC_CA "Intèrpret (dinàmic)"
 #define RPCS3_SPU_XFLOAT_ACCURACY_LABEL_CA "Precisió de XFloats de la SPU"
-#define RPCS3_SPU_XFLOAT_ACCURACY_INFO_0_CA NULL
+#define RPCS3_SPU_XFLOAT_ACCURACY_INFO_0_CA "Nivell de precisió de coma flotant de l'SPU."
 #define OPTION_VAL_ACCURATE_CA "Precís"
 #define OPTION_VAL_APPROXIMATE_CA "Aproximat"
 #define OPTION_VAL_RELAXED_CA "Relaxat"
 #define OPTION_VAL_INACCURATE_CA "Imprecís"
 #define RPCS3_SPU_BLOCK_SIZE_LABEL_CA "Mida del bloc de la SPU"
-#define RPCS3_SPU_BLOCK_SIZE_INFO_0_CA NULL
+#define RPCS3_SPU_BLOCK_SIZE_INFO_0_CA "Mida del bloc del recompilador SPU. Utilitzar Mega/Giga pot millorar el rendiment."
 #define OPTION_VAL_SAFE_CA "Segur"
 #define OPTION_VAL_MEGA_CA NULL
 #define OPTION_VAL_GIGA_CA NULL
 #define RPCS3_ACCURATE_RSX_RESERVATION_LABEL_CA "Accés de reserva del RSX precís"
-#define RPCS3_ACCURATE_RSX_RESERVATION_INFO_0_CA NULL
+#define RPCS3_ACCURATE_RSX_RESERVATION_INFO_0_CA "Sincronitza els accessos a la memòria de l'RSX amb les reserves dels fils de la CPU. Necessari per a alguns jocs; més lent."
 #define RPCS3_SPU_ACCURATE_DMA_LABEL_CA "DMA de la SPU precís"
-#define RPCS3_SPU_ACCURATE_DMA_INFO_0_CA NULL
+#define RPCS3_SPU_ACCURATE_DMA_INFO_0_CA "Processa amb precisió les operacions DMA de l'SPU, tal com es fa a RPCS3. Corregeix alguns jocs, a costa d'una pèrdua considerable de velocitat."
 #define RPCS3_SPU_ACCURATE_RESERVATIONS_LABEL_CA "Reserves SPU precís"
 #define RPCS3_SPU_ACCURATE_RESERVATIONS_INFO_0_CA NULL
 #define RPCS3_DEBUG_CONSOLE_MODE_LABEL_CA "Mode de la consola de la depuració"
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CA NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CA "Retardar comenades MFC estranys"
-#define RPCS3_MFC_DELAY_COMMAND_INFO_0_CA NULL
+#define RPCS3_MFC_DELAY_COMMAND_INFO_0_CA "Retarda cada segona ordre MFC (SPU DMA), tal com es fa a RPCS3. Només per als pocs jocs que ho necessiten."
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CA "Deshabilita l'optimització de SPU GETLLAR Spin"
-#define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CA NULL
+#define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CA "Desactiveu la detecció de bucles d'espera activa (busy-wait loops) de l'SPU a GETLLAR. Alguns jocs requereixen que estigui desactivada."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CA "Emula la velocitat real de lectura del disc dur"
-#define RPCS3_EMULATE_HDD_SPEED_INFO_0_CA NULL
+#define RPCS3_EMULATE_HDD_SPEED_INFO_0_CA "Llegeix del disc dur emulat a la mateixa velocitat que el de la PS3, per a aquells jocs que fallen si la càrrega és instantània."
 #define RPCS3_EMULATE_BDVD_SPEED_LABEL_CA "Emula la velocitat real de lectura del lector Bluray"
 #define RPCS3_EMULATE_BDVD_SPEED_INFO_0_CA NULL
 #define RPCS3_PPU_RESERVATION_PRIORITY_LABEL_CA "Prioritat de reserva de PPU"
-#define RPCS3_PPU_RESERVATION_PRIORITY_INFO_0_CA NULL
+#define RPCS3_PPU_RESERVATION_PRIORITY_INFO_0_CA "Dóna prioritat a les reserves de PPU sobre les SPU, com a RPCS3. Pot ajudar els jocs que s'aturan."
 #define RPCS3_LLVM_PRECOMPILATION_LABEL_CA "Precompilació PPU/SPU de LLVM"
-#define RPCS3_LLVM_PRECOMPILATION_INFO_0_CA NULL
+#define RPCS3_LLVM_PRECOMPILATION_INFO_0_CA "Precompila els mòduls PPU durant l'arrencada per accelerar les càrregues posteriors."
 #define RPCS3_SLEEP_TIMERS_ACCURACY_LABEL_CA "Precisió dels temporitzadors d'hibernació"
 #define RPCS3_SLEEP_TIMERS_ACCURACY_INFO_0_CA "Precisió dels temporitzadors d'hibernació."
 #define OPTION_VAL_AUTO_CA "Automàtic"
@@ -4457,7 +4457,7 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_USLEEP_CA "Només usleep"
 #define OPTION_VAL_ALL_TIMERS_CA "Tots els temporitzadors"
 #define RPCS3_CLOCKS_SCALE_LABEL_CA "Escala del rellotge"
-#define RPCS3_CLOCKS_SCALE_INFO_0_CA NULL
+#define RPCS3_CLOCKS_SCALE_INFO_0_CA "Ajusta el percentatge de la velocitat de rellotge de la PS3."
 #define OPTION_VAL_50_CA NULL
 #define OPTION_VAL_75_CA NULL
 #define OPTION_VAL_100_CA NULL
@@ -4465,16 +4465,16 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_200_CA NULL
 #define OPTION_VAL_300_CA NULL
 #define RPCS3_RENDERER_LABEL_CA "Renderitzador"
-#define RPCS3_RENDERER_INFO_0_CA NULL
+#define RPCS3_RENDERER_INFO_0_CA "Vulkan realitza el renderitzat al dispositiu Vulkan del *frontend* i li lliura cada fotograma completat en forma d'imatge; quan el *frontend* no utilitza el seu controlador de vídeo Vulkan, el fotograma es copia a través de la memòria. OpenGL dibuixa directament al context OpenGL del *frontend*. (Cal reiniciar)"
 #define OPTION_VAL_OPENGL_CA NULL
 #define OPTION_VAL_VULKAN_CA NULL
 #define OPTION_VAL_NULL_CA "Nul (sense vídeo)"
 #define RPCS3_ASPECT_RATIO_LABEL_CA "Relació d'aspecte"
-#define RPCS3_ASPECT_RATIO_INFO_0_CA NULL
+#define RPCS3_ASPECT_RATIO_INFO_0_CA "Canvia la relació d'aspecte de la sortida. Només alguns jocs de PS3 admeten el format natiu 4:3. (Cal reiniciar)"
 #define OPTION_VAL_16_9_CA "16:9 (Per defecte)"
 #define OPTION_VAL_4_3_CA NULL
 #define RPCS3_FRAME_LIMIT_LABEL_CA "Límit de fotogrames"
-#define RPCS3_FRAME_LIMIT_INFO_0_CA NULL
+#define RPCS3_FRAME_LIMIT_INFO_0_CA "La taxa de fotogrames màxima a la qual pot funcionar el joc. L'opció «Auto» correspon a la freqüència VBlank, tal com passa a RPCS3; «PS3 Native» gestiona els canvis de fotogrames (flips) tal com ho fa la PS3; «Off» permet que els jocs que no esperen el senyal de refresc de la PS3 funcionin massa de pressa."
 #define OPTION_VAL_AUTO_RPCS3_FRAME_LIMIT_CA "Automàtic"
 #define OPTION_VAL_PS3_CA "Natiu de PS3"
 #define OPTION_VAL_30_CA NULL
@@ -4490,13 +4490,13 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_8_CA NULL
 #define OPTION_VAL_16_CA NULL
 #define RPCS3_MSAA_LABEL_CA "Suavitzat de vores"
-#define RPCS3_MSAA_INFO_0_CA NULL
+#define RPCS3_MSAA_INFO_0_CA "Antialiàsing per mostreig múltiple allà on el joc ho demana, com ara a RPCS3."
 #define RPCS3_ZCULL_ACCURACY_LABEL_CA "Precisió de la ZCULL"
-#define RPCS3_ZCULL_ACCURACY_INFO_0_CA NULL
+#define RPCS3_ZCULL_ACCURACY_INFO_0_CA "Com es responen exactament les consultes d'oclusió, com a RPCS3. Precis és correcte i el valor per defecte; Aproximat i Relaxat són més ràpids i poden trencar efectes com ara els flaixos de les lents. Val la pena provar Relaxat en telèfons."
 #define OPTION_VAL_PRECISE_CA "Precís (per defecte)"
 #define OPTION_VAL_RELAXED_RPCS3_ZCULL_ACCURACY_CA "Relaxada (més ràpida)"
 #define RPCS3_SHADER_QUALITY_LABEL_CA "Qualitat del shader"
-#define RPCS3_SHADER_QUALITY_INFO_0_CA NULL
+#define RPCS3_SHADER_QUALITY_INFO_0_CA "Precisió dels shaders que genera RPCS3. «Baixa» és l'opció més ràpida; «Ultra», la més precisa."
 #define OPTION_VAL_LOW_CA "Baix"
 #define OPTION_VAL_HIGH_CA "Alt"
 #define OPTION_VAL_ULTRA_CA NULL
@@ -4518,7 +4518,7 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_700_CA NULL
 #define OPTION_VAL_800_CA NULL
 #define RPCS3_SCALE_THRESHOLD_LABEL_CA "Llindar d'escala de resolució"
-#define RPCS3_SCALE_THRESHOLD_INFO_0_CA NULL
+#define RPCS3_SCALE_THRESHOLD_INFO_0_CA "Els objectius de renderització més petits que aquesta mida no s'escalen. Alguns jocs necessiten un valor diferent perquè l'escalat es vegi correctament."
 #define OPTION_VAL_1_CA NULL
 #define OPTION_VAL_16_RPCS3_SCALE_THRESHOLD_CA "16x16 (per defecte)"
 #define OPTION_VAL_64_CA NULL
@@ -4533,14 +4533,14 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_SHADER_MODE_LABEL_CA "Mode de shaders"
 #define RPCS3_SHADER_MODE_INFO_0_CA "Com es compilen els shaders. L'async compila en segon pla, però el fotograma que primer necessita un pipeline l'espera, que és el que normalment és una congelació llarga en una escena nova. L'async amb l'intèrpret de shaders dibuixa aquest fotograma a través de l'intèrpret i intercanvia el shader compilat quan està a punt: sense congelació, velocitat més baixa mentre s'acosta."
 #define OPTION_VAL_ASYNC_CA "Asíncron (Recomanat)"
-#define OPTION_VAL_ASYNC_INTERPRETER_CA NULL
+#define OPTION_VAL_ASYNC_INTERPRETER_CA "Asíncron amb intèrpret de shaders (sense interrupcions)"
 #define OPTION_VAL_ASYNC_RECOMPILER_CA "Asíncron amb recompilador"
 #define OPTION_VAL_INTERPRETER_RPCS3_SHADER_MODE_CA "Només intèrpret de shaders"
 #define OPTION_VAL_SYNC_CA "Sincrònic"
 #define RPCS3_WRITE_COLOR_BUFFERS_LABEL_CA "Escriu a les memòries intermèdies de color"
-#define RPCS3_WRITE_COLOR_BUFFERS_INFO_0_CA NULL
+#define RPCS3_WRITE_COLOR_BUFFERS_INFO_0_CA "Escriu els buffers de color a la memòria principal. Corregeix alguns efectes."
 #define RPCS3_STRICT_RENDERING_LABEL_CA "Mode de rendertizat estricte"
-#define RPCS3_STRICT_RENDERING_INFO_0_CA NULL
+#define RPCS3_STRICT_RENDERING_INFO_0_CA "Habilita el renderitzat estricte per a una major precisió."
 #define RPCS3_STRETCH_TO_DISPLAY_LABEL_CA "Ajusta a l'àrea de visualització"
 #define RPCS3_STRETCH_TO_DISPLAY_INFO_0_CA NULL
 #define OPTION_VAL_ENABLED_CA NULL
@@ -4551,35 +4551,35 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_MULTITHREADED_RSX_LABEL_CA "Multifil RSX"
 #define RPCS3_MULTITHREADED_RSX_INFO_0_CA NULL
 #define RPCS3_ASYNC_TEXTURE_STREAMING_LABEL_CA "Reproducció asíncrona de textures"
-#define RPCS3_ASYNC_TEXTURE_STREAMING_INFO_0_CA NULL
+#define RPCS3_ASYNC_TEXTURE_STREAMING_INFO_0_CA "Activa la reproducció asíncrona de textures."
 #define RPCS3_HOST_GPU_LABELS_LABEL_CA "Permet etiquetes de d'amfitrió de la targeta gràfica"
 #define RPCS3_HOST_GPU_LABELS_INFO_0_CA NULL
 #define RPCS3_DISABLE_BLIT_UPSCALING_LABEL_CA "Desactiva l'escalat Blit"
-#define RPCS3_DISABLE_BLIT_UPSCALING_INFO_0_CA NULL
+#define RPCS3_DISABLE_BLIT_UPSCALING_INFO_0_CA "Com a RPCS3: les còpies fetes pel motor RSX blit es deixen a la resolució pròpia del joc en comptes de l'escala de resolució. Corregeix alguns efectes de jocs a escales més altes, a costa d'una imatge més borrosa on s'utilitzen."
 #define RPCS3_DISABLE_VERTEX_CACHE_LABEL_CA "Desactiva la memòria intermèdia de vèrtexs"
-#define RPCS3_DISABLE_VERTEX_CACHE_INFO_0_CA NULL
+#define RPCS3_DISABLE_VERTEX_CACHE_INFO_0_CA "Desactiveu la memòria cau de dades de vèrtexs, tal com es fa a RPCS3. És més lent; utilitzeu-ho només per a jocs que, amb aquesta opció activada, presentin una geometria defectuosa o desactualitzada."
 #define RPCS3_EMULATE_DEPTH_COMPARE_LABEL_CA "Emula la comparació de profunditat especial"
-#define RPCS3_EMULATE_DEPTH_COMPARE_INFO_0_CA NULL
+#define RPCS3_EMULATE_DEPTH_COMPARE_INFO_0_CA "Emula els modes de comparació de profunditat que té la PS3 i dels quals la GPU amfitriona no disposa. Corregeix algunes ombres, a costa de la velocitat."
 #define RPCS3_FORCE_HW_MSAA_RESOLVE_LABEL_CA "Força la solució per maquinari de MSAA"
 #define RPCS3_FORCE_HW_MSAA_RESOLVE_INFO_0_CA NULL
 #define RPCS3_HANDLE_TILED_MEMORY_LABEL_CA "Administrador de mosaics de memòria del RSX"
-#define RPCS3_HANDLE_TILED_MEMORY_INFO_0_CA NULL
+#define RPCS3_HANDLE_TILED_MEMORY_INFO_0_CA "Emula la memòria en mosaic de l'RSX, per a jocs que llegeixen les seves superfícies en mosaic. Comporta una pèrdua de velocitat."
 #define RPCS3_READ_DEPTH_BUFFERS_LABEL_CA "Llegir memòries intermèdies de profunditat"
-#define RPCS3_READ_DEPTH_BUFFERS_INFO_0_CA NULL
+#define RPCS3_READ_DEPTH_BUFFERS_INFO_0_CA "Llegir els buffers de profunditat de la memòria principal."
 #define RPCS3_READ_COLOR_BUFFERS_LABEL_CA "Llegir memòries intermèdies de color"
-#define RPCS3_READ_COLOR_BUFFERS_INFO_0_CA NULL
+#define RPCS3_READ_COLOR_BUFFERS_INFO_0_CA "Llegir els buffers de color de la memòria principal."
 #define RPCS3_USE_REBAR_LABEL_CA "Fes servir la memòria Re-BAR per enviaments de la targeta gràfica"
 #define RPCS3_USE_REBAR_INFO_0_CA NULL
 #define RPCS3_WRITE_DEPTH_BUFFERS_LABEL_CA "Escriu a les memòries intermèdies de profunditat"
-#define RPCS3_WRITE_DEPTH_BUFFERS_INFO_0_CA NULL
+#define RPCS3_WRITE_DEPTH_BUFFERS_INFO_0_CA "Escriu els buffers de profunditat a la memòria principal."
 #define RPCS3_RSX_FIFO_ACCURACY_LABEL_CA "Precisió de FIFO del RSX"
-#define RPCS3_RSX_FIFO_ACCURACY_INFO_0_CA NULL
+#define RPCS3_RSX_FIFO_ACCURACY_INFO_0_CA "Nivell de precisió de les ordres FIFO de l'RSX."
 #define OPTION_VAL_FAST_CA "Ràpida"
 #define OPTION_VAL_ATOMIC_CA "Atòmic"
 #define OPTION_VAL_ATOMIC_ORDERED_CA "Endreçada i atòmica"
 #define OPTION_VAL_AS_PS3_CA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CA "Retard en avisar al controlador"
-#define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CA NULL
+#define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CA "Retard de reactivació del controlador en microsegons. Per defecte és 0, tal com a RPCS3; augmenteu-lo només quan un joc ho requereixi."
 #define OPTION_VAL_0_CA "0 (Per defecte)"
 #define RPCS3_VBLANK_RATE_LABEL_CA "Freqüència de VBLANK"
 #define RPCS3_VBLANK_RATE_INFO_0_CA "La freqüència de refresc de la PS3, expressada en Hz. També és la taxa de fotogrames que el nucli sol·licita a RetroArch, la qual entra en vigor en carregar el contingut; els jocs que poden funcionar a més de 60 FPS requereixen una pantalla amb una freqüència de refresc prou elevada. L'opció «From List» duplica la taxa de Vblank per als jocs compatibles que figuren al fitxer `vblank_unlock.txt`, situat a `system/rpcs3`. És possible que hagis d'aplicar pedaços específics per a cada joc."
@@ -4590,34 +4590,34 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_240_RPCS3_VBLANK_RATE_CA NULL
 #define OPTION_VAL_LIST_CA "Des de la llista"
 #define RPCS3_THREAD_SCHEDULER_LABEL_CA "Programador de fils"
-#define RPCS3_THREAD_SCHEDULER_INFO_0_CA NULL
+#define RPCS3_THREAD_SCHEDULER_INFO_0_CA "Qui assigna els fils de l'emulador als nuclis de la CPU, com passa a RPCS3? El sistema operatiu deixa aquesta tasca al propi sistema; els planificadors de RPCS3 fixen els fils de la PPU, l'SPU i l'RSX a nuclis específics, configuració pensada per a determinades CPU d'escriptori. Això no té cap efecte a Android, on no és possible fixar els fils a nuclis concrets."
 #define OPTION_VAL_OS_CA "Sistema operatiu"
 #define OPTION_VAL_OLD_CA "Programador de RPCS3"
 #define OPTION_VAL_ALT_CA "Programador alternatiu de RPCS3"
 #define RPCS3_PREFERRED_SPU_THREADS_LABEL_CA "Nombre de fils preferits de SPU"
-#define RPCS3_PREFERRED_SPU_THREADS_INFO_0_CA NULL
+#define RPCS3_PREFERRED_SPU_THREADS_INFO_0_CA "Nombre de fils SPU. Es recomana automàtic."
 #define RPCS3_SPU_LOOP_DETECTION_LABEL_CA "Activa la detecció de bucles de la SPU"
 #define RPCS3_SPU_LOOP_DETECTION_INFO_0_CA NULL
-#define RPCS3_LLVM_THREADS_LABEL_CA NULL
-#define RPCS3_LLVM_THREADS_INFO_0_CA NULL
+#define RPCS3_LLVM_THREADS_LABEL_CA "Fils de compilació PPU/SPU LLVM"
+#define RPCS3_LLVM_THREADS_INFO_0_CA "Quants fils compileu el codi PPU i SPU amb LLVM, com a Max LLVM Compile Threads de RPCS3. Auto utilitza tots els nuclis; menys manté un telèfon més fresc i utilitza menys memòria mentre es compila un joc, i fa que trigui més. En CPU ARM amb nuclis d'eficiència (la majoria de telèfons, alguns portàtils ARM), el valor per defecte els deixa fora."
 #define RPCS3_SHADER_COMPILER_THREADS_LABEL_CA "Fils de compilació de shaders"
 #define RPCS3_SHADER_COMPILER_THREADS_INFO_0_CA NULL
 #define RPCS3_PPU_THREADS_LABEL_CA "Fils de la PPU"
-#define RPCS3_PPU_THREADS_INFO_0_CA NULL
+#define RPCS3_PPU_THREADS_INFO_0_CA "Quants fils de PPU s'executen simultàniament, tal com passa a RPCS3? El valor predeterminat és 2, que és el que requereix gairebé tots els jocs."
 #define OPTION_VAL_2_RPCS3_PPU_THREADS_CA "2 (Per defecte)"
 #define RPCS3_MAX_SPURS_THREADS_LABEL_CA "Nombre màxim de fils per a SPURS"
-#define RPCS3_MAX_SPURS_THREADS_INFO_0_CA NULL
+#define RPCS3_MAX_SPURS_THREADS_INFO_0_CA "Nombre màxim de fils SPURS. Un valor inferior pot millorar el rendiment."
 #define RPCS3_MAX_PREEMPT_COUNT_LABEL_CA "Nombre màxim d'apropiacions de la CPU per estalviar energia"
-#define RPCS3_MAX_PREEMPT_COUNT_INFO_0_CA NULL
+#define RPCS3_MAX_PREEMPT_COUNT_INFO_0_CA "RPCS3 pot pausar els fils de la CPU diverses vegades per fotograma per estalviar energia; si es configura a 0, aquesta funció es desactiva."
 #define OPTION_VAL_0_RPCS3_MAX_PREEMPT_COUNT_CA "0 (Desactivat)"
 #define RPCS3_NETWORK_ENABLED_LABEL_CA "Xarxa activada"
-#define RPCS3_NETWORK_ENABLED_INFO_0_CA NULL
+#define RPCS3_NETWORK_ENABLED_INFO_0_CA "Permet que els jocs accedeixin a Internet. Entra en vigor quan es carrega el contingut."
 #define RPCS3_PSN_STATUS_LABEL_CA "Estat de PSN"
 #define RPCS3_PSN_STATUS_INFO_0_CA "Com veuen els jocs la PlayStation Network. L'opció «Simulated» fa creure als jocs que han iniciat sessió —cosa necessària per poder superar els menús—; l'opció «RPCN» es connecta al servidor propi de l'RPCS3 i requereix que la xarxa estigui habilitada («Network Enabled») i disposar d'un compte RPCN. Com que el nucli no pot crear-ne cap, cal configurar-lo a l'RPCS3 independent (standalone) i copiar el fitxer `rpcn.yml` resultant a `system/rpcs3/` (o a `system/rpcs3/config/` en sistemes Windows). Els canvis s'apliquen en carregar el contingut."
 #define OPTION_VAL_SIMULATED_CA "Simulat"
 #define OPTION_VAL_RPCN_CA NULL
 #define RPCS3_UPNP_LABEL_CA NULL
-#define RPCS3_UPNP_INFO_0_CA NULL
+#define RPCS3_UPNP_INFO_0_CA "Habilita l'UPnP per a la redirecció automàtica de ports."
 #define RPCS3_SHOW_RPCN_POPUPS_LABEL_CA "Mostra missatges emergents de RPCN"
 #define RPCS3_SHOW_RPCN_POPUPS_INFO_0_CA "Mostra missatges de notificació RPCN."
 #define RPCS3_SHOW_TROPHY_POPUPS_LABEL_CA "Mostra missatges de trofeus"
@@ -4628,39 +4628,39 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_1_1_1_1_CA "DNS de Cloudflare"
 #define OPTION_VAL_208_67_222_222_CA NULL
 #define RPCS3_DISABLE_FIFO_REORDERING_LABEL_CA "Desactiva el reordenament FIFO"
-#define RPCS3_DISABLE_FIFO_REORDERING_INFO_0_CA NULL
+#define RPCS3_DISABLE_FIFO_REORDERING_INFO_0_CA "Desactiva la reordenació d'ordres RSX que RPCS3 duu a terme per guanyar velocitat. Per a la depuració."
 #define RPCS3_DISABLE_HW_BLENDING_LABEL_CA "Desactiva la barreja per maquinari"
-#define RPCS3_DISABLE_HW_BLENDING_INFO_0_CA NULL
-#define RPCS3_DISABLE_HW_COLORSPACE_LABEL_CA NULL
-#define RPCS3_DISABLE_HW_COLORSPACE_INFO_0_CA NULL
+#define RPCS3_DISABLE_HW_BLENDING_INFO_0_CA "Força la mescla programable en els renderitzadors que hi donen suport, tal com es troba a la pestanya «Debug» de l'RPCS3. És una opció exclusivament per a la depuració."
+#define RPCS3_DISABLE_HW_COLORSPACE_LABEL_CA "Desactiva l'assignació d'espais de color per part del maquinari"
+#define RPCS3_DISABLE_HW_COLORSPACE_INFO_0_CA "Reassigna els espais de color de les textures als shaders en lloc de fer-ho al maquinari de la GPU. Per a la depuració."
 #define RPCS3_DISABLE_ZCULL_QUERIES_LABEL_CA "Desactiva peticions d'oclusió de ZCull"
 #define RPCS3_DISABLE_ZCULL_QUERIES_INFO_0_CA NULL
 #define RPCS3_CPU_BLIT_LABEL_CA "Força l'emulació de blits a la CPU"
-#define RPCS3_CPU_BLIT_INFO_0_CA NULL
+#define RPCS3_CPU_BLIT_INFO_0_CA "Força l'emulació de blit per CPU per a certs efectes."
 #define RPCS3_GPU_TEXTURE_SCALING_LABEL_CA "Força l'escalat de textures de la GPU"
-#define RPCS3_GPU_TEXTURE_SCALING_INFO_0_CA NULL
+#define RPCS3_GPU_TEXTURE_SCALING_INFO_0_CA "Escala les textures a la GPU en lloc de la CPU. Per a la depuració; pot fer que els jocs deixin de funcionar."
 #define RPCS3_SPU_EVENTS_BUSY_LOOP_LABEL_CA "Activa el bucle d'esdeveniments ocupats per la SPU"
-#define RPCS3_SPU_EVENTS_BUSY_LOOP_INFO_0_CA NULL
+#define RPCS3_SPU_EVENTS_BUSY_LOOP_INFO_0_CA "Permet que els fils SPU es mantinguin en execució mentre esperen esdeveniments, en lloc de quedar-se en estat de repòs. Pot beneficiar alguns jocs, però consumeix temps de CPU."
 #define RPCS3_HOOK_STATIC_FUNCS_LABEL_CA "Funcions estàtiques Hook"
-#define RPCS3_HOOK_STATIC_FUNCS_INFO_0_CA NULL
+#define RPCS3_HOOK_STATIC_FUNCS_INFO_0_CA "Intercepteu funcions estàtiques per a l'HLE."
 #define RPCS3_SET_DAZ_FTZ_LABEL_CA "Estableix DAZ i FTZ"
-#define RPCS3_SET_DAZ_FTZ_INFO_0_CA NULL
+#define RPCS3_SET_DAZ_FTZ_INFO_0_CA "Estableix els indicadors de la CPU «denormals-are-zero» i «flush-to-zero» per a la PPU. Per a la depuració."
 #define RPCS3_SPU_CACHE_LINE_STORES_LABEL_CA "Emmagatzematge de línies de memòria intermèdia precís"
-#define RPCS3_SPU_CACHE_LINE_STORES_INFO_0_CA NULL
+#define RPCS3_SPU_CACHE_LINE_STORES_INFO_0_CA "Habilita emmagatzematges precisos de línies de memòria cau."
 #define RPCS3_PPU_SET_FPCC_LABEL_CA "Control condicional nombres float de PPU precís"
-#define RPCS3_PPU_SET_FPCC_INFO_0_CA NULL
+#define RPCS3_PPU_SET_FPCC_INFO_0_CA "Estableix la precisió dels bits PPU FPCC."
 #define RPCS3_PPU_SET_SAT_BIT_LABEL_CA "Bit de saturació de PPU precís"
-#define RPCS3_PPU_SET_SAT_BIT_INFO_0_CA NULL
+#define RPCS3_PPU_SET_SAT_BIT_INFO_0_CA "Configura correctament el bit de saturació de la PPU."
 #define RPCS3_PPU_NJ_MODE_LABEL_CA "Mode aliè a Java de PPU precís"
-#define RPCS3_PPU_NJ_MODE_INFO_0_CA NULL
+#define RPCS3_PPU_NJ_MODE_INFO_0_CA "Gestió del mode no Java de la PPU."
 #define RPCS3_PPU_ACCURATE_VECTOR_NAN_LABEL_CA "NaNs vectorials precisos a la PPU"
-#define RPCS3_PPU_ACCURATE_VECTOR_NAN_INFO_0_CA NULL
+#define RPCS3_PPU_ACCURATE_VECTOR_NAN_INFO_0_CA "Gestió més precisa dels NaN en vectors."
 #define RPCS3_ACCURATE_PPU_128_LABEL_CA "Reserves precises de 128 bytes en PPU"
 #define RPCS3_ACCURATE_PPU_128_INFO_0_CA NULL
 #define OPTION_VAL_0_RPCS3_ACCURATE_PPU_128_CA "Mai (per defecte)"
 #define OPTION_VAL_1_RPCS3_ACCURATE_PPU_128_CA "Sempre"
 #define RPCS3_FB_ALIASING_BIAS_LABEL_CA "Biaix heurístic de superposició de la memòria intermèdia de fotogrames"
-#define RPCS3_FB_ALIASING_BIAS_INFO_0_CA NULL
+#define RPCS3_FB_ALIASING_BIAS_INFO_0_CA "Com determina l'RPCS3 el tractament d'una superfície utilitzada tant per al color com per a la profunditat. Per a la depuració."
 #define OPTION_VAL_COLOR_CA "Color preferit"
 #define OPTION_VAL_DEPTH_CA "Profunditat preferida"
 #define RPCS3_DATABASE_OVERRIDE_LABEL_CA "Sobreescriu la configuració de la base de dades"
@@ -4670,7 +4670,7 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_MINIMAL_CA "Només la taxa de fotogrames"
 #define OPTION_VAL_MEDIUM_CA "Mig"
 #define RPCS3_FRAME_PACING_LABEL_CA "Omissió de fotogrames"
-#define RPCS3_FRAME_PACING_INFO_0_CA NULL
+#define RPCS3_FRAME_PACING_INFO_0_CA "El mecanisme que determina la temporització dels fotogrames del joc. El rellotge de l'emulador és el temporitzador propi de l'RPCS3, tal com passa a la versió independent (standalone) de l'RPCS3. RetroArch proporciona al joc una actualització de PS3 per cada fotograma que mostra; per tant, l'avanç ràpid accelera el joc, i aquest s'executa a la freqüència VBlank quan RetroArch mostra aquesta quantitat de fotogrames per segon."
 #define OPTION_VAL_FRONTEND_CA NULL
 #define OPTION_VAL_EMULATOR_CA "Emulació del rellotge"
 #define RPCS3_MASTER_VOLUME_LABEL_CA "Volum principal"
@@ -4685,20 +4685,20 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_80_CA NULL
 #define OPTION_VAL_90_CA NULL
 #define RPCS3_AUDIO_FORMAT_LABEL_CA "Format d'àudio"
-#define RPCS3_AUDIO_FORMAT_INFO_0_CA NULL
+#define RPCS3_AUDIO_FORMAT_INFO_0_CA "Es tracta dels altaveus que la PS3 comunica als jocs que té disponibles. Configureu-ho segons la «Disposició de sortida» (Output Layout) de RetroArch: cada joc tria la seva pròpia configuració —estèreo, 5.1 o 7.1— d'entre les opcions ofertes; cal tenir en compte que una mescla envoltant (surround) reduïda a estèreo per RetroArch no sempre sona igual que la mescla estèreo original del joc. Requereix una versió de RetroArch compatible amb àudio multicanal; en cas contrari, s'utilitzarà estèreo. Els canvis s'apliquen en iniciar un joc."
 #define OPTION_VAL_STEREO_CA "Estèreo"
 #define OPTION_VAL_SURROUND_5_1_CA NULL
 #define OPTION_VAL_SURROUND_7_1_CA NULL
 #define RPCS3_STICK_DEADZONE_LABEL_CA "Zona morta de la palanca"
-#define RPCS3_STICK_DEADZONE_INFO_0_CA NULL
+#define RPCS3_STICK_DEADZONE_INFO_0_CA "Fins a quin punt es pot inclinar una palanca abans que el joc detecti moviment. En aquest cas, el senyal de la palanca es redueix proporcionalment —en lloc de tallar-se completament— segons el paràmetre «Stick Anti-Deadzone»; així, si una palanca en repòs presenta una lleugera deriva, es manté a prop del centre. S'aplica a ambdues palanques de qualsevol comandament; el paràmetre «Analog Deadzone» propi de RetroArch s'aplica abans d'aquest."
 #define OPTION_VAL_5_CA NULL
 #define OPTION_VAL_15_CA NULL
 #define OPTION_VAL_35_CA NULL
 #define RPCS3_STICK_ANTI_DEADZONE_LABEL_CA "Zona morta de la palanca"
-#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_CA NULL
+#define RPCS3_STICK_ANTI_DEADZONE_INFO_0_CA "El senyal de la palanca comença a emetre's un cop aquesta s'inclina més enllà de la «zona morta» (deadzone). Els jocs per al DualShock 3 ignoren, per si mateixos, les inclinacions lleugeres —és la zona morta del comandament per al qual van ser dissenyats—; en canvi, si es configura un llindar, fins i tot la inclinació més lleugera té efecte, la qual cosa permet un control més precís en els jocs de conducció. Si s'estableix al 0 %, es manté la zona morta pròpia del joc. Amb una zona morta del 0 %, si la palanca presenta deriva (moviment involuntari), el joc reaccionarà movent-se."
 #define OPTION_VAL_13_CA NULL
 #define RPCS3_TRIGGER_THRESHOLD_LABEL_CA "Llindars dels gatells"
-#define RPCS3_TRIGGER_THRESHOLD_INFO_0_CA NULL
+#define RPCS3_TRIGGER_THRESHOLD_INFO_0_CA "Cal determinar fins a quin punt s'han de prémer els botons L2 i R2 perquè el joc els detecti; a partir d'aquest punt, la pressió es gradua des de zero fins al màxim. Si s'utilitza un comandament i una interfície capaços de registrar el grau de pressió dels gallets (gallets analògics), el joc interpreta aquesta dada com el nivell de pressió aplicat; en cas contrari, els botons L2 i R2 funcionen simplement com a interruptors de «tot o res». Un valor del 0 % abasta tot el recorregut del gallet."
 #define OPTION_VAL_12_CA NULL
 #define RPCS3_DISK_CACHE_SIZE_LABEL_CA "Mida de la memòria cau al disc"
 #define RPCS3_DISK_CACHE_SIZE_INFO_0_CA "Limita la memòria cau que els jocs emmagatzemen a `dev_hdd1`, la qual, en cas contrari, no pararia de créixer. En establir una mida límit, les memòries cau més antigues s'eliminen en carregar o tancar un joc, fins que la resta hi càpiga. L'opció «Esborrar en sortir» (*Wipe on Exit*) ho elimina tot en tancar un joc, tal com fa una PS3 quan s'apaga. Si s'elimina una memòria cau, el joc corresponent la tornarà a generar, fet que pot fer que la següent vegada que s'iniciï aquest joc vagi més lent."
@@ -4733,36 +4733,36 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_CROSS_CA "Cross (Oest)"
 #define OPTION_VAL_CIRCLE_CA "Cercle (Japonès)"
 #define RPCS3_USIO_MODE_LABEL_CA "Mode Arcade USIO"
-#define RPCS3_USIO_MODE_INFO_0_CA NULL
+#define RPCS3_USIO_MODE_INFO_0_CA "Pel que fa als jocs d'arcade per a Namco System 357/369: la manera de llegir els botons de la placa arcade varia segons el tipus de joc. En els jocs de lluita —com ara *Tekken*, *Dragon Ball Zenkai Battle* i similars— el funcionament és diferent que en els jocs de trets —com *Deadstorm Pirates*, *Dark Escape* i similars—, en els quals s'apunta amb una pistola òptica o amb el ratolí. En els jocs de trets, els ports 3 i 4 de RetroArch s'assignen als jugadors 1 i 2; per tant, en aquesta modalitat, els ports 1-2 i 3-4 intercanvien les seves posicions. *Taiko no Tatsujin* funciona en qualsevol dels dos modes. El canvi s'aplica a l'instant."
 #define OPTION_VAL_FIGHTING_CA "Jocs de lluita"
 #define OPTION_VAL_SHOOTER_CA "Jocs de trets"
 #define RPCS3_SHOW_PPU_COMPILATION_HINT_LABEL_CA "Mostra missatges de compilació de la PPU"
-#define RPCS3_SHOW_PPU_COMPILATION_HINT_INFO_0_CA NULL
+#define RPCS3_SHOW_PPU_COMPILATION_HINT_INFO_0_CA "Mostra un suggeriment quan s'estiguin compilant els mòduls PPU."
 #define RPCS3_SHOW_SHADER_COMPILATION_HINT_LABEL_CA "Mostra missatges de compilació de shaders"
-#define RPCS3_SHOW_SHADER_COMPILATION_HINT_INFO_0_CA NULL
+#define RPCS3_SHOW_SHADER_COMPILATION_HINT_INFO_0_CA "Mostra un suggeriment mentre es compilen els shaders."
 #define RPCS3_SILENCE_ALL_LOGS_LABEL_CA "Silencia tots els registres"
-#define RPCS3_SILENCE_ALL_LOGS_INFO_0_CA NULL
+#define RPCS3_SILENCE_ALL_LOGS_INFO_0_CA "Suprimeix tota la sortida de registre per millorar el rendiment."
 #define RPCS3_SPU_CACHE_LABEL_CA "Memòria cau de SPU"
-#define RPCS3_SPU_CACHE_INFO_0_CA NULL
+#define RPCS3_SPU_CACHE_INFO_0_CA "Habilita la memòria cau SPU per a càrregues posteriors més ràpides."
 #define RPCS3_ACCURATE_DFMA_LABEL_CA "DFMA precís"
 #define RPCS3_ACCURATE_DFMA_INFO_0_CA NULL
 #define RPCS3_SPU_VERIFICATION_LABEL_CA "Verificació SPU"
 #define RPCS3_SPU_VERIFICATION_INFO_0_CA "Nivell de verificació del codi SPU."
 #define RPCS3_DRIVER_RECOVERY_TIMEOUT_LABEL_CA "Temps d'espera de recuperació del controlador"
-#define RPCS3_DRIVER_RECOVERY_TIMEOUT_INFO_0_CA NULL
+#define RPCS3_DRIVER_RECOVERY_TIMEOUT_INFO_0_CA "Temps d'espera de recuperació del controlador de la GPU en mil·lisegons."
 #define OPTION_VAL_1000_CA "1 segon"
 #define OPTION_VAL_2000_CA "2 segons"
 #define OPTION_VAL_5000_CA "5 segons"
 #define OPTION_VAL_10000_CA "10 segons"
 #define RPCS3_MFC_SHUFFLING_LABEL_CA "Reordena les comandes de MFC"
-#define RPCS3_MFC_SHUFFLING_INFO_0_CA NULL
+#define RPCS3_MFC_SHUFFLING_INFO_0_CA "Barreja les ordres MFC per a una major precisió."
 #define RPCS3_SPU_DELAY_PENALTY_LABEL_CA "Penalització de retard de SPU"
-#define RPCS3_SPU_DELAY_PENALTY_INFO_0_CA NULL
+#define RPCS3_SPU_DELAY_PENALTY_INFO_0_CA "Penalització per retard en la programació (SPU)."
 #define OPTION_VAL_3_CA "3 (Per defecte)"
 #define RPCS3_VBLANK_NTSC_LABEL_CA "Corregir VBLANKs per NTSC"
 #define RPCS3_VBLANK_NTSC_INFO_0_CA NULL
 #define RPCS3_HLE_LWMUTEX_LABEL_CA "HLE Iwmutex"
-#define RPCS3_HLE_LWMUTEX_INFO_0_CA NULL
+#define RPCS3_HLE_LWMUTEX_INFO_0_CA "Utilitza la implementació HLE per a lwmutex."
 
 struct retro_core_option_v2_category option_cats_ca[] = {
     { "cpu", CATEGORY_CPU_LABEL_CA, CATEGORY_CPU_INFO_0_CA },
@@ -45884,7 +45884,7 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_150_VN NULL
 #define OPTION_VAL_200_VN NULL
 #define OPTION_VAL_300_VN NULL
-#define RPCS3_RENDERER_LABEL_VN "Renderer (Trình Dựng hình)"
+#define RPCS3_RENDERER_LABEL_VN "Trình dựng hình"
 #define RPCS3_RENDERER_INFO_0_VN "Vulkan Dựng hình trên thiết bị Vulkan của giao diện chính và gửi từng khung hình đã hoàn tất dưới dạng hình ảnh; khi giao diện chính không chạy trình điều khiển video Vulkan, khung hình sẽ được sao chép ngược qua bộ nhớ. OpenGL Dựng hình trực tiếp vào ngữ cảnh OpenGL của giao diện chính. (Yêu cầu khởi động lại)"
 #define OPTION_VAL_OPENGL_VN NULL
 #define OPTION_VAL_VULKAN_VN NULL
