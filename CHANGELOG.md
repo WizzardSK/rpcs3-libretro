@@ -4,7 +4,7 @@ What changed in the libretro core of this fork, newest first. Changes that come 
 
 ## December 2026
 
-- USB devices per game: `system/rpcs3/config/vfs/<name>.yml`, in the format of `vfs.yml`, replaces `vfs.yml`'s `/dev_usb***/` entries (path, serial, VID, PID) for that game only, so each arcade game gets its own dongle (rockohoward, issue #13). `<name>` is the content file's name without its extension, or for a game folder the folder's name (above `PS3_GAME` and `USRDIR`); a file named by the Title ID is used when there is none by name. The arcade games all share the Title ID SCEEXE000, so for them the name is what tells them apart.
+- USB devices per game: `system/rpcs3/config/vfs/<name>.yml`, in the format of `vfs.yml`, replaces `vfs.yml`'s `/dev_usb***/` entries (path, serial, VID, PID) for that game only, so each arcade game gets its own dongle (rockohoward, issue #13). `<name>` is the content file's name without its extension, or for a game folder the folder's name (above `PS3_GAME`, `ARCDIR` and `USRDIR`); a file named by the Title ID is used when there is none by name. The arcade games all share the Title ID SCEEXE000, so for them the name is what tells them apart.
 
 ## November 2026
 

@@ -1626,7 +1626,7 @@ static void publish_core_options(retro_environment_t cb)
 // game's folder) or of the EBOOT.BIN in it, from its PARAM.SFO
 // The game's name for its own files: the content file's name, or for a
 // game folder (EBOOT.BIN, PARAM.SFO, PS3_DISC.SFB or the folder itself) the
-// folder's, above PS3_GAME and USRDIR. The arcade games all have the Title ID
+// folder's, above PS3_GAME (ARCDIR for the arcade games) and USRDIR. The arcade games all have the Title ID
 // SCEEXE000, so a file per Title ID can't tell them apart (issue #13).
 static std::string content_name(std::string path)
 {
@@ -1641,7 +1641,7 @@ static std::string content_name(std::string path)
         while (!dir.empty())
         {
             const std::string name = fmt::to_lower(path_leaf(dir));
-            if (name != "usrdir" && name != "ps3_game")
+            if (name != "usrdir" && name != "ps3_game" && name != "arcdir")
                 break;
             dir = fs::get_parent_dir(dir);
         }
