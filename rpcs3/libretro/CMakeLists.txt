@@ -38,6 +38,7 @@ add_library(rpcs3_libretro SHARED
     ${CMAKE_SOURCE_DIR}/rpcs3/rpcs3_version.cpp
     ${CMAKE_SOURCE_DIR}/rpcs3/Input/product_info.cpp
     ${CMAKE_SOURCE_DIR}/rpcs3/Input/ps_move_config.cpp
+    ${CMAKE_SOURCE_DIR}/rpcs3/Input/blob_detector.cpp
     ${CMAKE_SOURCE_DIR}/rpcs3/Input/ps_move_tracker.cpp
     ${CMAKE_SOURCE_DIR}/rpcs3/Input/pad_thread.cpp
 )

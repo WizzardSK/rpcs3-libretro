@@ -1,6 +1,6 @@
 {
     "return_code": 0,
-    "timestamp": 1791220835,
+    "timestamp": 1796999261,
     "games": {
         "BCAS20014": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle"
@@ -21,7 +21,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BCAS20066": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCAS20074": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega\n  SPU XFloat Accuracy: Accurate\n  Sleep Timers Accuracy: As Host"
@@ -45,7 +45,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Disable Blit Engine Upscaling: true"
         },
         "BCAS20113": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCAS20270": {
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Read Depth Buffer: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
@@ -76,6 +76,9 @@
         },
         "BCAS25014": {
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
+        },
+        "BCAS25016": {
+            "config": "Core:\n  Accurate RSX reservation access: true\n  Sleep Timers Accuracy: As Host\nVideo:\n  Shader Precision: Ultra\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "BCAS25017": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -132,7 +135,7 @@
             "config": "Video:\n  MSAA: Disabled"
         },
         "BCES00081": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCES00129": {
             "config": "Video:\n  MSAA: Disabled\n  Read Color Buffers: true\n  Write Color Buffers: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
@@ -258,7 +261,7 @@
             "config": "Video:\n  Anisotropic Filter Override: 0"
         },
         "BCES00850": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCES00864": {
             "config": "Input\/Output:\n  Camera: Qt\n  Camera type: PS Eye\n  Move: Mouse"
@@ -288,13 +291,13 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCES01010": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "BCES01070": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BCES01086": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCES01104": {
             "config": "Video:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
@@ -348,7 +351,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
         },
         "BCES01400": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "BCES01422": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -381,10 +384,10 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
         },
         "BCES01693": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCES01694": {
-            "config": "Video:\n  Anisotropic Filter Override: 0\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCES01740": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host"
@@ -450,7 +453,7 @@
             "config": "Audio:\n  Enable Buffering: false\n  Microphone Type: SingStar"
         },
         "BCET00006": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCET00010": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega\n  SPU XFloat Accuracy: Accurate\n  Sleep Timers Accuracy: As Host"
@@ -483,7 +486,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
         },
         "BCET70035": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCET70036": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -492,7 +495,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
         },
         "BCET70046": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "BCET70050": {
             "config": "Core:\n  Accurate RSX reservation access: true\n  Sleep Timers Accuracy: As Host\nVideo:\n  Shader Precision: Ultra\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
@@ -522,7 +525,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BCJS30032": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCJS30035": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Read Depth Buffer: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
@@ -576,7 +579,7 @@
             "config": "Video:\n  Emulate Special Depth Comparison: true\n  MSAA: Disabled\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
         },
         "BCUS98106": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "BCUS98111": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Shader Precision: Ultra\n  Write Color Buffers: true\nCore:\n  SPU Block Size: Mega"
@@ -591,7 +594,7 @@
             "config": "Core:\n  SPU loop detection: true"
         },
         "BCUS98116": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "BCUS98119": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega\n  SPU XFloat Accuracy: Accurate\n  Sleep Timers Accuracy: As Host"
@@ -693,7 +696,7 @@
             "config": "Video:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "BCUS98245": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCUS98246": {
             "config": "Video:\n  Frame limit: 60"
@@ -726,7 +729,7 @@
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BCUS98372": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BCUS98377": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host"
@@ -760,6 +763,9 @@
         },
         "BLAS50710": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLAS50723": {
+            "config": "Audio:\n  Enable Buffering: false"
         },
         "BLAS50770": {
             "config": "Video:\n  Frame limit: 30\n  Write Color Buffers: true"
@@ -797,6 +803,9 @@
         "BLES00026": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Write Color Buffers: true"
         },
+        "BLES00028": {
+            "config": "Core:\n  SPU MMIO Delay Enabled: true"
+        },
         "BLES00035": {
             "config": "Video:\n  Shader Precision: High"
         },
@@ -804,7 +813,7 @@
             "config": "Video:\n  Shader Precision: High"
         },
         "BLES00038": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)"
+            "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  MFC Commands Shuffling Limit: 1"
         },
         "BLES00039": {
             "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
@@ -900,13 +909,13 @@
             "config": "Video:\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "BLES00175": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "BLES00176": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "BLES00177": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "BLES00184": {
             "config": "Video:\n  Strict Rendering Mode: true"
@@ -918,7 +927,7 @@
             "config": "Core:\n  SPU Decoder: Interpreter (static)"
         },
         "BLES00190": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "VFS:\n  Emulate BD-ROM Read Speed: true\nVideo:\n  Write Color Buffers: true"
         },
         "BLES00192": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -927,7 +936,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES00194": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "VFS:\n  Emulate BD-ROM Read Speed: true\nVideo:\n  Write Color Buffers: true"
         },
         "BLES00199": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
@@ -973,6 +982,9 @@
         },
         "BLES00296": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLES00316": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
         },
         "BLES00322": {
             "config": "Video:\n  Read Color Buffers: true"
@@ -1034,6 +1046,9 @@
         "BLES00392": {
             "config": "Video:\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
+        "BLES00397": {
+            "config": "Core:\n  SPU MMIO Delay Enabled: true"
+        },
         "BLES00399": {
             "config": "Video:\n  Write Color Buffers: true"
         },
@@ -1083,7 +1098,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES00553": {
-            "config": "Video:\n  Read Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nInput\/Output:\n  Mouse: Null"
         },
         "BLES00562": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -1235,6 +1250,9 @@
         "BLES00867": {
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Write Color Buffers: true"
         },
+        "BLES00875": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
         "BLES00876": {
             "config": "Video:\n  Strict Rendering Mode: true"
         },
@@ -1255,6 +1273,9 @@
         },
         "BLES00896": {
             "config": "Video:\n  Disable Blit Engine Upscaling: true"
+        },
+        "BLES00901": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES00909": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Strict Rendering Mode: true"
@@ -1340,8 +1361,14 @@
         "BLES01092": {
             "config": "Core:\n  Accurate RSX reservation access: true"
         },
+        "BLES01102": {
+            "config": "Core:\n  PPU Decoder: Interpreter (static)"
+        },
         "BLES01105": {
             "config": "Video:\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+        },
+        "BLES01112": {
+            "config": "Video:\n  Write Color Buffers: true\n  Read Color Buffers: true"
         },
         "BLES01114": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -1377,7 +1404,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "BLES01178": {
-            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
         },
         "BLES01179": {
             "config": "Video:\n  MSAA: Disabled\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
@@ -1404,7 +1431,7 @@
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BLES01236": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Core:\n  MFC Commands Shuffling Limit: 1\n  SPU Block Size: Mega\nVideo:\n  Read Color Buffers: true"
         },
         "BLES01242": {
             "config": "Core:\n  SPU Block Size: Mega\n  SPU XFloat Accuracy: Relaxed\nVideo:\n  Strict Rendering Mode: true"
@@ -1416,7 +1443,7 @@
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "BLES01251": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLES01253": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle"
@@ -1488,7 +1515,7 @@
             "config": "Audio:\n  Audio Format: Automatic\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
         },
         "BLES01378": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLES01379": {
             "config": "Video:\n  Disable Vertex Cache: true"
@@ -1515,13 +1542,13 @@
             "config": "Core:\n  Disable SPU GETLLAR Spin Optimization: true\nVideo:\n  Read Color Buffers: true"
         },
         "BLES01426": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLES01437": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES01440": {
-            "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic\nCore:\n  PPU Decoder: Interpreter (static)"
+            "config": "VFS:\n  Emulate HDD Read Speed: true\nVideo:\n  Frame limit: Auto\n  Strict Rendering Mode: true\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "BLES01446": {
             "config": "Video:\n  Disable Vertex Cache: true"
@@ -1540,6 +1567,12 @@
         },
         "BLES01472": {
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
+        },
+        "BLES01475": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLES01478": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES01487": {
             "config": "Video:\n  Frame limit: 60"
@@ -1561,6 +1594,9 @@
         },
         "BLES01525": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLES01527": {
+            "config": "Core:\n  MFC Commands Shuffling Limit: 1"
         },
         "BLES01548": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -1754,6 +1790,9 @@
         "BLES01863": {
             "config": "Video:\n  Frame limit: Auto"
         },
+        "BLES01864": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
         "BLES01867": {
             "config": "Core:\n  SPU XFloat Accuracy: Accurate"
         },
@@ -1788,10 +1827,10 @@
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "BLES01897": {
-            "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\nVideo:\n  Read Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BLES01898": {
-            "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic\nCore:\n  PPU Decoder: Interpreter (static)"
+            "config": "VFS:\n  Emulate HDD Read Speed: true\nVideo:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "BLES01902": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -1836,7 +1875,7 @@
             "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "BLES02011": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  MSAA: Disabled\n  Write Color Buffers: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  MSAA: Disabled\n  Write Color Buffers: true\nCore:\n  MFC Commands Shuffling Limit: 1"
         },
         "BLES02012": {
             "config": "Video:\n  Allow Host GPU Labels: true\n  MSAA: Disabled\n  Write Color Buffers: true"
@@ -1849,6 +1888,9 @@
         },
         "BLES02029": {
             "config": "Audio:\n  Enable Buffering: false"
+        },
+        "BLES02030": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLES02032": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -1943,6 +1985,9 @@
         "BLET70061": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  RSX FIFO Fetch Accuracy: Ordered & Atomic\n  Sleep Timers Accuracy: As Host"
         },
+        "BLJM60006": {
+            "config": "Core:\n  SPU MMIO Delay Enabled: true"
+        },
         "BLJM60027": {
             "config": "Video:\n  MSAA: Disabled"
         },
@@ -1982,6 +2027,9 @@
         "BLJM60178": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "BLJM60180": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
         "BLJM60187": {
             "config": "Core:\n  MFC Commands Shuffling Limit: 1\n  SPU Decoder: Interpreter (dynamic)"
         },
@@ -2010,7 +2058,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLJM60247": {
-            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
         },
         "BLJM60251": {
             "config": "Video:\n  Allow Host GPU Labels: true\n  Anisotropic Filter Override: 0\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Handle RSX Memory Tiling: true\n  Multithreaded RSX: true\n  Read Color Buffers: true\n  Write Color Buffers: true"
@@ -2094,7 +2142,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "BLJM60589": {
-            "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\nVideo:\n  Read Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BLJM61001": {
             "config": "Core:\n  Disable SPU GETLLAR Spin Optimization: true\nVideo:\n  Read Color Buffers: true"
@@ -2198,6 +2246,9 @@
         "BLJM90001": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "BLJS10001": {
+            "config": "VFS:\n  Emulate BD-ROM Read Speed: true\n  Emulate HDD Read Speed: true\nVideo:\n  Write Color Buffers: true"
+        },
         "BLJS10013": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
         },
@@ -2206,6 +2257,9 @@
         },
         "BLJS10023": {
             "config": "Video:\n  Anisotropic Filter Override: 0\n  Emulate Special Depth Comparison: true\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
+        },
+        "BLJS10026": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLJS10034": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -2233,6 +2287,9 @@
         },
         "BLJS10091": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLJS10115": {
+            "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "BLJS10120": {
             "config": "Video:\n  Frame limit: PS3 Native"
@@ -2262,7 +2319,7 @@
             "config": "Video:\n  Allow Host GPU Labels: true"
         },
         "BLJS10191": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLJS10197": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -2281,6 +2338,9 @@
         },
         "BLJS10226": {
             "config": "Video:\n  Anisotropic Filter Override: 0\n  Frame limit: 60"
+        },
+        "BLJS10231": {
+            "config": "Video:\n  Frame limit: PS3 Native"
         },
         "BLJS10238": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -2322,9 +2382,12 @@
             "config": "Video:\n  Disable Vertex Cache: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
         },
         "BLKS20241": {
-            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
         },
         "BLUD80018": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLUD80019": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30001": {
@@ -2338,6 +2401,9 @@
         },
         "BLUS30007": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLUS30008": {
+            "config": "Core:\n  SPU MMIO Delay Enabled: true"
         },
         "BLUS30009": {
             "config": "Video:\n  Resolution: 1920x1080"
@@ -2355,7 +2421,7 @@
             "config": "Video:\n  Disable Vertex Cache: true\n  Write Color Buffers: true"
         },
         "BLUS30022": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)"
+            "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle"
         },
         "BLUS30024": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Read Color Buffers: true\n  Write Color Buffers: true\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
@@ -2412,7 +2478,7 @@
             "config": "Video:\n  Shader Precision: Low"
         },
         "BLUS30066": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "BLUS30072": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
@@ -2451,13 +2517,13 @@
             "config": "Video:\n  Allow Host GPU Labels: true\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
         },
         "BLUS30103": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "VFS:\n  Emulate BD-ROM Read Speed: true\nVideo:\n  Write Color Buffers: true"
         },
         "BLUS30104": {
             "config": "Video:\n  Read Color Buffers: true"
         },
         "BLUS30105": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "VFS:\n  Emulate BD-ROM Read Speed: true\nVideo:\n  Write Color Buffers: true"
         },
         "BLUS30108": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -2507,6 +2573,9 @@
         "BLUS30161": {
             "config": "Video:\n  Frame limit: PS3 Native\n  Write Color Buffers: true"
         },
+        "BLUS30166": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
+        },
         "BLUS30178": {
             "config": "Video:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true"
         },
@@ -2539,6 +2608,9 @@
         },
         "BLUS30201": {
             "config": "Video:\n  Allow Host GPU Labels: true\n  Frame limit: PS3 Native\n  Read Color Buffers: true"
+        },
+        "BLUS30203": {
+            "config": "Core:\n  SPU MMIO Delay Enabled: true"
         },
         "BLUS30215": {
             "config": "Audio:\n  Enable Buffering: false\nVideo:\n  Write Color Buffers: true"
@@ -2601,7 +2673,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30331": {
-            "config": "Video:\n  Read Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nInput\/Output:\n  Mouse: Null"
         },
         "BLUS30342": {
             "config": "Video:\n  MSAA: Disabled\n  Write Color Buffers: true"
@@ -2715,12 +2787,18 @@
             "config": "Core:\n  SPU Decoder: Interpreter (dynamic)"
         },
         "BLUS30485": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLUS30489": {
             "config": "Video:\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
+        "BLUS30490": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
         "BLUS30491": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
+        "BLUS30500": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30501": {
@@ -2733,7 +2811,7 @@
             "config": "Video:\n  Read Color Buffers: true\n  Strict Rendering Mode: true\n  Write Color Buffers: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "BLUS30516": {
-            "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic\nCore:\n  PPU Decoder: Interpreter (static)"
+            "config": "VFS:\n  Emulate HDD Read Speed: true\nVideo:\n  Frame limit: Auto\n  Strict Rendering Mode: true\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "BLUS30517": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -2814,7 +2892,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30612": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "BLUS30614": {
             "config": "Core:\n  Accurate RSX reservation access: true\n  Accurate SPU DMA: true\n  RSX FIFO Fetch Accuracy: Ordered & Atomic\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true"
@@ -2839,6 +2917,9 @@
         },
         "BLUS30633": {
             "config": "Video:\n  Read Depth Buffer: true\n  Write Depth Buffer: true"
+        },
+        "BLUS30639": {
+            "config": "Core:\n  PPU Decoder: Interpreter (static)"
         },
         "BLUS30641": {
             "config": "Video:\n  Renderer: OpenGL"
@@ -2871,7 +2952,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "BLUS30701": {
-            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Read Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
         },
         "BLUS30707": {
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
@@ -2880,7 +2961,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "BLUS30710": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "BLUS30711": {
             "config": "Video:\n  MSAA: Disabled\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
@@ -2896,6 +2977,9 @@
         },
         "BLUS30723": {
             "config": "Core:\n  Disable SPU GETLLAR Spin Optimization: true"
+        },
+        "BLUS30724": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30725": {
             "config": "Core:\n  SPU Block Size: Mega\n  SPU XFloat Accuracy: Relaxed\nVideo:\n  Strict Rendering Mode: true"
@@ -2980,6 +3064,9 @@
         },
         "BLUS30882": {
             "config": "Video:\n  Frame limit: PS3 Native\n  Write Color Buffers: true"
+        },
+        "BLUS30888": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "BLUS30898": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  SPU Decoder: Interpreter (static)"
@@ -3128,6 +3215,9 @@
         "BLUS31168": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "BLUS31172": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
         "BLUS31175": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
         },
@@ -3153,7 +3243,7 @@
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BLUS31194": {
-            "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic\nCore:\n  PPU Decoder: Interpreter (static)"
+            "config": "VFS:\n  Emulate HDD Read Speed: true\nVideo:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "BLUS31197": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -3174,7 +3264,7 @@
             "config": "Video:\n  Read Color Buffers: true\n  Strict Rendering Mode: true\n  Write Color Buffers: true"
         },
         "BLUS31212": {
-            "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\nVideo:\n  Read Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "BLUS31213": {
             "config": "Video:\n  Frame limit: 60"
@@ -3308,6 +3398,9 @@
         "BLUS31612": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)"
         },
+        "BLUS41038": {
+            "config": "Core:\n  SPU XFloat Accuracy: Accurate"
+        },
         "BLUS41042": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
         },
@@ -3319,6 +3412,9 @@
         },
         "MRTC00014": {
             "config": "Core:\n  SPU XFloat Accuracy: Accurate"
+        },
+        "MRTC00016": {
+            "config": "Video:\n  Write Color Buffers: true\n  Read Color Buffers: true"
         },
         "NPEA00003": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -3404,6 +3500,9 @@
         "NPEA00304": {
             "config": "Input\/Output:\n  Move: Fake"
         },
+        "NPEA00307": {
+            "config": "Video:\n  Emulate Special Depth Comparison: true"
+        },
         "NPEA00308": {
             "config": "Video:\n  Resolution: 1920x1080"
         },
@@ -3429,7 +3528,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "NPEA00324": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Anisotropic Filter Override: 0\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPEA00327": {
             "config": "Video:\n  Frame limit: PS3 Native\n  Write Color Buffers: true"
@@ -3462,7 +3561,7 @@
             "config": "Core:\n  SPU XFloat Accuracy: Approximate"
         },
         "NPEA00362": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "NPEA00363": {
             "config": "Video:\n  Emulate Special Depth Comparison: true\n  MSAA: Disabled\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
@@ -3472,6 +3571,9 @@
         },
         "NPEA00365": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Read Depth Buffer: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
+        },
+        "NPEA00371": {
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
         },
         "NPEA00374": {
             "config": "Audio:\n  Enable Buffering: false\n  Microphone Type: SingStar"
@@ -3519,7 +3621,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Read Depth Buffer: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "NPEA00437": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPEA00438": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host"
@@ -3660,10 +3762,10 @@
             "config": "Video:\n  Anisotropic Filter Override: 16\n  MSAA: Disabled\n  Read Color Buffers: true\n  Write Color Buffers: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
         },
         "NPEA90034": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPEA90041": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPEA90042": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -3702,7 +3804,7 @@
             "config": "Video:\n  Emulate Special Depth Comparison: true\n  Write Color Buffers: true"
         },
         "NPEA90077": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPEA90078": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -3735,7 +3837,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host"
         },
         "NPEA90098": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPEA90101": {
             "config": "Video:\n  Resolution: 1920x1080"
@@ -3953,11 +4055,17 @@
         "NPEB00771": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "NPEB00772": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
+        },
         "NPEB00786": {
             "config": "Video:\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "NPEB00788": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Write Color Buffers: true\nCore:\n  Sleep Timers Accuracy: As Host"
+        },
+        "NPEB00813": {
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPEB00822": {
             "config": "Video:\n  Frame limit: PS3 Native\n  Write Color Buffers: true"
@@ -4038,7 +4146,7 @@
             "config": "Video:\n  Handle RSX Memory Tiling: true\n  Multithreaded RSX: true\n  Write Color Buffers: true"
         },
         "NPEB01055": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Anisotropic Filter Override: 0\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "NPEB01072": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -4050,7 +4158,7 @@
             "config": "Video:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "NPEB01096": {
-            "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
+            "config": "Core:\n  Accurate RSX reservation access: true\n  MFC Commands Shuffling Limit: 1\nVideo:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Write Depth Buffer: true"
         },
         "NPEB01099": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Read Color Buffers: true\n  Write Color Buffers: true"
@@ -4137,7 +4245,7 @@
             "config": "Video:\n  Frame limit: PS3 Native"
         },
         "NPEB01322": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Core:\n  MFC Commands Shuffling Limit: 1\nVideo:\n  Write Color Buffers: true"
         },
         "NPEB01327": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -4175,6 +4283,12 @@
         "NPEB01386": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
+        "NPEB01388": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPEB01389": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
         "NPEB01391": {
             "config": "Video:\n  Read Color Buffers: true\n  Strict Rendering Mode: true\n  Write Color Buffers: true"
         },
@@ -4186,6 +4300,9 @@
         },
         "NPEB01404": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Shader Mode: Legacy Recompiler (single-threaded)\n  Write Color Buffers: true\nCore:\n  SPU Decoder: Recompiler (ASMJIT)"
+        },
+        "NPEB01406": {
+            "config": "Video:\n  Write Color Buffers: true"
         },
         "NPEB01407": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -4313,6 +4430,9 @@
         "NPEB02269": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "NPEB02321": {
+            "config": "Input\/Output:\n  Mouse: Null"
+        },
         "NPEB02436": {
             "config": "Video:\n  Write Color Buffers: true"
         },
@@ -4350,7 +4470,7 @@
             "config": "Video:\n  Read Color Buffers: true"
         },
         "NPEB90042": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "NPEB90043": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)"
@@ -4387,6 +4507,9 @@
         },
         "NPEB90099": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "NPEB90102": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
         },
         "NPEB90106": {
             "config": "Video:\n  Frame limit: PS3 Native"
@@ -4548,10 +4671,10 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "NPEB90337": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPEB90343": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPEB90350": {
             "config": "Core:\n  SPU XFloat Accuracy: Relaxed"
@@ -4581,7 +4704,7 @@
             "config": "Video:\n  Anisotropic Filter Override: 0"
         },
         "NPEB90385": {
-            "config": "Video:\n  Anisotropic Filter Override: 0\n  Write Color Buffers: true"
+            "config": "Video:\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "NPEB90386": {
             "config": "Input\/Output:\n  Mouse: Null"
@@ -4590,7 +4713,7 @@
             "config": "Audio:\n  Audio Format: Automatic\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
         },
         "NPEB90391": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "NPEB90392": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -4710,7 +4833,7 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "NPHA80060": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPHA80067": {
             "config": "Video:\n  MSAA: Auto\n  Write Color Buffers: true"
@@ -4749,7 +4872,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
         },
         "NPHA80163": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPHA80167": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
@@ -4881,13 +5004,13 @@
             "config": "Video:\n  Strict Rendering Mode: true"
         },
         "NPHB00369": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPHB00440": {
             "config": "Video:\n  Disable Vertex Cache: true\n  Read Color Buffers: true\n  Shader Mode: Legacy Recompiler (single-threaded)\n  Write Color Buffers: true\nCore:\n  SPU XFloat Accuracy: Approximate"
         },
         "NPHB00446": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPHB00451": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -4982,11 +5105,14 @@
         "NPJA90063": {
             "config": "Video:\n  Emulate Special Depth Comparison: true\n  MSAA: Disabled\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  SPU Block Size: Mega"
         },
+        "NPJA90067": {
+            "config": "Video:\n  Disable Vertex Cache: true"
+        },
         "NPJA90090": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "NPJA90092": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPJA90097": {
             "config": "Video:\n  MSAA: Auto\n  Write Color Buffers: true"
@@ -5013,7 +5139,7 @@
             "config": "Input\/Output:\n  Move: Fake"
         },
         "NPJA90158": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPJA90176": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
@@ -5096,6 +5222,21 @@
         "NPJB00273": {
             "config": "Video:\n  Anisotropic Filter Override: 0\n  Write Color Buffers: true"
         },
+        "NPJB00404": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
+        "NPJB00416": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPJB00420": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPJB00421": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPJB00431": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
+        },
         "NPJB00435": {
             "config": "Audio:\n  Enable Buffering: false"
         },
@@ -5126,6 +5267,9 @@
         "NPJB00752": {
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\nVideo:\n  Write Color Buffers: true"
         },
+        "NPJB00759": {
+            "config": "Input\/Output:\n  Mouse: Null"
+        },
         "NPJB00769": {
             "config": "Video:\n  Write Color Buffers: true"
         },
@@ -5151,7 +5295,7 @@
             "config": "Video:\n  Frame limit: Auto\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "NPJB90068": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "NPJB90100": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -5186,6 +5330,9 @@
         "NPJB90156": {
             "config": "Video:\n  Frame limit: PS3 Native"
         },
+        "NPJB90159": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
+        },
         "NPJB90162": {
             "config": "Video:\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Frame limit: PS3 Native\n  MSAA: Disabled\nCore:\n  SPU XFloat Accuracy: Relaxed\n  Sleep Timers Accuracy: As Host\n  Max SPURS Threads: 3"
         },
@@ -5200,6 +5347,9 @@
         },
         "NPJB90302": {
             "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPJB90345": {
+            "config": "Core:\n  SPU Block Size: Mega"
         },
         "NPJB90434": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -5283,7 +5433,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "NPUA07128": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPUA30046": {
             "config": "Video:\n  Disable Vertex Cache: true"
@@ -5328,10 +5478,10 @@
             "config": "Video:\n  MSAA: Disabled\n  Read Color Buffers: true\n  Write Color Buffers: true\nCore:\n  SPU XFloat Accuracy: Relaxed"
         },
         "NPUA70034": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPUA70041": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: false\n  Multithreaded RSX: false\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
+            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPUA70045": {
             "config": "Video:\n  MSAA: Auto\n  Write Color Buffers: true"
@@ -5379,10 +5529,10 @@
             "config": "Core:\n  Accurate RSX reservation access: true\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Disable Blit Engine Upscaling: true"
         },
         "NPUA70117": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPUA70127": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPUA70133": {
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
@@ -5427,7 +5577,7 @@
             "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPUA70169": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPUA70171": {
             "config": "Core:\n  SPU XFloat Accuracy: Approximate"
@@ -5451,7 +5601,7 @@
             "config": "Core:\n  Accurate RSX reservation access: true\nVideo:\n  Handle RSX Memory Tiling: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Write Depth Buffer: true\n  Accurate ZCULL stats: true\n  Relaxed ZCULL Sync: false"
         },
         "NPUA70192": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "NPUA70204": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -5523,7 +5673,7 @@
             "config": "Video:\n  Frame limit: 60"
         },
         "NPUA80079": {
-            "config": "Core:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
+            "config": "Input\/Output:\n  Keyboard: Basic\nCore:\n  SPU Block Size: Mega\n  Sleep Timers Accuracy: As Host\nVideo:\n  Strict Rendering Mode: true"
         },
         "NPUA80100": {
             "config": "Video:\n  Read Color Buffers: true"
@@ -5613,7 +5763,7 @@
             "config": "Video:\n  Allow Host GPU Labels: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "NPUA80662": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Handle RSX Memory Tiling: true\n  Write Color Buffers: true"
         },
         "NPUA80663": {
             "config": "Video:\n  Frame limit: 60"
@@ -5794,6 +5944,9 @@
         },
         "NPUB30392": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "NPUB30393": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
         },
         "NPUB30418": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -6119,6 +6272,12 @@
         "NPUB31188": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
         },
+        "NPUB31193": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
+        "NPUB31194": {
+            "config": "Video:\n  Frame limit: PS3 Native"
+        },
         "NPUB31200": {
             "config": "Video:\n  Write Color Buffers: true"
         },
@@ -6147,7 +6306,7 @@
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Read Color Buffers: true\n  Write Color Buffers: true"
         },
         "NPUB31245": {
-            "config": "Video:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic\nCore:\n  PPU Decoder: Interpreter (static)"
+            "config": "VFS:\n  Emulate HDD Read Speed: true\nVideo:\n  Frame limit: Auto\n  Write Color Buffers: true\nInput\/Output:\n  Keyboard: Basic"
         },
         "NPUB31246": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Read Color Buffers: true\n  Write Color Buffers: true"
@@ -6159,6 +6318,9 @@
             "config": "Video:\n  Write Color Buffers: true"
         },
         "NPUB31249": {
+            "config": "Video:\n  Write Color Buffers: true"
+        },
+        "NPUB31250": {
             "config": "Video:\n  Write Color Buffers: true"
         },
         "NPUB31251": {
@@ -6311,6 +6473,9 @@
         "NPUB31720": {
             "config": "Video:\n  Write Color Buffers: true"
         },
+        "NPUB31749": {
+            "config": "Input\/Output:\n  Mouse: Null"
+        },
         "NPUB31837": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
         },
@@ -6328,6 +6493,9 @@
         },
         "NPUB31864": {
             "config": "Core:\n  PPU Decoder: Interpreter (static)"
+        },
+        "NPUB50101": {
+            "config": "Video:\n  Frame limit: PS3 Native"
         },
         "NPUB90003": {
             "config": "Video:\n  Resolution: 1920x1080"
@@ -6348,7 +6516,7 @@
             "config": "Video:\n  Emulate Special Depth Comparison: true\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle"
         },
         "NPUB90033": {
-            "config": "Video:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false\nCore:\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host"
+            "config": "Core:\n  Accurate SPU DMA: true\n  Libraries Control:\n    - libvdec.sprx:lle\n  Max SPURS Threads: 4\n  Sleep Timers Accuracy: As Host\nVideo:\n  Vulkan:\n    Asynchronous Texture Streaming: true\n  Multithreaded RSX: true\n  Shader Precision: Ultra\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: false"
         },
         "NPUB90035": {
             "config": "Video:\n  Write Color Buffers: true"
@@ -6427,6 +6595,9 @@
         },
         "NPUB90151": {
             "config": "Video:\n  Write Color Buffers: true"
+        },
+        "NPUB90156": {
+            "config": "VFS:\n  Emulate HDD Read Speed: true"
         },
         "NPUB90167": {
             "config": "Audio:\n  Enable Buffering: false\nVideo:\n  Write Color Buffers: true"
@@ -6585,7 +6756,7 @@
             "config": "Core:\n  SPU Decoder: Recompiler (ASMJIT)\nVideo:\n  Write Color Buffers: true"
         },
         "NPUB90567": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPUB90578": {
             "config": "Video:\n  Frame limit: Auto"
@@ -6594,7 +6765,7 @@
             "config": "Video:\n  Multithreaded RSX: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true\nCore:\n  Sleep Timers Accuracy: As Host"
         },
         "NPUB90604": {
-            "config": "Core:\n  SPU Decoder: Interpreter (static)\nVideo:\n  Write Color Buffers: true"
+            "config": "Video:\n  Read Color Buffers: true\nCore:\n  SPU Block Size: Mega"
         },
         "NPUB90612": {
             "config": "Video:\n  Anisotropic Filter Override: 0"
@@ -6609,7 +6780,7 @@
             "config": "Core:\n  Libraries Control:\n    - libvdec.sprx:lle\n  RSX FIFO Fetch Accuracy: Ordered & Atomic\n  Sleep Timers Accuracy: As Host\nVideo:\n  Frame limit: Infinite\n  Handle RSX Memory Tiling: true\n  Multithreaded RSX: true\n  Read Color Buffers: true\n  Write Color Buffers: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
         },
         "NPUB90651": {
-            "config": "Video:\n  Allow Host GPU Labels: true\n  Strict Rendering Mode: true\n  Accurate ZCULL stats: false\n  Relaxed ZCULL Sync: true"
+            "config": "Video:\n  Allow Host GPU Labels: true\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "NPUB90655": {
             "config": "Core:\n  SPU XFloat Accuracy: Relaxed"
@@ -6630,7 +6801,7 @@
             "config": "Video:\n  Frame limit: PS3 Native\n  Write Color Buffers: true"
         },
         "NPUB90707": {
-            "config": "Video:\n  Write Color Buffers: true"
+            "config": "Video:\n  Shader Precision: Ultra\n  Write Color Buffers: true"
         },
         "NPUB90711": {
             "config": "Video:\n  Read Color Buffers: true\n  Write Color Buffers: true"

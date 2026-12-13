@@ -60,6 +60,8 @@ void jit_announce(auto* func, usz size, std::string_view name)
 	jit_announce(uptr(func), size, name);
 }
 
+inline constexpr u32 g_gateway_scratch_size = 64 * 1024;
+
 enum class jit_class
 {
 	ppu_code,
@@ -524,6 +526,7 @@ namespace llvm
 {
 	class LLVMContext;
 	class ExecutionEngine;
+	class MemoryBuffer;
 	class Module;
 	class StringRef;
 }
@@ -575,12 +578,13 @@ public:
 
 	// Add object (path to obj file)
 	bool add(const std::string& path);
+	bool add(std::unique_ptr<llvm::MemoryBuffer> object, const std::string& path);
 
 	// Update global mapping for a single value
 	void update_global_mapping(const std::string& name, u64 addr);
 
-	// Check object file
-	static bool check(const std::string& path);
+	// Load object file
+	static std::unique_ptr<llvm::MemoryBuffer> load_object(const std::string& path);
 
 	// Finalize
 	void fin();

@@ -127,6 +127,13 @@ struct retro_core_option_v2_definition option_defs_us[] = {
         "disabled"
     },
     {
+        "rpcs3_ppu_event_wakeup_delay", "PPU Event Wake-Up Delay", NULL,
+        "How long a PPU thread waits before it resumes after an SPU sends it an event, in microseconds, as in RPCS3. 0 by default; raising it may make a game more stable, at some cost in speed. Raise it 20 to 40 µs at a time until the game runs stable.",
+        NULL, "cpu",
+        { {"0", "0 (Default)"}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
+    },
+    {
         "rpcs3_disable_getllar_spin_opt", "Disable SPU GETLLAR Spin Optimization", NULL,
         "Turn off the detection of SPU busy-wait loops on GETLLAR. A few games need it off.",
         NULL, "cpu",

@@ -2,6 +2,11 @@
 
 What changed in the libretro core of this fork, newest first. Changes that come with a merge of upstream RPCS3 are in upstream's own history; a merge is noted here with the upstream build it brought in.
 
+## December 2026
+
+- Merged up to upstream RPCS3 build 20769 (v0.0.44), with the settings database of the same day. Among upstream's changes: the SPU fix for Minecraft and others crashing on Apple Silicon (RPCS3/rpcs3#20125, hadim, #14), and a rework of the RSX renderer, which now lives inside the RSX thread and could be swapped while a game runs. In the core it is not: the frontend owns the window and the GPU device, so a different renderer or GPU still takes a restart of the content. The save data list, PSN messages and the other dialogs are RPCS3's in-game ones, as upstream dropped the windows standalone RPCS3 had for them; when the save data list cannot be shown, the core picks for the player as before. OpenXR (VR headsets), new upstream, is not built into the core.
+- New option CPU > PPU Event Wake-Up Delay (0 µs by default, as in RPCS3), the setting standalone RPCS3 got in October: how long a PPU thread waits before it resumes after an SPU sends it an event. Raising it may make a game more stable.
+
 ## November 2026
 
 - The PS3 controller's Sixaxis works: a pad with a motion sensor, which the frontend reports through libretro's sensor interface, tilts and turns the DualShock 3 as standalone RPCS3 does for a DualSense. A pad without one leaves the Sixaxis at rest, as before. The sensors were read but never reached the game, and only when the frontend said at start that port 1 had them. Not tried with a real pad yet.

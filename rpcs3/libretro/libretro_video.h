@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Emu/RSX/GSFrameBase.h"
+#include "Emu/system_config.h"
 #include "libretro.h"
 
 #include <functional>
@@ -88,6 +89,10 @@ public:
     void hide() override;
     void show() override;
     void toggle_fullscreen() override;
+
+    // The frontend's video driver decides the backend; it does not change
+    // while the content runs.
+    video_renderer renderer() const override { return g_cfg.video.renderer; }
 
     void delete_context(draw_context_t ctx) override;
     draw_context_t make_context() override;

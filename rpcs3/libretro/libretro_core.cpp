@@ -49,7 +49,7 @@
 #include "Emu/RSX/VK/vkutils/swapchain.h"
 #include "libretro_vulkan.h"
 #endif
-#include "Emu/RSX/Null/NullGSRender.h"
+#include "Emu/RSX/Core/RSXRendererFactory.h"
 #include "Emu/IdManager.h"
 #include "Emu/VFS.h"
 #include "Emu/emu_callbacks.h"
@@ -337,8 +337,8 @@ static void libretro_check_frame_stall(bool new_frame)
         counters c{};
         if (rsx::thread* rsx = rsx::get_current_renderer())
         {
-            c.flips = rsx->int_flip_index;
-            c.vblanks = rsx->vblank_count;
+            c.flips = rsx->display_ctrl().get_flip_index();
+            c.vblanks = rsx->display_ctrl().get_vblank_count();
         }
         c.handed = libretro_sw_frames_presented();
         c.requested = g_libretro_vblank_requests;
@@ -1011,6 +1011,9 @@ static void libretro_apply_core_options()
     std::string driver_delay = get_option_value("rpcs3_driver_wakeup_delay", "0");
     g_cfg.video.driver_wakeup_delay.set(std::stoi(driver_delay));
 
+    // PPU Event Wake-Up Delay
+    g_cfg.core.ppu_event_wakeup_delay.set(std::stoi(get_option_value("rpcs3_ppu_event_wakeup_delay", "0")));
+
     // ==================== AUDIO ====================
     // cellAudio's own buffer and time stretching are off and not options:
     // RetroArch keeps the buffer, and cellAudio's on top of it is only latency
@@ -1252,66 +1255,11 @@ namespace
 static bool s_logs_hooked = false;
 static std::unique_ptr<logs::listener> s_file_logger;
 
-// Save data lists. A PS3 game asks the system to show its save list and waits
-// for the player's pick; RPCS3 answers with a Qt dialog the core does not have,
-// and without one every list operation was cancelled, so games could not save
-// or load (NNshi). The list is RPCS3's own in-game one, drawn into the picture
-// like the PS3's and driven with the pad. Only when that cannot be shown does
-// the core pick for the player: the first entry of the list the game asked
-// for - overwriting it when saving, or making a new save when the list is
-// empty and the game allows one; loading it, or nothing when the list is
-// empty. Nothing is ever picked for deletion. The "save / load this data?"
-// confirmation that follows is answered yes (g_cellsavedata_auto_confirm).
+// Save data lists are RPCS3's own in-game list, drawn into the picture like
+// the PS3's and driven with the pad; when it cannot be shown, cellSaveData
+// picks for the player (LIBRETRO_CORE there). The "save / load this data?"
+// confirmation that follows is answered yes.
 extern atomic_t<bool> g_cellsavedata_auto_confirm;
-
-namespace
-{
-    class libretro_save_dialog : public SaveDialogBase
-    {
-    public:
-        s32 ShowSaveDataList(const std::string& base_dir, std::vector<SaveDataEntry>& save_entries, s32 focused, u32 op, vm::ptr<CellSaveDataListSet> listSet, bool enable_overlay) override
-        {
-            constexpr u32 op_list_save = 4, op_list_load = 5, op_list_auto_save = 2, op_list_auto_load = 3;
-            const s32 count = static_cast<s32>(save_entries.size());
-
-            // What standalone RPCS3 does with its native interface enabled
-            if (auto manager = g_fxo->try_get<rsx::overlays::display_manager>())
-            {
-                const bool use_end = sysutil_send_system_cmd(CELL_SYSUTIL_DRAWING_BEGIN, 0) >= 0;
-                const s32 result = manager->create<rsx::overlays::save_dialog>()->show(base_dir, save_entries, focused, op, listSet, enable_overlay);
-                if (use_end)
-                    sysutil_send_system_cmd(CELL_SYSUTIL_DRAWING_END, 0);
-                if (result != rsx::overlays::user_interface::selection_code::error)
-                    return result;
-            }
-
-            if (op != op_list_save && op != op_list_load && op != op_list_auto_save && op != op_list_auto_load)
-                return -2; // deleting needs the list, and it could not be shown
-
-            const bool saving = op == op_list_save || op == op_list_auto_save;
-            const bool loading = op == op_list_load || op == op_list_auto_load;
-            s32 pick = -2; // cancel
-
-            if (saving)
-            {
-                if (count > 0)
-                    pick = 0;
-                else if (listSet && listSet->newData)
-                    pick = -1; // new save
-            }
-            else if (loading && count > 0)
-            {
-                pick = 0;
-            }
-
-            if (log_cb)
-                log_cb(RETRO_LOG_INFO, "RPCS3: save data list could not be shown (%s, %d entr%s): %s\n",
-                    saving ? "save" : loading ? "load" : "other", count, count == 1 ? "y" : "ies",
-                    pick == -2 ? "nothing picked" : pick == -1 ? "new save" : "the first entry");
-            return pick;
-        }
-    };
-}
 
 // RPCS3's in-game overlays look for their icons in the config dir first, and
 // standalone copies them there from next to the executable. The core carries
@@ -3495,25 +3443,6 @@ void retro_set_controller_port_device(unsigned port, unsigned device)
     libretro_input_set_controller(port, device);
 }
 
-// PSN messages have no window to be written or read in here; a game that
-// asks gets a cancel, as if the player had closed the window.
-namespace
-{
-    class libretro_sendmessage_dialog : public SendMessageDialogBase
-    {
-    public:
-        error_code Exec(message_data&, std::set<std::string>&) override { return CELL_CANCEL; }
-        void callback_handler(rpcn::NotificationType, const std::string&, bool) override {}
-    };
-
-    class libretro_recvmessage_dialog : public RecvMessageDialogBase
-    {
-    public:
-        error_code Exec(SceNpBasicMessageMainType, SceNpBasicMessageRecvOptions, SceNpBasicMessageRecvAction&, u64&) override { return CELL_CANCEL; }
-        void callback_handler(const shared_ptr<std::pair<std::string, message_data>>, u64) override {}
-    };
-}
-
 // Initialize emulator callbacks for libretro integration
 static void init_emu_callbacks()
 {
@@ -3571,30 +3500,19 @@ static void init_emu_callbacks()
 
     callbacks.init_gs_render = [](utils::serial* ar)
     {
-        switch (g_cfg.video.renderer.get())
-        {
-        case video_renderer::null:
-            g_fxo->init<rsx::thread, named_thread<NullGSRender>>(ar);
-            break;
-#ifndef LIBRETRO_NO_GL
-        case video_renderer::opengl:
-            g_fxo->init<rsx::thread, named_thread<GLGSRender>>(ar);
-            break;
-#endif
-#ifdef HAVE_VULKAN
-        // Missing until now, so asking for Vulkan quietly got the null
-        // renderer and no picture at all.
-        case video_renderer::vulkan:
-            g_fxo->init<rsx::thread, named_thread<VKGSRender>>(ar);
-            break;
-#endif
-        default:
-            g_fxo->init<rsx::thread, named_thread<NullGSRender>>(ar);
-            break;
-        }
+        // The RSX thread picks its backend from g_cfg.video.renderer itself
+        // (rsx::make_render_backend); one that is not built falls back to the next.
+        rsx::create_render_thread(ar);
     };
 
     callbacks.get_gs_frame = []() -> std::unique_ptr<GSFrameBase>
+    {
+        return std::make_unique<LibretroGSFrame>();
+    };
+
+    // Only asked for when the backend changes during a run, which the core
+    // does not do (RSXDisplayEngine); a device loss reuses the same frame.
+    callbacks.replace_gs_frame = []() -> std::unique_ptr<GSFrameBase>
     {
         return std::make_unique<LibretroGSFrame>();
     };
@@ -3672,26 +3590,12 @@ static void init_emu_callbacks()
 #endif
     };
 
-    callbacks.get_msg_dialog = []() -> std::shared_ptr<MsgDialogBase>
-    {
-        return nullptr;
-    };
-
     callbacks.get_osk_dialog = []() -> std::shared_ptr<OskDialogBase>
     {
         return nullptr;
     };
 
-    callbacks.get_save_dialog = []() -> std::unique_ptr<SaveDialogBase>
-    {
-        return std::make_unique<libretro_save_dialog>();
-    };
     g_cellsavedata_auto_confirm = true;
-
-    callbacks.get_trophy_notification_dialog = []() -> std::unique_ptr<TrophyNotificationBase>
-    {
-        return nullptr;
-    };
 
     callbacks.on_run = [](bool) {};
     callbacks.on_pause = []() {};
@@ -3781,8 +3685,6 @@ static void init_emu_callbacks()
     // it, cellPhotoDecode and the media library get a failure to report.
     callbacks.get_image_info = [](const std::string&, std::string&, s32&, s32&, s32&) { return false; };
     callbacks.get_scaled_image = [](const std::string&, s32, s32, s32&, s32&, u8*, bool) { return false; };
-    callbacks.get_sendmessage_dialog = []() -> std::shared_ptr<SendMessageDialogBase> { return std::make_shared<libretro_sendmessage_dialog>(); };
-    callbacks.get_recvmessage_dialog = []() -> std::shared_ptr<RecvMessageDialogBase> { return std::make_shared<libretro_recvmessage_dialog>(); };
     callbacks.enable_gamemode = [](bool) {};
 
     callbacks.update_emu_settings = []() {};

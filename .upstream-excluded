@@ -100,3 +100,11 @@ rpcs3/Input/sdl_camera_video_sink.h
 .github/workflows/pr-labels.yml
 scripts/win_build.ps1
 bin/fonts
+3rdparty/OpenXR
+.github/workflows/pr-ai-coauthors.yml
+.github/workflows/pr-gate.yml
+config/udev
+rpcs3/rpcs3.manifest
+rpcs3/rpcs3.mingw.rc
+rpcs3/Input/hid_instance.cpp
+rpcs3/Input/hid_instance.h
