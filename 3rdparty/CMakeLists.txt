@@ -306,4 +306,5 @@ add_library(3rdparty::soundtouch ALIAS soundtouch)
 add_library(3rdparty::miniupnpc ALIAS 3rdparty_miniupnpc)
 add_library(3rdparty::rtmidi ALIAS rtmidi)
 add_library(3rdparty::fusion ALIAS Fusion)
+add_library(3rdparty::openxr ALIAS ${OPENXR_TARGET})
 
