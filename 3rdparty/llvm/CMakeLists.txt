@@ -45,13 +45,19 @@ if(WITH_LLVM)
 			add_compile_definitions("$<$<COMPILE_LANGUAGE:CXX>:_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS>")
 		endif()
 
+		# libusb puts its version in the cache as PACKAGE_VERSION, and LLVM
+		# takes a PACKAGE_VERSION it finds as its own: its package then says
+		# 1.0.26 (Android, the only build of the core that builds LLVM).
+		set(PACKAGE_VERSION "")
+
 		# LLVM needs to be built out-of-tree
 		add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/llvm/llvm ${CMAKE_CURRENT_BINARY_DIR}/llvm_build EXCLUDE_FROM_ALL)
 		set(LLVM_DIR "${CMAKE_CURRENT_BINARY_DIR}/llvm_build/lib/cmake/llvm/")
 
 		set(STATIC_LINK_LLVM ON CACHE BOOL "Link against LLVM statically. This will get set to ON if you build LLVM from the submodule." FORCE)
 
-		find_package(LLVM 22.1 CONFIG)
+		# The submodule is LLVM 23.1 since upstream's update to 23.1.2
+		find_package(LLVM 23.1 CONFIG)
 		if(NOT LLVM_FOUND)
 			message(FATAL_ERROR "Couldn't build LLVM from the submodule. You might need to run `git submodule update --init`")
 		endif()
