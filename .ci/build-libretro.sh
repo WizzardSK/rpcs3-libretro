@@ -79,7 +79,8 @@ cmake ..                                               \
     -DSTATIC_LINK_LLVM=ON                              \
     -G Ninja
 
-ninja rpcs3_libretro
+# -k 0: one run lists every compile error, not only the first
+ninja -k 0 rpcs3_libretro
 
 CORE=rpcs3/libretro/rpcs3_libretro.so
 test -f "$CORE"
