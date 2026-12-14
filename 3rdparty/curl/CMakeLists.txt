@@ -15,6 +15,9 @@ else()
 	set(CURL_USE_WOLFSSL ON CACHE INTERNAL "")
 	set(CURL_USE_OPENSSL OFF CACHE INTERNAL "")
 	set(HTTP_ONLY ON CACHE INTERNAL "")
+	# HTTP_ONLY alone no longer keeps curl from linking WLDAP32 on Windows
+	set(CURL_DISABLE_LDAP ON CACHE INTERNAL "")
+	set(CURL_DISABLE_LDAPS ON CACHE INTERNAL "")
 	set(USE_LIBIDN2 OFF CACHE INTERNAL "") # Disabled because MacOS CI doesn't work otherwise
 	set(CURL_CA_PATH "none" CACHE INTERNAL "")
 	set(CURL_DISABLE_INSTALL ON CACHE INTERNAL "")
