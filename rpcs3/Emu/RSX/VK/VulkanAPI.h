@@ -40,7 +40,10 @@
 constexpr VkDriverId VK_DRIVER_ID_MESA_HONEYKRISP = static_cast<VkDriverId>(26);
 #endif
 
-#if VK_HEADER_VERSION < 287
+// libretro: upstream v0.0.44-20769 (33afa21f) guards this with < 287, but the
+// headers only define it from 1.4.330 on, so headers 287..329 (the buildbot's
+// Windows image) fail with an undeclared identifier.
+#if VK_HEADER_VERSION < 330
 constexpr VkDriverId VK_DRIVER_ID_MESA_KOSMICKRISP = static_cast<VkDriverId>(28);
 #endif
 
