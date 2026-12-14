@@ -345,6 +345,9 @@ jobs:
     # Each architecture on its own runner, so Homebrew's libraries are its own.
     name: libretro core macos-${{ matrix.arch }} (experimental)
     runs-on: ${{ matrix.runner }}
+    # Homebrew has no bottles for Intel macOS any more (Tier 3): llvm@21 is
+    # built from source there and held whole runs for six hours
+    timeout-minutes: 150
     strategy:
       fail-fast: false
       matrix:
