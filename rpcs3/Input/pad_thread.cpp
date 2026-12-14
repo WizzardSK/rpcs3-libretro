@@ -235,8 +235,15 @@ void pad_thread::Init()
 	}
 
 	// Initialize active mouse and keyboard. Activate pad handler for the devices that are mapped in a keyboard pad handler.
+#ifdef LIBRETRO_CORE
+	// No keyboard pad handler: the frontend's keyboard and mouse reach the
+	// game as the emulated devices
+	const bool keyboard_used = false;
+	const bool mouse_used = false;
+#else
 	const bool keyboard_used = keyptr && keyptr->is_keyboard_used();
 	const bool mouse_used = keyptr && keyptr->is_mouse_used();
+#endif
 
 	input::active_mouse_and_keyboard kbm_mode = input::active_mouse_and_keyboard::emulated;
 
@@ -947,7 +954,7 @@ void pad_thread::set_target_window(void* window)
 {
 	m_curwindow = window;
 
-#ifndef ANDROID
+#if !defined(ANDROID) && !defined(LIBRETRO_CORE)
 	for (const auto& [type, handler] : m_handlers)
 	{
 		if (type == pad_handler::keyboard)

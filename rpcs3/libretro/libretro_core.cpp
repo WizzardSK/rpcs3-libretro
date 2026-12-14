@@ -2894,14 +2894,13 @@ bool retro_load_game(const struct retro_game_info* game)
     g_cfg.audio.channel_layout.set(audio_channel_layout::stereo);
 
 
-    // RPCS3's native interface draws what a PS3 draws over the game - message
+    // The native interface draws what a PS3 draws over the game - message
     // dialogs ("install game data?", errors), save data lists, the on-screen
-    // keyboard - into the picture, driven with the pad. Without it every one of
-    // those calls failed at once, as there is no Qt dialog to fall back to
-    // (NNshi). It was off because its icons were missing, which the core now
-    // installs (install_ui_icons). The software present reads the picture back
-    // before the overlays are drawn on the output, unless it records with them.
-    g_cfg.misc.use_native_interface.set(true);
+    // keyboard - into the picture, driven with the pad. It is always on now;
+    // its icons come from install_ui_icons. The software present reads the
+    // picture back before the overlays are drawn on the output, unless it
+    // records with them.
+    g_cfg.video.ui.render_native_interface.set(true);
     g_cfg.video.record_with_overlays.set(true);
     g_cfg.misc.show_shader_compilation_hint.set(false);
     g_cfg.misc.show_ppu_compilation_hint.set(false);
