@@ -24,7 +24,18 @@ else()
     set(RPCS3_RTMIDI_SAVED_ANDROID "${ANDROID}")
     set(ANDROID FALSE)
   endif()
+  # RtMidi 6.1 runs its ALSA hotplug regression test as part of building the
+  # library, and fails the build when it fails. On the buildbot's Linux runners
+  # the test's ALSA sequencer calls end in "Input/output error" rather than in
+  # the skip it has for a missing sequencer, so the core never gets built.
+  # The test only checks RtMidi itself; it is skipped here the one way the
+  # library offers, which is to say it is being cross-compiled. JACK, the other
+  # thing that looks at that, is off above either way.
+  set(RPCS3_RTMIDI_SAVED_CROSSCOMPILING "${CMAKE_CROSSCOMPILING}")
+  set(CMAKE_CROSSCOMPILING TRUE)
   add_subdirectory(rtmidi EXCLUDE_FROM_ALL)
+  set(CMAKE_CROSSCOMPILING "${RPCS3_RTMIDI_SAVED_CROSSCOMPILING}")
+  unset(RPCS3_RTMIDI_SAVED_CROSSCOMPILING)
   if(DEFINED RPCS3_RTMIDI_SAVED_ANDROID)
     set(ANDROID "${RPCS3_RTMIDI_SAVED_ANDROID}")
     unset(RPCS3_RTMIDI_SAVED_ANDROID)
