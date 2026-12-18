@@ -80,6 +80,9 @@ extern "C" {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_AR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_AR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_AR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_AR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_AR NULL
+#define OPTION_VAL_0_AR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_AR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_AR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_AR NULL
@@ -220,7 +223,6 @@ extern "C" {
 #define OPTION_VAL_AS_PS3_AR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_AR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_AR NULL
-#define OPTION_VAL_0_AR NULL
 #define RPCS3_VBLANK_RATE_LABEL_AR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_AR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_AR NULL
@@ -477,6 +479,13 @@ struct retro_core_option_v2_definition option_defs_ar[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_AR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_AR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_AR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_AR, NULL,
@@ -1170,6 +1179,9 @@ struct retro_core_options_v2 options_ar = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_AST NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_AST NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_AST NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_AST NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_AST NULL
+#define OPTION_VAL_0_AST NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_AST NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_AST NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_AST NULL
@@ -1310,7 +1322,6 @@ struct retro_core_options_v2 options_ar = {
 #define OPTION_VAL_AS_PS3_AST NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_AST NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_AST NULL
-#define OPTION_VAL_0_AST NULL
 #define RPCS3_VBLANK_RATE_LABEL_AST NULL
 #define RPCS3_VBLANK_RATE_INFO_0_AST NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_AST NULL
@@ -1567,6 +1578,13 @@ struct retro_core_option_v2_definition option_defs_ast[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_AST, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_AST,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_AST}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_AST, NULL,
@@ -2260,6 +2278,9 @@ struct retro_core_options_v2 options_ast = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_BE NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_BE NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_BE NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_BE NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_BE NULL
+#define OPTION_VAL_0_BE NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_BE NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_BE NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_BE NULL
@@ -2400,7 +2421,6 @@ struct retro_core_options_v2 options_ast = {
 #define OPTION_VAL_AS_PS3_BE NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_BE NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_BE NULL
-#define OPTION_VAL_0_BE NULL
 #define RPCS3_VBLANK_RATE_LABEL_BE NULL
 #define RPCS3_VBLANK_RATE_INFO_0_BE NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_BE NULL
@@ -2657,6 +2677,13 @@ struct retro_core_option_v2_definition option_defs_be[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_BE, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_BE,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_BE}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_BE, NULL,
@@ -3350,6 +3377,9 @@ struct retro_core_options_v2 options_be = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_BG NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_BG NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_BG NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_BG NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_BG NULL
+#define OPTION_VAL_0_BG NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_BG NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_BG NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_BG NULL
@@ -3490,7 +3520,6 @@ struct retro_core_options_v2 options_be = {
 #define OPTION_VAL_AS_PS3_BG NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_BG NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_BG NULL
-#define OPTION_VAL_0_BG NULL
 #define RPCS3_VBLANK_RATE_LABEL_BG NULL
 #define RPCS3_VBLANK_RATE_INFO_0_BG NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_BG NULL
@@ -3747,6 +3776,13 @@ struct retro_core_option_v2_definition option_defs_bg[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_BG, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_BG,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_BG}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_BG, NULL,
@@ -4440,6 +4476,9 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CA NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CA "Retardar comenades MFC estranys"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CA "Retarda cada segona ordre MFC (SPU DMA), tal com es fa a RPCS3. Només per als pocs jocs que ho necessiten."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CA NULL
+#define OPTION_VAL_0_CA "0 (Per defecte)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CA "Deshabilita l'optimització de SPU GETLLAR Spin"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CA "Desactiveu la detecció de bucles d'espera activa (busy-wait loops) de l'SPU a GETLLAR. Alguns jocs requereixen que estigui desactivada."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CA "Emula la velocitat real de lectura del disc dur"
@@ -4580,7 +4619,6 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_AS_PS3_CA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CA "Retard en avisar al controlador"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CA "Retard de reactivació del controlador en microsegons. Per defecte és 0, tal com a RPCS3; augmenteu-lo només quan un joc ho requereixi."
-#define OPTION_VAL_0_CA "0 (Per defecte)"
 #define RPCS3_VBLANK_RATE_LABEL_CA "Freqüència de VBLANK"
 #define RPCS3_VBLANK_RATE_INFO_0_CA "La freqüència de refresc de la PS3, expressada en Hz. També és la taxa de fotogrames que el nucli sol·licita a RetroArch, la qual entra en vigor en carregar el contingut; els jocs que poden funcionar a més de 60 FPS requereixen una pantalla amb una freqüència de refresc prou elevada. L'opció «From List» duplica la taxa de Vblank per als jocs compatibles que figuren al fitxer `vblank_unlock.txt`, situat a `system/rpcs3`. És possible que hagis d'aplicar pedaços específics per a cada joc."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_CA NULL
@@ -4837,6 +4875,13 @@ struct retro_core_option_v2_definition option_defs_ca[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CA, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CA,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_CA}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CA, NULL,
@@ -5530,6 +5575,9 @@ struct retro_core_options_v2 options_ca = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CHS "模拟 PS3 开发/调试主机（具备更多内存与调试功能），而非零售版主机。仅适用于有特殊需求的软件，其他情况不建议开启。"
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CHS "延迟每个奇数 MFC 指令"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CHS "延迟每隔一个（即奇数次）MFC (SPU DMA) 指令（同 RPCS3）。仅适用于少数需要此设置的游戏。"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CHS NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CHS NULL
+#define OPTION_VAL_0_CHS "0（默认）"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CHS "禁用 SPU GETLLAR 自旋优化"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CHS "关闭针对 GETLLAR 的 SPU 忙等待 (busy-wait) 循环检测。少数游戏需要关闭此优化。"
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CHS "模拟硬盘读取速度"
@@ -5670,7 +5718,6 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_AS_PS3_CHS "原生 PS3 模式 (PS3)"
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CHS "驱动唤醒延迟"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CHS "驱动唤醒延迟时间（微秒）。默认为 0（遵循 RPCS3 逻辑）；仅在特定游戏需要时提高该值。"
-#define OPTION_VAL_0_CHS "0（默认）"
 #define RPCS3_VBLANK_RATE_LABEL_CHS "场消隐频率 (VBlank)"
 #define RPCS3_VBLANK_RATE_INFO_0_CHS "PS3 的刷新率（单位：Hz）。这也是核心向 RetroArch 请求的目标帧率，将在加载游戏内容时生效；能突破 60 FPS 运行的游戏需要高刷新率显示器的支持。“来自列表”选项会为 system/rpcs3/vblank_unlock.txt 文件中列出的支持游戏将场消隐 (VBlank) 频率翻倍。您可能还需要针对特定游戏打上帧率解锁补丁。"
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_CHS NULL
@@ -5927,6 +5974,13 @@ struct retro_core_option_v2_definition option_defs_chs[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CHS, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CHS,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_CHS}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CHS, NULL,
@@ -6620,6 +6674,9 @@ struct retro_core_options_v2 options_chs = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CHT NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CHT NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CHT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CHT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CHT NULL
+#define OPTION_VAL_0_CHT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CHT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CHT NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CHT NULL
@@ -6760,7 +6817,6 @@ struct retro_core_options_v2 options_chs = {
 #define OPTION_VAL_AS_PS3_CHT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CHT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CHT NULL
-#define OPTION_VAL_0_CHT NULL
 #define RPCS3_VBLANK_RATE_LABEL_CHT NULL
 #define RPCS3_VBLANK_RATE_INFO_0_CHT NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_CHT NULL
@@ -7017,6 +7073,13 @@ struct retro_core_option_v2_definition option_defs_cht[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CHT, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CHT,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_CHT}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CHT, NULL,
@@ -7710,6 +7773,9 @@ struct retro_core_options_v2 options_cht = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CS NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CS NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CS NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CS NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CS NULL
+#define OPTION_VAL_0_CS NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CS NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CS NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CS NULL
@@ -7850,7 +7916,6 @@ struct retro_core_options_v2 options_cht = {
 #define OPTION_VAL_AS_PS3_CS NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CS NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CS NULL
-#define OPTION_VAL_0_CS NULL
 #define RPCS3_VBLANK_RATE_LABEL_CS NULL
 #define RPCS3_VBLANK_RATE_INFO_0_CS NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_CS NULL
@@ -8107,6 +8172,13 @@ struct retro_core_option_v2_definition option_defs_cs[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CS, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CS,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_CS}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CS, NULL,
@@ -8800,6 +8872,9 @@ struct retro_core_options_v2 options_cs = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CY NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CY NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CY NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CY NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CY NULL
+#define OPTION_VAL_0_CY NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CY NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CY NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CY NULL
@@ -8940,7 +9015,6 @@ struct retro_core_options_v2 options_cs = {
 #define OPTION_VAL_AS_PS3_CY NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_CY NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_CY NULL
-#define OPTION_VAL_0_CY NULL
 #define RPCS3_VBLANK_RATE_LABEL_CY NULL
 #define RPCS3_VBLANK_RATE_INFO_0_CY NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_CY NULL
@@ -9197,6 +9271,13 @@ struct retro_core_option_v2_definition option_defs_cy[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CY, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CY,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_CY}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CY, NULL,
@@ -9890,6 +9971,9 @@ struct retro_core_options_v2 options_cy = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_DA NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_DA NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_DA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_DA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_DA NULL
+#define OPTION_VAL_0_DA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_DA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_DA NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_DA NULL
@@ -10030,7 +10114,6 @@ struct retro_core_options_v2 options_cy = {
 #define OPTION_VAL_AS_PS3_DA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_DA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_DA NULL
-#define OPTION_VAL_0_DA NULL
 #define RPCS3_VBLANK_RATE_LABEL_DA NULL
 #define RPCS3_VBLANK_RATE_INFO_0_DA NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_DA NULL
@@ -10287,6 +10370,13 @@ struct retro_core_option_v2_definition option_defs_da[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_DA, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_DA,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_DA}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_DA, NULL,
@@ -10980,6 +11070,9 @@ struct retro_core_options_v2 options_da = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_DE "Simuliert eine PS3-Debugkonsole (mehr Speicher- und Debuggerfunktionen) anstelle einer handelsüblichen Konsole. Nur für Software verwenden, die dies benötigt; ansonsten nicht empfohlen."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_DE "Jeden ungeraden MFC-Befehl verzögern"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_DE "Verzögert jeden zweiten MFC-Befehl (SPU-DMA), wie bei RPCS3. Nur für die wenigen Spiele verwenden, die dies benötigen."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_DE NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_DE NULL
+#define OPTION_VAL_0_DE "0 (Standard)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_DE "SPU-GETLLAR-Spin-Optimierung deaktivieren"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_DE "Deaktiviert die Erkennung von SPU-Busy-Wait-Schleifen bei GETLLAR. Bei einigen Spielen muss diese Option deaktiviert sein."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_DE "Lesegeschwindigkeit der Festplatte emulieren"
@@ -11120,7 +11213,6 @@ struct retro_core_options_v2 options_da = {
 #define OPTION_VAL_AS_PS3_DE NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_DE "Aufweckverzögerung des Treibers"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_DE "Verzögerung für das Aufwecken des Treibers in Mikrosekunden. Standardmäßig 0, wie bei RPCS3; nur erhöhen, wenn ein Spiel dies erfordert."
-#define OPTION_VAL_0_DE "0 (Standard)"
 #define RPCS3_VBLANK_RATE_LABEL_DE "VBlank-Frequenz"
 #define RPCS3_VBLANK_RATE_INFO_0_DE "Die Bildwiederholrate der PS3 in Hz. Sie entspricht auch der Bildrate, die der Core bei RetroArch anfordert, und wird wirksam, sobald Inhalte geladen werden. Spiele, die mit mehr als 60 FPS laufen können, benötigen ein Display mit entsprechend hoher Bildwiederholrate. Bei „Aus der Liste“ wird die Vblank-Rate für unterstützte Spiele verdoppelt, die in der Datei vblank_unlock.txt unter system/rpcs3 aufgeführt sind. Möglicherweise müssen spielespezifische Patches angewendet werden."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_DE NULL
@@ -11377,6 +11469,13 @@ struct retro_core_option_v2_definition option_defs_de[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_DE, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_DE,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_DE}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_DE, NULL,
@@ -12070,6 +12169,9 @@ struct retro_core_options_v2 options_de = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_EL NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_EL NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_EL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EL NULL
+#define OPTION_VAL_0_EL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_EL NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_EL NULL
@@ -12210,7 +12312,6 @@ struct retro_core_options_v2 options_de = {
 #define OPTION_VAL_AS_PS3_EL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_EL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_EL NULL
-#define OPTION_VAL_0_EL NULL
 #define RPCS3_VBLANK_RATE_LABEL_EL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_EL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_EL NULL
@@ -12467,6 +12568,13 @@ struct retro_core_option_v2_definition option_defs_el[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EL, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EL,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_EL}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EL, NULL,
@@ -13160,6 +13268,9 @@ struct retro_core_options_v2 options_el = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_EN NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_EN NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_EN NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EN NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EN NULL
+#define OPTION_VAL_0_EN NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EN NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_EN NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_EN NULL
@@ -13300,7 +13411,6 @@ struct retro_core_options_v2 options_el = {
 #define OPTION_VAL_AS_PS3_EN NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_EN NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_EN NULL
-#define OPTION_VAL_0_EN NULL
 #define RPCS3_VBLANK_RATE_LABEL_EN NULL
 #define RPCS3_VBLANK_RATE_INFO_0_EN NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_EN NULL
@@ -13557,6 +13667,13 @@ struct retro_core_option_v2_definition option_defs_en[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EN, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EN,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_EN}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EN, NULL,
@@ -14250,6 +14367,9 @@ struct retro_core_options_v2 options_en = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_EO NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_EO NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_EO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EO NULL
+#define OPTION_VAL_0_EO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_EO NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_EO NULL
@@ -14390,7 +14510,6 @@ struct retro_core_options_v2 options_en = {
 #define OPTION_VAL_AS_PS3_EO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_EO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_EO NULL
-#define OPTION_VAL_0_EO NULL
 #define RPCS3_VBLANK_RATE_LABEL_EO NULL
 #define RPCS3_VBLANK_RATE_INFO_0_EO NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_EO NULL
@@ -14647,6 +14766,13 @@ struct retro_core_option_v2_definition option_defs_eo[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_EO, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_EO,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_EO}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_EO, NULL,
@@ -15340,6 +15466,9 @@ struct retro_core_options_v2 options_eo = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_ES "Emula una consola PS3 de depuración (con más memoria y características de depuración) en vez de una versión comercial. Solo debes activar esta opción para aquellos programas que lo necesiten, no se recomienda activarla en la mayoría de casos."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_ES "Retrasar comandos MFC impares"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_ES "Retrasa uno de cada dos comandos MFC (del DMA de la SPU) tal y como haría RPCS3. Utilizar únicamente con los pocos juegos que necesitan esta opción."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_ES NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_ES NULL
+#define OPTION_VAL_0_ES "0 (valor predeterminado)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_ES "Desactivar optimización de SPU GETLLAR Spin"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_ES "Desactiva la detección de los bucles de eventos ocupados de la SPU en GETLLAR. Unos pocos juegos necesitan que esta opción esté desactivada."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_ES "Emular velocidad de lectura del disco duro"
@@ -15480,7 +15609,6 @@ struct retro_core_options_v2 options_eo = {
 #define OPTION_VAL_AS_PS3_ES NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_ES "Retardo para llamar al controlador"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_ES "El retardo para llamar al controlador en microsegundos. El valor predeterminado es de 0, al igual que en RPCS3; solo debes aumentar este valor si lo necesita un juego."
-#define OPTION_VAL_0_ES "0 (valor predeterminado)"
 #define RPCS3_VBLANK_RATE_LABEL_ES "Frecuencia de VBLANKs"
 #define RPCS3_VBLANK_RATE_INFO_0_ES "Establece la frecuencia de actualización de PS3 en hercios. También indica la velocidad de fotogramas que solicitará el núcleo a RetroArch, que surtirá efecto cuando se cargue un contenido; los juegos que puedan ejecutarse por encima de 60 FPS necesitarán una pantalla capaz de mostrar dicha velocidad. Según la lista duplicará la frecuencia de VBLANKs en aquellos juegos que se encuentren listados en el archivo vblank_unlock.txt, dentro de la carpeta system/rpcs3. Es posible que debas aplicar parches según el juego."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_ES NULL
@@ -15737,6 +15865,13 @@ struct retro_core_option_v2_definition option_defs_es[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_ES, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_ES,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_ES}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_ES, NULL,
@@ -16430,6 +16565,9 @@ struct retro_core_options_v2 options_es = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_FA NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_FA NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_FA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FA NULL
+#define OPTION_VAL_0_FA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_FA NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_FA NULL
@@ -16570,7 +16708,6 @@ struct retro_core_options_v2 options_es = {
 #define OPTION_VAL_AS_PS3_FA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_FA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_FA NULL
-#define OPTION_VAL_0_FA NULL
 #define RPCS3_VBLANK_RATE_LABEL_FA NULL
 #define RPCS3_VBLANK_RATE_INFO_0_FA NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_FA NULL
@@ -16827,6 +16964,13 @@ struct retro_core_option_v2_definition option_defs_fa[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FA, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FA,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_FA}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FA, NULL,
@@ -17520,6 +17664,9 @@ struct retro_core_options_v2 options_fa = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_FI NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_FI NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_FI NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FI NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FI NULL
+#define OPTION_VAL_0_FI NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FI NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_FI NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_FI NULL
@@ -17660,7 +17807,6 @@ struct retro_core_options_v2 options_fa = {
 #define OPTION_VAL_AS_PS3_FI NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_FI NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_FI NULL
-#define OPTION_VAL_0_FI NULL
 #define RPCS3_VBLANK_RATE_LABEL_FI NULL
 #define RPCS3_VBLANK_RATE_INFO_0_FI NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_FI NULL
@@ -17917,6 +18063,13 @@ struct retro_core_option_v2_definition option_defs_fi[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FI, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FI,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_FI}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FI, NULL,
@@ -18610,6 +18763,9 @@ struct retro_core_options_v2 options_fi = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_FR "Émule une console PS3 de débogage (disposant de plus de mémoire et de fonctionnalités de débogage) plutôt qu'une console grand public. À utiliser uniquement pour les logiciels qui le nécessitent ; déconseillé dans les autres cas."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_FR "Retarder chaque commande MFC impaire"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_FR "Retarde une commande MFC (DMA du SPU) sur deux, comme dans RPCS3. Uniquement pour les quelques jeux qui en ont besoin."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FR NULL
+#define OPTION_VAL_0_FR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FR "Désactiver l'optimisation de la boucle d'attente du SPU GETLLAR"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_FR "Désactiver la détection des boucles d'attente active du SPU sur GETLLAR. Quelques jeux nécessitent cette désactivation."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_FR "Émuler la vitesse de lecture du disque dur"
@@ -18750,7 +18906,6 @@ struct retro_core_options_v2 options_fi = {
 #define OPTION_VAL_AS_PS3_FR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_FR "Délai de réveil du pilote"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_FR "Délai de réveil du pilote en microsecondes. 0 par défaut, comme dans RPCS3 ; ne l'augmentez que si un jeu le nécessite."
-#define OPTION_VAL_0_FR NULL
 #define RPCS3_VBLANK_RATE_LABEL_FR "Fréquence de rafraîchissement vertical"
 #define RPCS3_VBLANK_RATE_INFO_0_FR "Taux de rafraîchissement de la PS3 en Hz. C'est également la fréquence d'images que le cœur demande à RetroArch ; ce paramètre s'applique au chargement du contenu. Les jeux capables de tourner à plus de 60 FPS nécessitent un écran offrant un taux de rafraîchissement équivalent. Depuis la liste double la fréquence de rafraîchissement vertical pour les jeux pris en charge et répertoriés dans le fichier vblank_unlock.txt situé dans system/rpcs3. Il peut être nécessaire d'appliquer des correctifs spécifiques à chaque jeu."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_FR NULL
@@ -19007,6 +19162,13 @@ struct retro_core_option_v2_definition option_defs_fr[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_FR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_FR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_FR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_FR, NULL,
@@ -19700,6 +19862,9 @@ struct retro_core_options_v2 options_fr = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_GA "Déanann sé aithris ar chonsól dífhabhtaithe PS3 (níos mó cuimhne agus gnéithe dífhabhtaithe ann) seachas ar chonsól miondíola. Ní úsáidtear é ach amháin le haghaidh bogearraí a dteastaíonn sé uathu; ní mholtar é i gcásanna eile."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_GA "Cuir moill ar gach ordú MFC corr"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_GA "Cuireann sé moill ar gach dara hordú MFC (SPU DMA), mar a dhéantar in RPCS3. Ní bhaineann sé ach leis an líon beag cluichí a dteastaíonn sé uathu."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_GA "Moill Dhúisithe Imeachta PPU"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_GA "Cé chomh fada a fhanann snáithe PPU sula atosóidh sé tar éis do SPU imeacht a sheoladh chuige, i micrishoicindí, mar atá i RPCS3. 0 an luach réamhshocraithe; má mhéadaítear é, d’fhéadfadh an cluiche éirí níos cobhsaí, ach beidh tionchar aige sin ar an luas. Méadaigh é faoi 20 go 40 µs gach uair go dtí go mbeidh an cluiche cobhsaí."
+#define OPTION_VAL_0_GA "0 (Réamhshocrú)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_GA "Díchumasaigh Optamú Casadh SPU GETLLAR"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_GA "Múch an braite ar lúba feithimh ghnóthacha (busy-wait loops) SPU ar GETLLAR. Teastaíonn sé sin a bheith múchta i gcás roinnt cluichí."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_GA "Aithris ar Luas Léite HDD"
@@ -19840,7 +20005,6 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_AS_PS3_GA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_GA "Moill ar Dhúiseacht an Tiománaí"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_GA "Moill mhúscailte an tiománaí i micreasoicindí. 0 de réir réamhshocraithe, mar atá in RPCS3; ná méadaigh é ach amháin nuair a bhíonn sé ag teastáil ó chluiche."
-#define OPTION_VAL_0_GA "0 (Réamhshocrú)"
 #define RPCS3_VBLANK_RATE_LABEL_GA "Minicíocht VBlank"
 #define RPCS3_VBLANK_RATE_INFO_0_GA "Ráta athnuachana an PS3 i Hz. Is é seo freisin an ráta frámaí a iarrann an croí-inneall ar RetroArch, agus a thagann i bhfeidhm nuair a luchtófar an t-ábhar; teastaíonn taispeáint a dhéanann athnuachan chomh tapa sin ó chluichí ar féidir leo rith ag níos mó ná 60 FPS. Déanann an rogha \"From List\" an ráta Vblank a dhúbailt do chluichí tacaithe atá liostaithe sa chomhad vblank_unlock.txt (atá le fáil in system/rpcs3). D’fhéadfadh sé go mbeadh ort paistí ar leith a chur i bhfeidhm do chluichí áirithe."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_GA NULL
@@ -20097,6 +20261,13 @@ struct retro_core_option_v2_definition option_defs_ga[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_GA, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_GA,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_GA}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_GA, NULL,
@@ -20790,6 +20961,9 @@ struct retro_core_options_v2 options_ga = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_GL NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_GL NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_GL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_GL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_GL NULL
+#define OPTION_VAL_0_GL "0 (Predeterminado)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_GL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_GL NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_GL NULL
@@ -20930,7 +21104,6 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_AS_PS3_GL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_GL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_GL NULL
-#define OPTION_VAL_0_GL "0 (Predeterminado)"
 #define RPCS3_VBLANK_RATE_LABEL_GL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_GL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_GL NULL
@@ -21187,6 +21360,13 @@ struct retro_core_option_v2_definition option_defs_gl[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_GL, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_GL,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_GL}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_GL, NULL,
@@ -21880,6 +22060,9 @@ struct retro_core_options_v2 options_gl = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_HE NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_HE NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_HE NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HE NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HE NULL
+#define OPTION_VAL_0_HE NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HE NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_HE NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_HE NULL
@@ -22020,7 +22203,6 @@ struct retro_core_options_v2 options_gl = {
 #define OPTION_VAL_AS_PS3_HE NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_HE NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_HE NULL
-#define OPTION_VAL_0_HE NULL
 #define RPCS3_VBLANK_RATE_LABEL_HE NULL
 #define RPCS3_VBLANK_RATE_INFO_0_HE NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_HE NULL
@@ -22277,6 +22459,13 @@ struct retro_core_option_v2_definition option_defs_he[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HE, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HE,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_HE}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HE, NULL,
@@ -22970,6 +23159,9 @@ struct retro_core_options_v2 options_he = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_HR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_HR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_HR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HR NULL
+#define OPTION_VAL_0_HR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_HR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_HR NULL
@@ -23110,7 +23302,6 @@ struct retro_core_options_v2 options_he = {
 #define OPTION_VAL_AS_PS3_HR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_HR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_HR NULL
-#define OPTION_VAL_0_HR NULL
 #define RPCS3_VBLANK_RATE_LABEL_HR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_HR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_HR NULL
@@ -23367,6 +23558,13 @@ struct retro_core_option_v2_definition option_defs_hr[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_HR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HR, NULL,
@@ -24060,6 +24258,9 @@ struct retro_core_options_v2 options_hr = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_HU NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_HU NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_HU NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HU NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HU NULL
+#define OPTION_VAL_0_HU NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HU NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_HU NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_HU NULL
@@ -24200,7 +24401,6 @@ struct retro_core_options_v2 options_hr = {
 #define OPTION_VAL_AS_PS3_HU NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_HU NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_HU NULL
-#define OPTION_VAL_0_HU NULL
 #define RPCS3_VBLANK_RATE_LABEL_HU NULL
 #define RPCS3_VBLANK_RATE_INFO_0_HU NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_HU NULL
@@ -24457,6 +24657,13 @@ struct retro_core_option_v2_definition option_defs_hu[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_HU, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_HU,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_HU}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_HU, NULL,
@@ -25150,6 +25357,9 @@ struct retro_core_options_v2 options_hu = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_ID NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_ID NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_ID NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_ID NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_ID NULL
+#define OPTION_VAL_0_ID NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_ID NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_ID NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_ID NULL
@@ -25290,7 +25500,6 @@ struct retro_core_options_v2 options_hu = {
 #define OPTION_VAL_AS_PS3_ID NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_ID NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_ID NULL
-#define OPTION_VAL_0_ID NULL
 #define RPCS3_VBLANK_RATE_LABEL_ID NULL
 #define RPCS3_VBLANK_RATE_INFO_0_ID NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_ID NULL
@@ -25547,6 +25756,13 @@ struct retro_core_option_v2_definition option_defs_id[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_ID, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_ID,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_ID}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_ID, NULL,
@@ -26240,6 +26456,9 @@ struct retro_core_options_v2 options_id = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_IT NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_IT NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_IT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_IT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_IT NULL
+#define OPTION_VAL_0_IT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_IT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_IT NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_IT NULL
@@ -26380,7 +26599,6 @@ struct retro_core_options_v2 options_id = {
 #define OPTION_VAL_AS_PS3_IT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_IT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_IT NULL
-#define OPTION_VAL_0_IT NULL
 #define RPCS3_VBLANK_RATE_LABEL_IT NULL
 #define RPCS3_VBLANK_RATE_INFO_0_IT NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_IT NULL
@@ -26637,6 +26855,13 @@ struct retro_core_option_v2_definition option_defs_it[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_IT, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_IT,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_IT}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_IT, NULL,
@@ -27330,6 +27555,9 @@ struct retro_core_options_v2 options_it = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_JA NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_JA NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_JA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_JA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_JA NULL
+#define OPTION_VAL_0_JA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_JA NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_JA NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_JA NULL
@@ -27470,7 +27698,6 @@ struct retro_core_options_v2 options_it = {
 #define OPTION_VAL_AS_PS3_JA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_JA NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_JA NULL
-#define OPTION_VAL_0_JA NULL
 #define RPCS3_VBLANK_RATE_LABEL_JA NULL
 #define RPCS3_VBLANK_RATE_INFO_0_JA NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_JA NULL
@@ -27727,6 +27954,13 @@ struct retro_core_option_v2_definition option_defs_ja[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_JA, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_JA,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_JA}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_JA, NULL,
@@ -28420,6 +28654,9 @@ struct retro_core_options_v2 options_ja = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_KO NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_KO NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_KO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_KO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_KO NULL
+#define OPTION_VAL_0_KO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_KO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_KO NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_KO NULL
@@ -28451,7 +28688,7 @@ struct retro_core_options_v2 options_ja = {
 #define OPTION_VAL_NULL_KO NULL
 #define RPCS3_ASPECT_RATIO_LABEL_KO "화면비"
 #define RPCS3_ASPECT_RATIO_INFO_0_KO NULL
-#define OPTION_VAL_16_9_KO NULL
+#define OPTION_VAL_16_9_KO "16:9 (기본값)"
 #define OPTION_VAL_4_3_KO NULL
 #define RPCS3_FRAME_LIMIT_LABEL_KO NULL
 #define RPCS3_FRAME_LIMIT_INFO_0_KO NULL
@@ -28560,7 +28797,6 @@ struct retro_core_options_v2 options_ja = {
 #define OPTION_VAL_AS_PS3_KO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_KO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_KO NULL
-#define OPTION_VAL_0_KO NULL
 #define RPCS3_VBLANK_RATE_LABEL_KO NULL
 #define RPCS3_VBLANK_RATE_INFO_0_KO NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_KO NULL
@@ -28817,6 +29053,13 @@ struct retro_core_option_v2_definition option_defs_ko[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_KO, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_KO,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_KO}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_KO, NULL,
@@ -29510,6 +29753,9 @@ struct retro_core_options_v2 options_ko = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_NL NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_NL NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_NL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_NL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_NL NULL
+#define OPTION_VAL_0_NL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_NL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_NL NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_NL NULL
@@ -29650,7 +29896,6 @@ struct retro_core_options_v2 options_ko = {
 #define OPTION_VAL_AS_PS3_NL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_NL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_NL NULL
-#define OPTION_VAL_0_NL NULL
 #define RPCS3_VBLANK_RATE_LABEL_NL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_NL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_NL NULL
@@ -29907,6 +30152,13 @@ struct retro_core_option_v2_definition option_defs_nl[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_NL, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_NL,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_NL}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_NL, NULL,
@@ -30600,6 +30852,9 @@ struct retro_core_options_v2 options_nl = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_NO NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_NO NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_NO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_NO NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_NO NULL
+#define OPTION_VAL_0_NO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_NO NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_NO NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_NO NULL
@@ -30740,7 +30995,6 @@ struct retro_core_options_v2 options_nl = {
 #define OPTION_VAL_AS_PS3_NO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_NO NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_NO NULL
-#define OPTION_VAL_0_NO NULL
 #define RPCS3_VBLANK_RATE_LABEL_NO NULL
 #define RPCS3_VBLANK_RATE_INFO_0_NO NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_NO NULL
@@ -30997,6 +31251,13 @@ struct retro_core_option_v2_definition option_defs_no[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_NO, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_NO,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_NO}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_NO, NULL,
@@ -31690,6 +31951,9 @@ struct retro_core_options_v2 options_no = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_OR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_OR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_OR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_OR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_OR NULL
+#define OPTION_VAL_0_OR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_OR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_OR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_OR NULL
@@ -31830,7 +32094,6 @@ struct retro_core_options_v2 options_no = {
 #define OPTION_VAL_AS_PS3_OR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_OR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_OR NULL
-#define OPTION_VAL_0_OR NULL
 #define RPCS3_VBLANK_RATE_LABEL_OR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_OR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_OR NULL
@@ -32087,6 +32350,13 @@ struct retro_core_option_v2_definition option_defs_or[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_OR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_OR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_OR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_OR, NULL,
@@ -32780,6 +33050,9 @@ struct retro_core_options_v2 options_or = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_PL NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_PL NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_PL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PL NULL
+#define OPTION_VAL_0_PL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_PL NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_PL NULL
@@ -32920,7 +33193,6 @@ struct retro_core_options_v2 options_or = {
 #define OPTION_VAL_AS_PS3_PL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_PL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_PL NULL
-#define OPTION_VAL_0_PL NULL
 #define RPCS3_VBLANK_RATE_LABEL_PL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_PL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_PL NULL
@@ -33177,6 +33449,13 @@ struct retro_core_option_v2_definition option_defs_pl[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PL, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PL,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_PL}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PL, NULL,
@@ -33870,6 +34149,9 @@ struct retro_core_options_v2 options_pl = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_PT_BR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_PT_BR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_PT_BR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PT_BR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PT_BR NULL
+#define OPTION_VAL_0_PT_BR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PT_BR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_PT_BR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_PT_BR NULL
@@ -34010,7 +34292,6 @@ struct retro_core_options_v2 options_pl = {
 #define OPTION_VAL_AS_PS3_PT_BR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_PT_BR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_PT_BR NULL
-#define OPTION_VAL_0_PT_BR NULL
 #define RPCS3_VBLANK_RATE_LABEL_PT_BR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_PT_BR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_PT_BR NULL
@@ -34267,6 +34548,13 @@ struct retro_core_option_v2_definition option_defs_pt_br[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PT_BR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PT_BR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_PT_BR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PT_BR, NULL,
@@ -34960,6 +35248,9 @@ struct retro_core_options_v2 options_pt_br = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_PT_PT NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_PT_PT NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_PT_PT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PT_PT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PT_PT NULL
+#define OPTION_VAL_0_PT_PT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PT_PT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_PT_PT NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_PT_PT NULL
@@ -35100,7 +35391,6 @@ struct retro_core_options_v2 options_pt_br = {
 #define OPTION_VAL_AS_PS3_PT_PT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_PT_PT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_PT_PT NULL
-#define OPTION_VAL_0_PT_PT NULL
 #define RPCS3_VBLANK_RATE_LABEL_PT_PT NULL
 #define RPCS3_VBLANK_RATE_INFO_0_PT_PT NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_PT_PT NULL
@@ -35357,6 +35647,13 @@ struct retro_core_option_v2_definition option_defs_pt_pt[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_PT_PT, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_PT_PT,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_PT_PT}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_PT_PT, NULL,
@@ -36050,6 +36347,9 @@ struct retro_core_options_v2 options_pt_pt = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_RU NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_RU NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_RU NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_RU NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_RU NULL
+#define OPTION_VAL_0_RU NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_RU NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_RU NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_RU NULL
@@ -36190,7 +36490,6 @@ struct retro_core_options_v2 options_pt_pt = {
 #define OPTION_VAL_AS_PS3_RU NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_RU NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_RU NULL
-#define OPTION_VAL_0_RU NULL
 #define RPCS3_VBLANK_RATE_LABEL_RU NULL
 #define RPCS3_VBLANK_RATE_INFO_0_RU NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_RU NULL
@@ -36447,6 +36746,13 @@ struct retro_core_option_v2_definition option_defs_ru[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_RU, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_RU,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_RU}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_RU, NULL,
@@ -37140,6 +37446,9 @@ struct retro_core_options_v2 options_ru = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_SK "Emuluje ladiacu konzolu PS3 (viac pamäte a ladiace funkcie) namiesto bežnej. Len pre softvér, ktorý ju potrebuje; inak sa neodporúča."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_SK "Oneskoriť každý nepárny príkaz MFC"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_SK "Oneskorí každý druhý príkaz MFC (SPU DMA), ako v RPCS3. Len pre niekoľko hier, ktoré to potrebujú."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SK "Oneskorenie prebudenia PPU pri udalosti"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SK "Ako dlho vlákno PPU čaká, kým pokračuje, potom ako mu SPU pošle udalosť, v mikrosekundách, ako v RPCS3. Predvolene 0; zvýšenie môže hru stabilizovať za cenu určitej rýchlosti. Zvyšujte ho po 20 až 40 µs, kým hra nebeží stabilne."
+#define OPTION_VAL_0_SK "0 (predvolené)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SK "Vypnúť optimalizáciu čakania SPU GETLLAR"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_SK "Vypne rozpoznávanie slučiek aktívneho čakania SPU na GETLLAR. Zopár hier ho potrebuje vypnuté."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_SK "Emulovať rýchlosť čítania HDD"
@@ -37280,7 +37589,6 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_AS_PS3_SK NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_SK "Oneskorenie prebudenia ovládača"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_SK "Oneskorenie prebudenia ovládača v mikrosekundách. Predvolene 0, ako v RPCS3; zvyšujte ho, len keď to hra potrebuje."
-#define OPTION_VAL_0_SK "0 (predvolené)"
 #define RPCS3_VBLANK_RATE_LABEL_SK "Frekvencia VBlank"
 #define RPCS3_VBLANK_RATE_INFO_0_SK "Obnovovacia frekvencia PS3 v Hz. Je to aj snímková frekvencia, o ktorú jadro žiada RetroArch, čo sa prejaví pri načítaní obsahu; hry, ktoré vedia bežať nad 60 FPS, potrebujú displej s takou obnovovacou frekvenciou. \"Zo zoznamu\" zdvojnásobí frekvenciu VBlank pre podporované hry uvedené vo vblank_unlock.txt v system/rpcs3. Možno bude treba použiť záplaty pre konkrétnu hru."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_SK NULL
@@ -37537,6 +37845,13 @@ struct retro_core_option_v2_definition option_defs_sk[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SK, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SK,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_SK}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SK, NULL,
@@ -38230,6 +38545,9 @@ struct retro_core_options_v2 options_sk = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_SR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_SR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_SR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SR NULL
+#define OPTION_VAL_0_SR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_SR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_SR NULL
@@ -38370,7 +38688,6 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_AS_PS3_SR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_SR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_SR NULL
-#define OPTION_VAL_0_SR NULL
 #define RPCS3_VBLANK_RATE_LABEL_SR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_SR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_SR NULL
@@ -38627,6 +38944,13 @@ struct retro_core_option_v2_definition option_defs_sr[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_SR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SR, NULL,
@@ -39320,6 +39644,9 @@ struct retro_core_options_v2 options_sr = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_SV "Emulerar en PS3-felsökningskonsol (med mer minne och fler felsökningsfunktioner) i stället för en vanlig konsol. Bara för program som behöver det; rekommenderas annars inte."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_SV "Fördröj vartannat MFC-kommando"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_SV "Fördröjer vartannat MFC-kommando (SPU-DMA), som i RPCS3. Bara för de få spel som behöver det."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SV "Väntetid för PPU-händelse"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SV "Hur länge en PPU-tråd väntar innan den återupptas efter att en SPU skickat en händelse, i mikrosekunder, enligt RPCS3. Standardvärdet är 0. Ett högre värde kan göra spelet stabilare, men sänker eventuellt hastigheten. Öka med 20 till 40 µs i taget tills spelet körs stabilt."
+#define OPTION_VAL_0_SV "0 (standard)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SV "Inaktivera SPU GETLLAR-spinnoptimering"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_SV "Stänger av identifieringen av SPU-loopar med aktiv väntan på GETLLAR. Ett fåtal spel behöver att den är avstängd."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_SV "Emulera hårddiskens läshastighet"
@@ -39460,7 +39787,6 @@ struct retro_core_options_v2 options_sr = {
 #define OPTION_VAL_AS_PS3_SV NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_SV "Fördröjning för drivrutinens uppvaknande"
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_SV "Fördröjning för drivrutinens uppvakning i mikrosekunder. Standardvärdet är 0, precis som i RPCS3. Höj den bara när ett spel behöver det."
-#define OPTION_VAL_0_SV "0 (standard)"
 #define RPCS3_VBLANK_RATE_LABEL_SV "VBlank-frekvens"
 #define RPCS3_VBLANK_RATE_INFO_0_SV "PS3:ans uppdateringsfrekvens i Hz. Det är också bildfrekvensen som kärnan begär av RetroArch och som används när innehåll läses in. Spel som kan köras över 60 FPS behöver en bildskärm med minst samma uppdateringsfrekvens. ”Från lista” fördubblar Vblankfrekvensen för spel som stöds och finns i vblank_unlock.txt i system/rpcs3. Du kan behöva använda korrigeringsfiler för enskilda spel."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_SV NULL
@@ -39717,6 +40043,13 @@ struct retro_core_option_v2_definition option_defs_sv[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_SV, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_SV,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_SV}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_SV, NULL,
@@ -40410,6 +40743,9 @@ struct retro_core_options_v2 options_sv = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_TH "จำลองคอนโซลดีบัก PS3 (หน่วยความจำเพิ่มเติมและคุณสมบัติการแก้ไขข้อบกพร่อง) แทนที่จะเป็นคอนโซลขายปลีก สำหรับซอฟต์แวร์ที่ต้องการเท่านั้น ไม่แนะนำเป็นอย่างอื่น"
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_TH "หน่วงคำสั่ง MFC ที่เป็นลำดับคี่แต่ละคำสั่ง"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_TH "หน่วงเวลาคำสั่ง MFC (SPU DMA) ทุกวินาที เช่นเดียวกับใน RPCS3 เฉพาะบางเกมที่ต้องการเท่านั้น"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TH NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TH NULL
+#define OPTION_VAL_0_TH NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TH "ปิดใช้งานการเพิ่มประสิทธิภาพการหมุน SPU GETLLAR"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_TH "ปิดการตรวจจับลูป SPU ไม่ว่างบน GETLLAR บางเกมจำเป็นต้องปิดมัน"
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_TH "จำลองความเร็วอ่าน HDD"
@@ -40550,7 +40886,6 @@ struct retro_core_options_v2 options_sv = {
 #define OPTION_VAL_AS_PS3_TH NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_TH NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_TH NULL
-#define OPTION_VAL_0_TH NULL
 #define RPCS3_VBLANK_RATE_LABEL_TH NULL
 #define RPCS3_VBLANK_RATE_INFO_0_TH NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_TH NULL
@@ -40807,6 +41142,13 @@ struct retro_core_option_v2_definition option_defs_th[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TH, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TH,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_TH}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TH, NULL,
@@ -41500,6 +41842,9 @@ struct retro_core_options_v2 options_th = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_TR NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_TR NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_TR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TR NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TR NULL
+#define OPTION_VAL_0_TR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TR NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_TR NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_TR NULL
@@ -41640,7 +41985,6 @@ struct retro_core_options_v2 options_th = {
 #define OPTION_VAL_AS_PS3_TR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_TR NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_TR NULL
-#define OPTION_VAL_0_TR NULL
 #define RPCS3_VBLANK_RATE_LABEL_TR NULL
 #define RPCS3_VBLANK_RATE_INFO_0_TR NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_TR NULL
@@ -41897,6 +42241,13 @@ struct retro_core_option_v2_definition option_defs_tr[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TR, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TR,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_TR}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TR, NULL,
@@ -42590,6 +42941,9 @@ struct retro_core_options_v2 options_tr = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_TT NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_TT NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_TT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TT NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TT NULL
+#define OPTION_VAL_0_TT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TT NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_TT NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_TT NULL
@@ -42730,7 +43084,6 @@ struct retro_core_options_v2 options_tr = {
 #define OPTION_VAL_AS_PS3_TT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_TT NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_TT NULL
-#define OPTION_VAL_0_TT NULL
 #define RPCS3_VBLANK_RATE_LABEL_TT NULL
 #define RPCS3_VBLANK_RATE_INFO_0_TT NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_TT NULL
@@ -42987,6 +43340,13 @@ struct retro_core_option_v2_definition option_defs_tt[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_TT, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_TT,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_TT}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_TT, NULL,
@@ -43680,6 +44040,9 @@ struct retro_core_options_v2 options_tt = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_UK NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_UK NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_UK NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_UK NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_UK NULL
+#define OPTION_VAL_0_UK NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_UK NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_UK NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_UK NULL
@@ -43820,7 +44183,6 @@ struct retro_core_options_v2 options_tt = {
 #define OPTION_VAL_AS_PS3_UK NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_UK NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_UK NULL
-#define OPTION_VAL_0_UK NULL
 #define RPCS3_VBLANK_RATE_LABEL_UK NULL
 #define RPCS3_VBLANK_RATE_INFO_0_UK NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_UK NULL
@@ -44077,6 +44439,13 @@ struct retro_core_option_v2_definition option_defs_uk[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_UK, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_UK,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_UK}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_UK, NULL,
@@ -44770,6 +45139,9 @@ struct retro_core_options_v2 options_uk = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_VAL NULL
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_VAL NULL
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_VAL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_VAL NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_VAL NULL
+#define OPTION_VAL_0_VAL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_VAL NULL
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_VAL NULL
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_VAL NULL
@@ -44910,7 +45282,6 @@ struct retro_core_options_v2 options_uk = {
 #define OPTION_VAL_AS_PS3_VAL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_VAL NULL
 #define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_VAL NULL
-#define OPTION_VAL_0_VAL NULL
 #define RPCS3_VBLANK_RATE_LABEL_VAL NULL
 #define RPCS3_VBLANK_RATE_INFO_0_VAL NULL
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_VAL NULL
@@ -45167,6 +45538,13 @@ struct retro_core_option_v2_definition option_defs_val[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_VAL, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_VAL,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_VAL}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_VAL, NULL,
@@ -45860,6 +46238,9 @@ struct retro_core_options_v2 options_val = {
 #define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_VN "Mô phỏng máy PS3 dành cho nhà phát triển (có nhiều bộ nhớ hơn và các tính năng gỡ lỗi) thay vì máy PS3 thương mại thông thường. Chỉ sử dụng cho những phần mềm yêu cầu chế độ này; không khuyến nghị sử dụng trong các trường hợp khác."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_VN "Trì hoãn mỗi lệnh MFC lẻ"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_VN "Trì hoãn mọi lệnh MFC (DMA của SPU) thứ hai, giống như trong RPCS3. Chỉ dùng cho một số ít trò chơi cần thiết."
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_VN "Độ trễ đánh thức sự kiện của bộ xử lý hình ảnh"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_VN "Thời gian một luồng xử lý hình ảnh chờ trước khi tiếp tục hoạt động sau khi nhận được một sự kiện từ bộ xử lý phụ, tính bằng micro giây, tương tự như trong RPCS3. Mặc định là 0; tăng giá trị này có thể giúp trò chơi hoạt động ổn định hơn, nhưng sẽ làm giảm tốc độ. Hãy tăng mỗi lần từ 20 đến 40 µs cho đến khi trò chơi chạy ổn định."
+#define OPTION_VAL_0_VN "0 (Mặc định)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_VN "Tắt tối ưu hóa vòng lặp chờ GETLLAR của SPU"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_VN "Tắt tính năng phát hiện các vòng lặp chờ bận của SPU trên GETLLAR. Một số ít trò chơi cần tắt tính năng này."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_VN "Mô phỏng tốc độ đọc ổ cứng"
@@ -45885,7 +46266,7 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_200_VN NULL
 #define OPTION_VAL_300_VN NULL
 #define RPCS3_RENDERER_LABEL_VN "Trình dựng hình"
-#define RPCS3_RENDERER_INFO_0_VN "Vulkan Dựng hình trên thiết bị Vulkan của giao diện chính và gửi từng khung hình đã hoàn tất dưới dạng hình ảnh; khi giao diện chính không chạy trình điều khiển video Vulkan, khung hình sẽ được sao chép ngược qua bộ nhớ. OpenGL Dựng hình trực tiếp vào ngữ cảnh OpenGL của giao diện chính. (Yêu cầu khởi động lại)"
+#define RPCS3_RENDERER_INFO_0_VN "Vulkan Dựng hình trên thiết bị Vulkan của giao diện chính và gửi từng khung hình đã hoàn tất dưới dạng hình ảnh; khi giao diện chính không chạy Driver video Vulkan, khung hình sẽ được sao chép ngược qua bộ nhớ. OpenGL Dựng hình trực tiếp vào điều khiển OpenGL của giao diện chính. (Yêu cầu khởi động lại)"
 #define OPTION_VAL_OPENGL_VN NULL
 #define OPTION_VAL_VULKAN_VN NULL
 #define OPTION_VAL_NULL_VN "Không (Không xuất hình)"
@@ -45989,7 +46370,7 @@ struct retro_core_options_v2 options_val = {
 #define RPCS3_READ_COLOR_BUFFERS_LABEL_VN "Đọc bộ đệm màu"
 #define RPCS3_READ_COLOR_BUFFERS_INFO_0_VN "Đọc bộ đệm màu từ bộ nhớ chính."
 #define RPCS3_USE_REBAR_LABEL_VN "Dùng bộ nhớ Re-BAR để truyền dữ liệu lên GPU"
-#define RPCS3_USE_REBAR_INFO_0_VN "Truyền dữ liệu lên GPU thông qua bộ nhớ Re-BAR khi trình điều khiển Vulkan hỗ trợ, tương tự như RPCS3 (mặc định cũng bật trong RPCS3). Tắt nếu gây ra sự cố."
+#define RPCS3_USE_REBAR_INFO_0_VN "Truyền dữ liệu lên GPU thông qua bộ nhớ Re-BAR khi Driver Vulkan hỗ trợ, tương tự như RPCS3 (mặc định cũng bật trong RPCS3). Tắt nếu gây ra sự cố."
 #define RPCS3_WRITE_DEPTH_BUFFERS_LABEL_VN "Ghi bộ đệm độ sâu"
 #define RPCS3_WRITE_DEPTH_BUFFERS_INFO_0_VN "Ghi bộ đệm độ sâu vào bộ nhớ chính."
 #define RPCS3_RSX_FIFO_ACCURACY_LABEL_VN "Độ chính xác hàng đợi FIFO của RSX"
@@ -45998,9 +46379,8 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_ATOMIC_VN "Nguyên tử"
 #define OPTION_VAL_ATOMIC_ORDERED_VN "Tuần tự & Nguyên tử"
 #define OPTION_VAL_AS_PS3_VN NULL
-#define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_VN "Độ trễ đánh thức trình điều khiển"
-#define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_VN "Độ trễ đánh thức trình điều khiển tính bằng micro giây. Mặc định là 0, giống như trong RPCS3; chỉ tăng giá trị này khi trò chơi yêu cầu."
-#define OPTION_VAL_0_VN "0 (Mặc định)"
+#define RPCS3_DRIVER_WAKEUP_DELAY_LABEL_VN "Độ trễ đánh thức Driver"
+#define RPCS3_DRIVER_WAKEUP_DELAY_INFO_0_VN "Độ trễ đánh thức Driver tính bằng micro giây. Mặc định là 0, giống như trong RPCS3; chỉ tăng giá trị này khi trò chơi yêu cầu."
 #define RPCS3_VBLANK_RATE_LABEL_VN "Tần số VBlank"
 #define RPCS3_VBLANK_RATE_INFO_0_VN "Tần số làm mới của PS3 tính bằng Hz. Đây cũng là tốc độ khung hình mà trình giả lập yêu cầu RetroArch sử dụng, có hiệu lực khi nội dung được tải; những trò chơi có thể chạy trên 60 FPS cần màn hình có tần số làm mới tương ứng. \"Từ danh sách\" sẽ tăng gấp đôi tần số Vblank đối với các trò chơi được hỗ trợ và có tên trong tệp vblank_unlock.txt nằm trong system/rpcs3. Bạn có thể cần áp dụng các bản vá riêng cho từng trò chơi."
 #define OPTION_VAL_50_RPCS3_VBLANK_RATE_VN NULL
@@ -46168,8 +46548,8 @@ struct retro_core_options_v2 options_val = {
 #define RPCS3_ACCURATE_DFMA_INFO_0_VN "Thực hiện phép nhân cộng dồn dấu phẩy động độ chính xác kép theo cách chính xác, giống như trong RPCS3 (ở đó cũng được bật mặc định). Tốn rất ít tài nguyên trên CPU có hỗ trợ FMA; tắt tùy chọn này có thể giúp tăng tốc trên điện thoại chậm và khiến một số trò chơi bị lỗi."
 #define RPCS3_SPU_VERIFICATION_LABEL_VN "Kiểm tra SPU"
 #define RPCS3_SPU_VERIFICATION_INFO_0_VN "Mức độ kiểm tra mã SPU."
-#define RPCS3_DRIVER_RECOVERY_TIMEOUT_LABEL_VN "Thời gian chờ khôi phục trình điều khiển"
-#define RPCS3_DRIVER_RECOVERY_TIMEOUT_INFO_0_VN "Thời gian chờ khôi phục trình điều khiển GPU tính bằng mili giây."
+#define RPCS3_DRIVER_RECOVERY_TIMEOUT_LABEL_VN "Thời gian chờ khôi phục Driver"
+#define RPCS3_DRIVER_RECOVERY_TIMEOUT_INFO_0_VN "Thời gian chờ khôi phục Driver GPU tính bằng mili giây."
 #define OPTION_VAL_1000_VN "1 giây"
 #define OPTION_VAL_2000_VN "2 giây"
 #define OPTION_VAL_5000_VN "5 giây"
@@ -46257,6 +46637,13 @@ struct retro_core_option_v2_definition option_defs_vn[] = {
         NULL, "cpu",
         { {"disabled", NULL}, {"enabled", NULL}, {NULL, NULL} },
         "disabled"
+    },
+    {
+        "rpcs3_ppu_event_wakeup_delay", RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_VN, NULL,
+        RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_VN,
+        NULL, "cpu",
+        { {"0", OPTION_VAL_0_VN}, {"20", "20"}, {"40", "40"}, {"60", "60"}, {"80", "80"}, {"100", "100"}, {"150", "150"}, {"200", "200"}, {NULL, NULL} },
+        "0"
     },
     {
         "rpcs3_disable_getllar_spin_opt", RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_VN, NULL,
