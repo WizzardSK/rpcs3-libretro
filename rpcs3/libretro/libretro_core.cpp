@@ -1908,14 +1908,22 @@ void retro_init(void)
     }
 
 
+    // Say what happened to the firmware: a game cannot boot without it, and
+    // a PS3UPDAT.PUP in a folder other than the frontend's system folder (an
+    // SD card's, say) was simply never found, with nothing in the log
+    // (SecondarySamuel)
     if (!libretro_is_firmware_installed())
     {
         const std::string pup_path = find_firmware_pup();
         if (pup_path.empty())
         {
+            if (log_cb)
+                log_cb(RETRO_LOG_WARN, "RPCS3: no firmware installed, and no PS3UPDAT.PUP in %s/rpcs3/ to install it from\n", system_dir.c_str());
         }
         else
         {
+            if (log_cb)
+                log_cb(RETRO_LOG_INFO, "RPCS3: installing the firmware from %s\n", pup_path.c_str());
 
             if (!g_fxo->is_init())
             {
@@ -1923,6 +1931,7 @@ void retro_init(void)
             }
 
             bool ok = false;
+            std::string error;
             try
             {
                 ok = libretro_install_firmware(pup_path, [](int cur, int total)
@@ -1932,20 +1941,26 @@ void retro_init(void)
             }
             catch (const std::exception& e)
             {
-                (void)e;
+                error = e.what();
                 ok = false;
             }
             catch (...)
             {
-
                 ok = false;
             }
 
-
+            if (log_cb)
+            {
+                if (ok && libretro_is_firmware_installed())
+                    log_cb(RETRO_LOG_INFO, "RPCS3: firmware installed in %s\n", g_cfg_vfs.get_dev_flash().c_str());
+                else
+                    log_cb(RETRO_LOG_ERROR, "RPCS3: the firmware could not be installed from %s%s%s\n", pup_path.c_str(), error.empty() ? "" : ": ", error.c_str());
+            }
         }
     }
-    else
+    else if (log_cb)
     {
+        log_cb(RETRO_LOG_INFO, "RPCS3: firmware installed in %s\n", g_cfg_vfs.get_dev_flash().c_str());
     }
 
     // RPCS3 replaces a renderer it was not told about with the default (Null),
@@ -2602,6 +2617,22 @@ bool retro_load_game(const struct retro_game_info* game)
     {
 
         return false;
+    }
+
+    // Without the firmware a game hangs on a black screen: say why on screen
+    // (a .pkg is only installed and needs none)
+    {
+        std::string ext = std::string(game->path);
+        ext = ext.size() > 4 ? ext.substr(ext.size() - 4) : "";
+        std::transform(ext.begin(), ext.end(), ext.begin(), [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
+        if (ext != ".pkg" && !libretro_is_firmware_installed())
+        {
+            static std::string msg;
+            msg = "No PS3 firmware: put PS3UPDAT.PUP in " + system_dir + "/rpcs3/ and load the game again";
+            if (log_cb)
+                log_cb(RETRO_LOG_WARN, "RPCS3: %s\n", msg.c_str());
+            libretro_show_message(msg.c_str(), 600);
+        }
     }
 
     // Set up hardware rendering here at load, where libretro.h asks for it: a
