@@ -5590,7 +5590,7 @@ struct retro_core_options_v2 options_ca = {
 #define RPCS3_LLVM_PRECOMPILATION_INFO_0_CHS "启动时预编译 PPU 模块以加快后续加载速度。"
 #define RPCS3_SLEEP_TIMERS_ACCURACY_LABEL_CHS "休眠定时器精度"
 #define RPCS3_SLEEP_TIMERS_ACCURACY_INFO_0_CHS "休眠定时器的精度级别。"
-#define OPTION_VAL_AUTO_CHS "自动"
+#define OPTION_VAL_AUTO_CHS NULL
 #define OPTION_VAL_AS_HOST_CHS "随宿主系统 (As Host)"
 #define OPTION_VAL_USLEEP_CHS "仅限 Usleep"
 #define OPTION_VAL_ALL_TIMERS_CHS "所有定时器"
@@ -28903,7 +28903,7 @@ struct retro_core_options_v2 options_ja = {
 #define RPCS3_AUDIO_FORMAT_LABEL_KO NULL
 #define RPCS3_AUDIO_FORMAT_INFO_0_KO NULL
 #define OPTION_VAL_STEREO_KO "스테레오"
-#define OPTION_VAL_SURROUND_5_1_KO NULL
+#define OPTION_VAL_SURROUND_5_1_KO "서라운드 5.1"
 #define OPTION_VAL_SURROUND_7_1_KO NULL
 #define RPCS3_STICK_DEADZONE_LABEL_KO NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_KO NULL
