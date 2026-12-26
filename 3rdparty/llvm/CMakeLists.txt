@@ -56,8 +56,9 @@ if(WITH_LLVM)
 
 		set(STATIC_LINK_LLVM ON CACHE BOOL "Link against LLVM statically. This will get set to ON if you build LLVM from the submodule." FORCE)
 
-		# The submodule is LLVM 23.1 since upstream's update to 23.1.2
-		find_package(LLVM 23.1 CONFIG)
+		# The submodule stays at LLVM 22.1 although upstream moved to 23.1: built
+		# with 23.1, Android's compile threads all hang on the first modules
+		find_package(LLVM 22.1 CONFIG)
 		if(NOT LLVM_FOUND)
 			message(FATAL_ERROR "Couldn't build LLVM from the submodule. You might need to run `git submodule update --init`")
 		endif()
