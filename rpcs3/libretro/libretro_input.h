@@ -18,7 +18,6 @@ struct LibretroInputState
     std::array<int16_t, 16> buttons{};  // RETRO_DEVICE_ID_JOYPAD_*
     std::array<int16_t, 4> analog{};    // Left X, Left Y, Right X, Right Y
     std::array<int16_t, 2> triggers{};  // L2, R2 travel, 0 to 32767 (0 from a frontend or pad without analog triggers)
-    bool connected = false;
 };
 
 // Libretro mouse state
@@ -63,7 +62,7 @@ struct LibretroKeyboardState
 // Initialize libretro input system
 void libretro_input_init();
 
-// Deinitialize libretro input system
+// Deinitialize libretro input system, and forget what the frontend put in the ports
 void libretro_input_deinit();
 
 // Poll input state from libretro frontend
@@ -74,6 +73,9 @@ void libretro_input_set_bitmask_supported(bool supported);
 
 // Set controller type for a port
 void libretro_input_set_controller(unsigned port, unsigned device);
+
+// Whether the game is to see a controller in a port
+bool libretro_input_port_connected(unsigned port);
 
 // Get button state for a specific port and button
 bool libretro_input_get_button(unsigned port, unsigned button);

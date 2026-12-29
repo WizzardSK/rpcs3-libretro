@@ -204,8 +204,11 @@ bool LibretroPadHandler::bindPadToDevice(std::shared_ptr<Pad> pad)
     pad->m_sensors[2] = AnalogSensor(CELL_PAD_BTN_OFFSET_SENSOR_Z, 0, 0, 0, DEFAULT_MOTION_Z);
     pad->m_sensors[3] = AnalogSensor(CELL_PAD_BTN_OFFSET_SENSOR_G, 0, 0, 0, DEFAULT_MOTION_G);
 
-    // Set pad as connected
-    pad->m_port_status |= CELL_PAD_STATUS_CONNECTED;
+    // Connected from the start if its port is, for a game that looks for its
+    // controllers before the first frame; process() keeps it up to date
+    device->player_id = static_cast<u8>(m_bindings.size() - 1);
+    if (update_connection(device) == connection::connected)
+        pad->m_port_status |= CELL_PAD_STATUS_CONNECTED;
     return true;
 }
 
@@ -224,8 +227,11 @@ PadHandlerBase::connection LibretroPadHandler::update_connection(const std::shar
     if (!device)
         return connection::disconnected;
 
-    // Libretro controllers are always connected (frontend handles actual connection)
-    return connection::connected;
+    // The port is the one the player's buttons come from, as in
+    // get_button_values. pad_thread::update_pad_states tells the game when the
+    // answer changes.
+    return libretro_input_port_connected(libretro_input_port_for_player(device->player_id))
+        ? connection::connected : connection::disconnected;
 }
 
 u16 LibretroPadHandler::ConvertAnalogValue(int16_t value)
@@ -367,6 +373,8 @@ void LibretroPadHandler::process()
         else
         {
             binding.pad->m_port_status &= ~CELL_PAD_STATUS_CONNECTED;
+            // A motor left running would keep going after the pad is gone
+            libretro_input_set_rumble(libretro_input_port_for_player(static_cast<unsigned>(i)), 0, 0);
             continue;
         }
 
