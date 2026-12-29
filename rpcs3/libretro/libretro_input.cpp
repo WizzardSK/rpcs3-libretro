@@ -9,6 +9,7 @@
 #include "Emu/System.h"
 #include "Emu/IdManager.h"
 
+#include <algorithm>
 #include <cstring>
 
 static std::array<LibretroInputState, LIBRETRO_MAX_PADS> s_input_states;
@@ -22,6 +23,11 @@ static std::array<unsigned, LIBRETRO_MAX_PADS> s_device_types = []
     types.fill(RETRO_DEVICE_JOYPAD);
     return types;
 }();
+// Ports whose controller has been used since the game was loaded. A frontend
+// has no way to say which ports have a controller: RetroArch sets every port to
+// a RetroPad, and GET_INPUT_MAX_USERS is its Maximum Users setting.
+static std::array<bool, LIBRETRO_MAX_PADS> s_port_used{};
+static bool s_connect_all = false;
 static LibretroMouseState s_mouse_state;
 static LibretroKeyboardState s_keyboard_state;
 static std::array<LibretroGunState, LIBRETRO_MAX_GUNS> s_gun_states;
@@ -54,6 +60,14 @@ void libretro_input_deinit()
 {
     s_initialized = false;
     s_device_types.fill(RETRO_DEVICE_JOYPAD);
+    s_port_used = {};
+}
+
+// A button, or a stick at least half way - further than one drifts
+static bool controller_used(const LibretroInputState& state)
+{
+    return std::any_of(state.buttons.begin(), state.buttons.end(), [](int16_t v) { return v != 0; }) ||
+        std::any_of(state.analog.begin(), state.analog.end(), [](int16_t v) { return v >= 0x4000 || v <= -0x4000; });
 }
 
 void libretro_input_poll(retro_input_state_t input_state_cb)
@@ -135,6 +149,16 @@ void libretro_input_poll(retro_input_state_t input_state_cb)
         }
     }
 
+    // After the light guns, whose buttons count in the arcade shooter mode
+    for (unsigned port = 0; port < LIBRETRO_MAX_PADS; port++)
+    {
+        if (!s_port_used[port] && controller_used(s_input_states[port]))
+        {
+            s_port_used[port] = true;
+            input_log.notice("libretro port %u: controller used for the first time", port + 1);
+        }
+    }
+
     // Poll mouse (port 0)
     s_mouse_state.x = input_state_cb(0, RETRO_DEVICE_MOUSE, 0, RETRO_DEVICE_ID_MOUSE_X);
     s_mouse_state.y = input_state_cb(0, RETRO_DEVICE_MOUSE, 0, RETRO_DEVICE_ID_MOUSE_Y);
@@ -182,12 +206,20 @@ void libretro_input_set_controller(unsigned port, unsigned device)
     if (port < LIBRETRO_MAX_PADS)
     {
         s_device_types[port] = device;
+        if (device == RETRO_DEVICE_NONE)
+            s_port_used[port] = false;
     }
+}
+
+void libretro_input_set_connect_all(bool enabled)
+{
+    s_connect_all = enabled;
 }
 
 bool libretro_input_port_connected(unsigned port)
 {
-    return port < LIBRETRO_MAX_PADS && s_device_types[port] != RETRO_DEVICE_NONE;
+    return port < LIBRETRO_MAX_PADS && s_device_types[port] != RETRO_DEVICE_NONE &&
+        (port == 0 || s_connect_all || s_port_used[port]);
 }
 
 bool libretro_input_get_button(unsigned port, unsigned button)

@@ -1057,6 +1057,9 @@ static void libretro_apply_core_options()
         std::stoi(get_option_value("rpcs3_stick_anti_deadzone", "13")));
     libretro_pad_set_trigger_threshold(std::stoi(get_option_value("rpcs3_trigger_threshold", "12")));
 
+    // Connected Controllers, read on every poll as well
+    libretro_input_set_connect_all(get_option_value("rpcs3_connected_controllers", "first_use") == "all");
+
     // ==================== NETWORK OPTIONS ====================
     // None of these were read before: the network stayed off whatever they
     // said. The connection is set up when a game boots, so only between games.

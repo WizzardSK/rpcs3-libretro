@@ -635,6 +635,15 @@ struct retro_core_option_v2_definition option_defs_us[] = {
         { {"stereo", "Stereo"}, {"surround_5_1", "Surround 5.1"}, {"surround_7_1", "Surround 7.1"}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", "Connected Controllers", NULL,
+        "Which controllers the game sees. When First Used: player 1's from the start, and every other from its first button press or stick movement on, so a game counts as many players as there are. All Ports: all seven from the start, for a game that only looks for controllers when it starts. A port whose Device Type is None in RetroArch's Controls menu has no controller either way.",
+        NULL, "core",
+        { {"first_use", "When First Used"}, {"all", "All Ports"}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
