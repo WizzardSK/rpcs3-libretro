@@ -74,6 +74,10 @@ void libretro_input_set_bitmask_supported(bool supported);
 // Set controller type for a port
 void libretro_input_set_controller(unsigned port, unsigned device);
 
+// Connected Controllers core option: every port from the start, or port 1 and,
+// from their first button press or stick movement on, the others
+void libretro_input_set_connect_all(bool enabled);
+
 // Whether the game is to see a controller in a port
 bool libretro_input_port_connected(unsigned port);
 
