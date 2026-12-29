@@ -12,7 +12,16 @@
 #include <cstring>
 
 static std::array<LibretroInputState, LIBRETRO_MAX_PADS> s_input_states;
-static std::array<unsigned, LIBRETRO_MAX_PADS> s_device_types;
+// What the frontend put in each port (retro_set_controller_port_device), a
+// RetroPad until it says otherwise. Kept by libretro_input_init, which runs at
+// every boot - after a reset or a switch of executables the frontend does not
+// set the ports again - and until the game is closed.
+static std::array<unsigned, LIBRETRO_MAX_PADS> s_device_types = []
+{
+    std::array<unsigned, LIBRETRO_MAX_PADS> types;
+    types.fill(RETRO_DEVICE_JOYPAD);
+    return types;
+}();
 static LibretroMouseState s_mouse_state;
 static LibretroKeyboardState s_keyboard_state;
 static std::array<LibretroGunState, LIBRETRO_MAX_GUNS> s_gun_states;
@@ -29,17 +38,7 @@ static bool s_bitmask_supported = false;
 
 void libretro_input_init()
 {
-    for (auto& state : s_input_states)
-    {
-        state = LibretroInputState{};
-        state.connected = true;
-    }
-
-    for (auto& type : s_device_types)
-    {
-        type = RETRO_DEVICE_JOYPAD;
-    }
-
+    s_input_states = {};
     s_mouse_state = LibretroMouseState{};
     s_keyboard_state = LibretroKeyboardState{};
     s_gun_states = {};
@@ -54,6 +53,7 @@ void libretro_input_set_bitmask_supported(bool supported)
 void libretro_input_deinit()
 {
     s_initialized = false;
+    s_device_types.fill(RETRO_DEVICE_JOYPAD);
 }
 
 void libretro_input_poll(retro_input_state_t input_state_cb)
@@ -68,11 +68,9 @@ void libretro_input_poll(retro_input_state_t input_state_cb)
 
         if (s_device_types[port] == RETRO_DEVICE_NONE)
         {
-            state.connected = false;
+            state = LibretroInputState{};
             continue;
         }
-
-        state.connected = true;
 
         // Poll digital buttons
         // Prefer bitmask polling if supported (more reliable and faster)
@@ -184,8 +182,12 @@ void libretro_input_set_controller(unsigned port, unsigned device)
     if (port < LIBRETRO_MAX_PADS)
     {
         s_device_types[port] = device;
-        s_input_states[port].connected = (device != RETRO_DEVICE_NONE);
     }
+}
+
+bool libretro_input_port_connected(unsigned port)
+{
+    return port < LIBRETRO_MAX_PADS && s_device_types[port] != RETRO_DEVICE_NONE;
 }
 
 bool libretro_input_get_button(unsigned port, unsigned button)

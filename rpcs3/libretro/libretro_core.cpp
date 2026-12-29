@@ -3216,6 +3216,8 @@ void retro_unload_game(void)
         libretro_limit_disk_cache();
     }
 
+    // The next game starts with its own ports, should the core stay loaded
+    libretro_input_deinit();
 }
 
 void retro_run(void)
