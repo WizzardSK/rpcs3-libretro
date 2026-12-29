@@ -2609,6 +2609,24 @@ static std::string_view path_leaf(std::string_view path)
 static bool s_pkg_install_only = false;
 static u32 s_pkg_install_frames = 0;
 
+// RPCS3's file layer opens every path under the \\?\ prefix, where Windows
+// takes no relative one: "..\Games\Game.iso", from a command line or a
+// launcher, was not found. Made absolute as standalone does with the path on
+// its command line. The other systems open a relative path as it is.
+static std::string absolute_content_path(const char* path)
+{
+#ifdef _WIN32
+    std::wstring absolute(32768, L'\0');
+    const DWORD length = GetFullPathNameW(utf8_to_wchar(path).c_str(), static_cast<DWORD>(absolute.size()), absolute.data(), nullptr);
+    if (length > 0 && length < absolute.size())
+    {
+        absolute.resize(length);
+        return wchar_to_utf8(absolute);
+    }
+#endif
+    return path;
+}
+
 bool retro_load_game(const struct retro_game_info* game)
 {
 
@@ -2722,7 +2740,7 @@ bool retro_load_game(const struct retro_game_info* game)
 
     }
 
-    game_path = game->path;
+    game_path = absolute_content_path(game->path);
 
     // A PKG is installed, not started, as standalone RPCS3 does: the core says
     // where it went and has RetroArch close the content again (retro_run). The
