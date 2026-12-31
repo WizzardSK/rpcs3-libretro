@@ -40,6 +40,10 @@ static bool has_waitv()
 	static const bool s_has_waitv = []
 	{
 #ifndef ANDROID
+		// Diagnostic: the wait path Android takes (no futex_waitv), on Linux
+		if (const char* e = std::getenv("RPCS3_NO_FUTEX_WAITV"); e && *e == '1')
+			return false;
+
 		// Clear errno in order to inspect it later
 		errno = 0;
 
