@@ -331,6 +331,10 @@ extern "C" {
 #define OPTION_VAL_STEREO_AR NULL
 #define OPTION_VAL_SURROUND_5_1_AR NULL
 #define OPTION_VAL_SURROUND_7_1_AR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_AR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_AR NULL
+#define OPTION_VAL_FIRST_USE_AR NULL
+#define OPTION_VAL_ALL_AR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_AR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_AR NULL
 #define OPTION_VAL_5_AR NULL
@@ -989,6 +993,15 @@ struct retro_core_option_v2_definition option_defs_ar[] = {
         { {"stereo", OPTION_VAL_STEREO_AR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_AR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_AR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_AR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_AR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_AR}, {"all", OPTION_VAL_ALL_AR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -1430,6 +1443,10 @@ struct retro_core_options_v2 options_ar = {
 #define OPTION_VAL_STEREO_AST "Estéreu"
 #define OPTION_VAL_SURROUND_5_1_AST NULL
 #define OPTION_VAL_SURROUND_7_1_AST NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_AST NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_AST NULL
+#define OPTION_VAL_FIRST_USE_AST NULL
+#define OPTION_VAL_ALL_AST NULL
 #define RPCS3_STICK_DEADZONE_LABEL_AST NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_AST NULL
 #define OPTION_VAL_5_AST NULL
@@ -2088,6 +2105,15 @@ struct retro_core_option_v2_definition option_defs_ast[] = {
         { {"stereo", OPTION_VAL_STEREO_AST}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_AST}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_AST}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_AST, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_AST,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_AST}, {"all", OPTION_VAL_ALL_AST}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -2377,7 +2403,7 @@ struct retro_core_options_v2 options_ast = {
 #define OPTION_VAL_ASYNC_INTERPRETER_BE NULL
 #define OPTION_VAL_ASYNC_RECOMPILER_BE NULL
 #define OPTION_VAL_INTERPRETER_RPCS3_SHADER_MODE_BE NULL
-#define OPTION_VAL_SYNC_BE "Сінхронны"
+#define OPTION_VAL_SYNC_BE "Сынхронны"
 #define RPCS3_WRITE_COLOR_BUFFERS_LABEL_BE NULL
 #define RPCS3_WRITE_COLOR_BUFFERS_INFO_0_BE NULL
 #define RPCS3_STRICT_RENDERING_LABEL_BE NULL
@@ -2529,6 +2555,10 @@ struct retro_core_options_v2 options_ast = {
 #define OPTION_VAL_STEREO_BE "Стэрэа"
 #define OPTION_VAL_SURROUND_5_1_BE NULL
 #define OPTION_VAL_SURROUND_7_1_BE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_BE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_BE NULL
+#define OPTION_VAL_FIRST_USE_BE NULL
+#define OPTION_VAL_ALL_BE NULL
 #define RPCS3_STICK_DEADZONE_LABEL_BE NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_BE NULL
 #define OPTION_VAL_5_BE NULL
@@ -3187,6 +3217,15 @@ struct retro_core_option_v2_definition option_defs_be[] = {
         { {"stereo", OPTION_VAL_STEREO_BE}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_BE}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_BE}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_BE, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_BE,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_BE}, {"all", OPTION_VAL_ALL_BE}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -3628,6 +3667,10 @@ struct retro_core_options_v2 options_be = {
 #define OPTION_VAL_STEREO_BG NULL
 #define OPTION_VAL_SURROUND_5_1_BG NULL
 #define OPTION_VAL_SURROUND_7_1_BG NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_BG NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_BG NULL
+#define OPTION_VAL_FIRST_USE_BG NULL
+#define OPTION_VAL_ALL_BG NULL
 #define RPCS3_STICK_DEADZONE_LABEL_BG NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_BG NULL
 #define OPTION_VAL_5_BG NULL
@@ -4286,6 +4329,15 @@ struct retro_core_option_v2_definition option_defs_bg[] = {
         { {"stereo", OPTION_VAL_STEREO_BG}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_BG}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_BG}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_BG, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_BG,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_BG}, {"all", OPTION_VAL_ALL_BG}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -4440,7 +4492,7 @@ struct retro_core_options_v2 options_bg = {
 #define CATEGORY_GPU_LABEL_CA NULL
 #define CATEGORY_GPU_INFO_0_CA "Opcions de motor de renderització, resolució, shaders i precisió gràfica."
 #define CATEGORY_THREADS_LABEL_CA "Programació"
-#define CATEGORY_THREADS_INFO_0_CA NULL
+#define CATEGORY_THREADS_INFO_0_CA "Com es planifiquen els fils de l'emulador, i quants n'executa i utilitza per a la compilació: aspectes que potser caldria modificar en el cas d'una CPU amb pocs nuclis o d'un telèfon."
 #define CATEGORY_NETWORK_LABEL_CA "Xarxa"
 #define CATEGORY_NETWORK_INFO_0_CA "Opcions de xarxa, PSN i RPCN."
 #define CATEGORY_DEBUG_LABEL_CA "Depurador"
@@ -4471,20 +4523,20 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_SPU_ACCURATE_DMA_LABEL_CA "DMA de la SPU precís"
 #define RPCS3_SPU_ACCURATE_DMA_INFO_0_CA "Processa amb precisió les operacions DMA de l'SPU, tal com es fa a RPCS3. Corregeix alguns jocs, a costa d'una pèrdua considerable de velocitat."
 #define RPCS3_SPU_ACCURATE_RESERVATIONS_LABEL_CA "Reserves SPU precís"
-#define RPCS3_SPU_ACCURATE_RESERVATIONS_INFO_0_CA NULL
+#define RPCS3_SPU_ACCURATE_RESERVATIONS_INFO_0_CA "Processa les reserves d'SPU amb precisió, tal com passa a RPCS3 (on també està activat per defecte). Desactivar-ho pot fer que alguns jocs funcionin més ràpid, però pot provocar errors en d'altres."
 #define RPCS3_DEBUG_CONSOLE_MODE_LABEL_CA "Mode de la consola de la depuració"
-#define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CA NULL
+#define RPCS3_DEBUG_CONSOLE_MODE_INFO_0_CA "Emula una consola PS3 de depuració (amb més memòria i funcionalitats de depuració) en lloc d'una versió comercial. Només per al programari que ho requereixi; no es recomana en cas contrari."
 #define RPCS3_MFC_DELAY_COMMAND_LABEL_CA "Retardar comenades MFC estranys"
 #define RPCS3_MFC_DELAY_COMMAND_INFO_0_CA "Retarda cada segona ordre MFC (SPU DMA), tal com es fa a RPCS3. Només per als pocs jocs que ho necessiten."
-#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CA NULL
-#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CA NULL
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_LABEL_CA "Retard de reactivació per esdeveniment de la PPU"
+#define RPCS3_PPU_EVENT_WAKEUP_DELAY_INFO_0_CA "El temps, en microsegons, que un fil de la PPU espera abans de reprendre l'execució després que una SPU li enviï un esdeveniment (tal com funciona a RPCS3). Per defecte és 0; augmentar aquest valor pot fer que un joc sigui més estable, a costa d'una certa pèrdua de velocitat. Augmenteu-lo en intervals de 20 a 40 µs fins que el joc funcioni de manera estable."
 #define OPTION_VAL_0_CA "0 (Per defecte)"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_LABEL_CA "Deshabilita l'optimització de SPU GETLLAR Spin"
 #define RPCS3_DISABLE_GETLLAR_SPIN_OPT_INFO_0_CA "Desactiveu la detecció de bucles d'espera activa (busy-wait loops) de l'SPU a GETLLAR. Alguns jocs requereixen que estigui desactivada."
 #define RPCS3_EMULATE_HDD_SPEED_LABEL_CA "Emula la velocitat real de lectura del disc dur"
 #define RPCS3_EMULATE_HDD_SPEED_INFO_0_CA "Llegeix del disc dur emulat a la mateixa velocitat que el de la PS3, per a aquells jocs que fallen si la càrrega és instantània."
 #define RPCS3_EMULATE_BDVD_SPEED_LABEL_CA "Emula la velocitat real de lectura del lector Bluray"
-#define RPCS3_EMULATE_BDVD_SPEED_INFO_0_CA NULL
+#define RPCS3_EMULATE_BDVD_SPEED_INFO_0_CA "Llegeix del disc a la velocitat 2x de la unitat de la PS3 (9 MB/s); això és per als jocs que reprodueixen vídeos des del disc i que mostren imatges corrompudes quan la càrrega és instantània. La càrrega triga més temps."
 #define RPCS3_PPU_RESERVATION_PRIORITY_LABEL_CA "Prioritat de reserva de PPU"
 #define RPCS3_PPU_RESERVATION_PRIORITY_INFO_0_CA "Dóna prioritat a les reserves de PPU sobre les SPU, com a RPCS3. Pot ajudar els jocs que s'aturan."
 #define RPCS3_LLVM_PRECOMPILATION_LABEL_CA "Precompilació PPU/SPU de LLVM"
@@ -4540,13 +4592,13 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_HIGH_CA "Alt"
 #define OPTION_VAL_ULTRA_CA NULL
 #define RPCS3_DEFAULT_RESOLUTION_LABEL_CA "Resolució per defecte"
-#define RPCS3_DEFAULT_RESOLUTION_INFO_0_CA NULL
+#define RPCS3_DEFAULT_RESOLUTION_INFO_0_CA "No canvieu aquesta opció per augmentar la resolució del joc. Utilitzeu, en canvi, l'escala de resolució. Feu servir 1080p només si el joc hi és compatible. En casos excepcionals, a causa d'errors d'emulació, alguns jocs només es renderitzen a resolucions inferiors a 720p."
 #define OPTION_VAL_720P_CA "720p (per defecte)"
 #define OPTION_VAL_1080P_CA NULL
 #define OPTION_VAL_480P_CA NULL
 #define OPTION_VAL_576P_CA NULL
 #define RPCS3_RESOLUTION_SCALE_LABEL_CA "Escala de resolució"
-#define RPCS3_RESOLUTION_SCALE_INFO_0_CA NULL
+#define RPCS3_RESOLUTION_SCALE_INFO_0_CA "Resolució de renderització interna expressada com a percentatge de la resolució pròpia del joc. El 200 % d'un joc a 720p equival a 2560x1440; en el cas d'un joc a 1080p, a 3840x2160."
 #define OPTION_VAL_25_CA NULL
 #define OPTION_VAL_66_CA NULL
 #define OPTION_VAL_100_RPCS3_RESOLUTION_SCALE_CA "100% (Nadiu)"
@@ -4581,18 +4633,18 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_STRICT_RENDERING_LABEL_CA "Mode de rendertizat estricte"
 #define RPCS3_STRICT_RENDERING_INFO_0_CA "Habilita el renderitzat estricte per a una major precisió."
 #define RPCS3_STRETCH_TO_DISPLAY_LABEL_CA "Ajusta a l'àrea de visualització"
-#define RPCS3_STRETCH_TO_DISPLAY_INFO_0_CA NULL
+#define RPCS3_STRETCH_TO_DISPLAY_INFO_0_CA "Estira la imatge del joc per omplir la pantalla, comunicant a RetroArch la següent relació d'aspecte: utilitza la de la pantalla per als jocs modificats per a una relació més panoràmica (21:9, 32:9). Requereix que la relació d'aspecte de RetroArch estigui configurada en «Proporcionada pel nucli» (Core Provided)."
 #define OPTION_VAL_ENABLED_CA NULL
 #define OPTION_VAL_16_10_CA NULL
 #define OPTION_VAL_21_9_CA NULL
 #define OPTION_VAL_32_9_CA NULL
 #define OPTION_VAL_5_4_CA NULL
 #define RPCS3_MULTITHREADED_RSX_LABEL_CA "Multifil RSX"
-#define RPCS3_MULTITHREADED_RSX_INFO_0_CA NULL
+#define RPCS3_MULTITHREADED_RSX_INFO_0_CA "Trasllada part de la tasca de l'RSX a un segon fil. Desactivat per defecte, igual que a RPCS3; pot ser útil en CPU amb pocs nuclis ràpids, incloent-hi els telèfons."
 #define RPCS3_ASYNC_TEXTURE_STREAMING_LABEL_CA "Reproducció asíncrona de textures"
 #define RPCS3_ASYNC_TEXTURE_STREAMING_INFO_0_CA "Activa la reproducció asíncrona de textures."
 #define RPCS3_HOST_GPU_LABELS_LABEL_CA "Permet etiquetes de d'amfitrió de la targeta gràfica"
-#define RPCS3_HOST_GPU_LABELS_INFO_0_CA NULL
+#define RPCS3_HOST_GPU_LABELS_INFO_0_CA "Permet que el senyal de la GPU amfitriona marqui les etiquetes de l'RSX, en lloc que la CPU hagi d'esperar-les. És més ràpid en alguns jocs, però inestable en d'altres."
 #define RPCS3_DISABLE_BLIT_UPSCALING_LABEL_CA "Desactiva l'escalat Blit"
 #define RPCS3_DISABLE_BLIT_UPSCALING_INFO_0_CA "Com a RPCS3: les còpies fetes pel motor RSX blit es deixen a la resolució pròpia del joc en comptes de l'escala de resolució. Corregeix alguns efectes de jocs a escales més altes, a costa d'una imatge més borrosa on s'utilitzen."
 #define RPCS3_DISABLE_VERTEX_CACHE_LABEL_CA "Desactiva la memòria intermèdia de vèrtexs"
@@ -4600,7 +4652,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_EMULATE_DEPTH_COMPARE_LABEL_CA "Emula la comparació de profunditat especial"
 #define RPCS3_EMULATE_DEPTH_COMPARE_INFO_0_CA "Emula els modes de comparació de profunditat que té la PS3 i dels quals la GPU amfitriona no disposa. Corregeix algunes ombres, a costa de la velocitat."
 #define RPCS3_FORCE_HW_MSAA_RESOLVE_LABEL_CA "Força la solució per maquinari de MSAA"
-#define RPCS3_FORCE_HW_MSAA_RESOLVE_INFO_0_CA NULL
+#define RPCS3_FORCE_HW_MSAA_RESOLVE_INFO_0_CA "Resol les superfícies amb antialiàsing mitjançant el maquinari propi de la GPU, en lloc d'utilitzar un shader. És més ràpid, però en alguns jocs provoca artefactes."
 #define RPCS3_HANDLE_TILED_MEMORY_LABEL_CA "Administrador de mosaics de memòria del RSX"
 #define RPCS3_HANDLE_TILED_MEMORY_INFO_0_CA "Emula la memòria en mosaic de l'RSX, per a jocs que llegeixen les seves superfícies en mosaic. Comporta una pèrdua de velocitat."
 #define RPCS3_READ_DEPTH_BUFFERS_LABEL_CA "Llegir memòries intermèdies de profunditat"
@@ -4608,7 +4660,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_READ_COLOR_BUFFERS_LABEL_CA "Llegir memòries intermèdies de color"
 #define RPCS3_READ_COLOR_BUFFERS_INFO_0_CA "Llegir els buffers de color de la memòria principal."
 #define RPCS3_USE_REBAR_LABEL_CA "Fes servir la memòria Re-BAR per enviaments de la targeta gràfica"
-#define RPCS3_USE_REBAR_INFO_0_CA NULL
+#define RPCS3_USE_REBAR_INFO_0_CA "Càrregues a la GPU mitjançant la memòria «resizable BAR», sempre que el controlador Vulkan ho permeti —com és el cas de l'RPCS3 (on també ve activat per defecte)—. Desactiveu-ho si causa problemes."
 #define RPCS3_WRITE_DEPTH_BUFFERS_LABEL_CA "Escriu a les memòries intermèdies de profunditat"
 #define RPCS3_WRITE_DEPTH_BUFFERS_INFO_0_CA "Escriu els buffers de profunditat a la memòria principal."
 #define RPCS3_RSX_FIFO_ACCURACY_LABEL_CA "Precisió de FIFO del RSX"
@@ -4635,11 +4687,11 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_PREFERRED_SPU_THREADS_LABEL_CA "Nombre de fils preferits de SPU"
 #define RPCS3_PREFERRED_SPU_THREADS_INFO_0_CA "Nombre de fils SPU. Es recomana automàtic."
 #define RPCS3_SPU_LOOP_DETECTION_LABEL_CA "Activa la detecció de bucles de la SPU"
-#define RPCS3_SPU_LOOP_DETECTION_INFO_0_CA NULL
+#define RPCS3_SPU_LOOP_DETECTION_INFO_0_CA "Detecta bucles de l'SPU que només esperen i els salta. És més ràpid, però pot fer que alguns jocs deixin de funcionar correctament; està desactivat per defecte, igual que a l'RPCS3. Val la pena activar-ho per guanyar velocitat en telèfons."
 #define RPCS3_LLVM_THREADS_LABEL_CA "Fils de compilació PPU/SPU LLVM"
 #define RPCS3_LLVM_THREADS_INFO_0_CA "Quants fils compileu el codi PPU i SPU amb LLVM, com a Max LLVM Compile Threads de RPCS3. Auto utilitza tots els nuclis; menys manté un telèfon més fresc i utilitza menys memòria mentre es compila un joc, i fa que trigui més. En CPU ARM amb nuclis d'eficiència (la majoria de telèfons, alguns portàtils ARM), el valor per defecte els deixa fora."
 #define RPCS3_SHADER_COMPILER_THREADS_LABEL_CA "Fils de compilació de shaders"
-#define RPCS3_SHADER_COMPILER_THREADS_INFO_0_CA NULL
+#define RPCS3_SHADER_COMPILER_THREADS_INFO_0_CA "Quants fils s'utilitzen per compilar els shaders? L'opció «Auto» permet que RPCS3 decideixi en funció de la CPU que detecti. En les CPU ARM amb nuclis d'eficiència (la majoria de telèfons i alguns portàtils ARM), la configuració per defecte els exclou."
 #define RPCS3_PPU_THREADS_LABEL_CA "Fils de la PPU"
 #define RPCS3_PPU_THREADS_INFO_0_CA "Quants fils de PPU s'executen simultàniament, tal com passa a RPCS3? El valor predeterminat és 2, que és el que requereix gairebé tots els jocs."
 #define OPTION_VAL_2_RPCS3_PPU_THREADS_CA "2 (Per defecte)"
@@ -4672,7 +4724,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_DISABLE_HW_COLORSPACE_LABEL_CA "Desactiva l'assignació d'espais de color per part del maquinari"
 #define RPCS3_DISABLE_HW_COLORSPACE_INFO_0_CA "Reassigna els espais de color de les textures als shaders en lloc de fer-ho al maquinari de la GPU. Per a la depuració."
 #define RPCS3_DISABLE_ZCULL_QUERIES_LABEL_CA "Desactiva peticions d'oclusió de ZCull"
-#define RPCS3_DISABLE_ZCULL_QUERIES_INFO_0_CA NULL
+#define RPCS3_DISABLE_ZCULL_QUERIES_INFO_0_CA "Informa que les consultes d'oclusió han estat superades sense arribar a executar-les. És més ràpid, però fa que deixin de funcionar els jocs que en depenen (efectes de reflex a la lent, visibilitat)."
 #define RPCS3_CPU_BLIT_LABEL_CA "Força l'emulació de blits a la CPU"
 #define RPCS3_CPU_BLIT_INFO_0_CA "Força l'emulació de blit per CPU per a certs efectes."
 #define RPCS3_GPU_TEXTURE_SCALING_LABEL_CA "Força l'escalat de textures de la GPU"
@@ -4694,7 +4746,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_PPU_ACCURATE_VECTOR_NAN_LABEL_CA "NaNs vectorials precisos a la PPU"
 #define RPCS3_PPU_ACCURATE_VECTOR_NAN_INFO_0_CA "Gestió més precisa dels NaN en vectors."
 #define RPCS3_ACCURATE_PPU_128_LABEL_CA "Reserves precises de 128 bytes en PPU"
-#define RPCS3_ACCURATE_PPU_128_INFO_0_CA NULL
+#define RPCS3_ACCURATE_PPU_128_INFO_0_CA "Processa amb precisió les operacions de reserva de PPU de 128 bytes: mai, sempre o per a bucles fins a la longitud especificada. Per a la depuració."
 #define OPTION_VAL_0_RPCS3_ACCURATE_PPU_128_CA "Mai (per defecte)"
 #define OPTION_VAL_1_RPCS3_ACCURATE_PPU_128_CA "Sempre"
 #define RPCS3_FB_ALIASING_BIAS_LABEL_CA "Biaix heurístic de superposició de la memòria intermèdia de fotogrames"
@@ -4704,7 +4756,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_DATABASE_OVERRIDE_LABEL_CA "Sobreescriu la configuració de la base de dades"
 #define RPCS3_DATABASE_OVERRIDE_INFO_0_CA "Millora la compatibilitat aplicant automàticament correccions específiques del joc: els paràmetres que la base de dades de RPCS3 té per al joc (quan els aplica de forma independent l'RPCS3) tenen prioritat sobre les opcions principals, globals o per joc, per als paràmetres que anomenen; tots els altres paràmetres es mantenen tal com els definiu. Si està desactivat, no n'aplica cap. Té efecte la propera vegada que s'inicia una partida."
 #define RPCS3_PERF_OVERLAY_LABEL_CA "Superposició de rendiment"
-#define RPCS3_PERF_OVERLAY_INFO_0_CA NULL
+#define RPCS3_PERF_OVERLAY_INFO_0_CA "La superposició de rendiment pròpia de l'RPCS3, que es mostra per damunt del joc: la taxa de fotogrames del joc segons el recompte de l'RPCS3 i, amb un major nivell de detall, la durada dels fotogrames i la càrrega de la CPU i la GPU."
 #define OPTION_VAL_MINIMAL_CA "Només la taxa de fotogrames"
 #define OPTION_VAL_MEDIUM_CA "Mig"
 #define RPCS3_FRAME_PACING_LABEL_CA "Omissió de fotogrames"
@@ -4727,6 +4779,10 @@ struct retro_core_options_v2 options_bg = {
 #define OPTION_VAL_STEREO_CA "Estèreo"
 #define OPTION_VAL_SURROUND_5_1_CA NULL
 #define OPTION_VAL_SURROUND_7_1_CA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_CA "Controladors connectats"
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_CA "Quins comandaments detecta el joc. «Quan s'utilitza per primer cop»: el del jugador 1 està disponible des del principi; els altres, a partir del moment en què es prem un botó o es mou una palanca. Així doncs, el joc comptabilitza tants jugadors com comandaments hi hagi. «Tots els ports»: els set comandaments estan disponibles des de l'inici; això s'aplica als jocs que només cerquen comandaments en arrencar. Si, al menú «Controls» de RetroArch, el «Tipus de dispositiu» d'un port està configurat com a «Cap», aquest port no disposa de cap comandament."
+#define OPTION_VAL_FIRST_USE_CA "En el primer ús"
+#define OPTION_VAL_ALL_CA "Tots els ports"
 #define RPCS3_STICK_DEADZONE_LABEL_CA "Zona morta de la palanca"
 #define RPCS3_STICK_DEADZONE_INFO_0_CA "Fins a quin punt es pot inclinar una palanca abans que el joc detecti moviment. En aquest cas, el senyal de la palanca es redueix proporcionalment —en lloc de tallar-se completament— segons el paràmetre «Stick Anti-Deadzone»; així, si una palanca en repòs presenta una lleugera deriva, es manté a prop del centre. S'aplica a ambdues palanques de qualsevol comandament; el paràmetre «Analog Deadzone» propi de RetroArch s'aplica abans d'aquest."
 #define OPTION_VAL_5_CA NULL
@@ -4783,7 +4839,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_SPU_CACHE_LABEL_CA "Memòria cau de SPU"
 #define RPCS3_SPU_CACHE_INFO_0_CA "Habilita la memòria cau SPU per a càrregues posteriors més ràpides."
 #define RPCS3_ACCURATE_DFMA_LABEL_CA "DFMA precís"
-#define RPCS3_ACCURATE_DFMA_INFO_0_CA NULL
+#define RPCS3_ACCURATE_DFMA_INFO_0_CA "Operació de multiplicació-suma fusionada (FMA) de doble precisió executada de manera exacta, tal com passa a RPCS3 (on també ve activada per defecte). Té un cost baix en CPU amb suport per a FMA; desactivar-la pot ser útil en telèfons lents, però fa que alguns jocs deixin de funcionar correctament."
 #define RPCS3_SPU_VERIFICATION_LABEL_CA "Verificació SPU"
 #define RPCS3_SPU_VERIFICATION_INFO_0_CA "Nivell de verificació del codi SPU."
 #define RPCS3_DRIVER_RECOVERY_TIMEOUT_LABEL_CA "Temps d'espera de recuperació del controlador"
@@ -4798,7 +4854,7 @@ struct retro_core_options_v2 options_bg = {
 #define RPCS3_SPU_DELAY_PENALTY_INFO_0_CA "Penalització per retard en la programació (SPU)."
 #define OPTION_VAL_3_CA "3 (Per defecte)"
 #define RPCS3_VBLANK_NTSC_LABEL_CA "Corregir VBLANKs per NTSC"
-#define RPCS3_VBLANK_NTSC_INFO_0_CA NULL
+#define RPCS3_VBLANK_NTSC_INFO_0_CA "Utilitza la freqüència VBlank a la taxa NTSC (59,94 Hz en lloc de 60 Hz) en lloc del nombre rodó. Està activat per defecte, tal com passa a RPCS3."
 #define RPCS3_HLE_LWMUTEX_LABEL_CA "HLE Iwmutex"
 #define RPCS3_HLE_LWMUTEX_INFO_0_CA "Utilitza la implementació HLE per a lwmutex."
 
@@ -5385,6 +5441,15 @@ struct retro_core_option_v2_definition option_defs_ca[] = {
         { {"stereo", OPTION_VAL_STEREO_CA}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_CA}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_CA}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_CA, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_CA,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_CA}, {"all", OPTION_VAL_ALL_CA}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -5826,6 +5891,10 @@ struct retro_core_options_v2 options_ca = {
 #define OPTION_VAL_STEREO_CHS "立体声"
 #define OPTION_VAL_SURROUND_5_1_CHS "环绕声5.1"
 #define OPTION_VAL_SURROUND_7_1_CHS "7.1 环绕声"
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_CHS NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_CHS NULL
+#define OPTION_VAL_FIRST_USE_CHS NULL
+#define OPTION_VAL_ALL_CHS NULL
 #define RPCS3_STICK_DEADZONE_LABEL_CHS "摇杆抗死区"
 #define RPCS3_STICK_DEADZONE_INFO_0_CHS "摇杆倾斜到多大程度，游戏才判定为移动。在这个范围内，摇杆输出会按摇杆抗死区做缩放，而不是直接截断，轻微漂移的摇杆静置时会保持靠近中心。适用于所有手柄的两个摇杆；RetroArch 自带的模拟摇杆死区优先级高于此项。"
 #define OPTION_VAL_5_CHS NULL
@@ -6484,6 +6553,15 @@ struct retro_core_option_v2_definition option_defs_chs[] = {
         { {"stereo", OPTION_VAL_STEREO_CHS}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_CHS}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_CHS}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_CHS, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_CHS,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_CHS}, {"all", OPTION_VAL_ALL_CHS}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -6904,7 +6982,7 @@ struct retro_core_options_v2 options_chs = {
 #define RPCS3_PERF_OVERLAY_LABEL_CHT NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_CHT NULL
 #define OPTION_VAL_MINIMAL_CHT NULL
-#define OPTION_VAL_MEDIUM_CHT "中速"
+#define OPTION_VAL_MEDIUM_CHT "中畫質影片檔 (MKV格式)"
 #define RPCS3_FRAME_PACING_LABEL_CHT NULL
 #define RPCS3_FRAME_PACING_INFO_0_CHT NULL
 #define OPTION_VAL_FRONTEND_CHT "復古電玩"
@@ -6925,6 +7003,10 @@ struct retro_core_options_v2 options_chs = {
 #define OPTION_VAL_STEREO_CHT "立體聲"
 #define OPTION_VAL_SURROUND_5_1_CHT NULL
 #define OPTION_VAL_SURROUND_7_1_CHT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_CHT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_CHT NULL
+#define OPTION_VAL_FIRST_USE_CHT NULL
+#define OPTION_VAL_ALL_CHT NULL
 #define RPCS3_STICK_DEADZONE_LABEL_CHT NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_CHT NULL
 #define OPTION_VAL_5_CHT NULL
@@ -7583,6 +7665,15 @@ struct retro_core_option_v2_definition option_defs_cht[] = {
         { {"stereo", OPTION_VAL_STEREO_CHT}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_CHT}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_CHT}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_CHT, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_CHT,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_CHT}, {"all", OPTION_VAL_ALL_CHT}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -8024,6 +8115,10 @@ struct retro_core_options_v2 options_cht = {
 #define OPTION_VAL_STEREO_CS NULL
 #define OPTION_VAL_SURROUND_5_1_CS NULL
 #define OPTION_VAL_SURROUND_7_1_CS NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_CS NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_CS NULL
+#define OPTION_VAL_FIRST_USE_CS NULL
+#define OPTION_VAL_ALL_CS NULL
 #define RPCS3_STICK_DEADZONE_LABEL_CS NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_CS NULL
 #define OPTION_VAL_5_CS NULL
@@ -8682,6 +8777,15 @@ struct retro_core_option_v2_definition option_defs_cs[] = {
         { {"stereo", OPTION_VAL_STEREO_CS}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_CS}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_CS}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_CS, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_CS,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_CS}, {"all", OPTION_VAL_ALL_CS}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -9123,6 +9227,10 @@ struct retro_core_options_v2 options_cs = {
 #define OPTION_VAL_STEREO_CY NULL
 #define OPTION_VAL_SURROUND_5_1_CY NULL
 #define OPTION_VAL_SURROUND_7_1_CY NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_CY NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_CY NULL
+#define OPTION_VAL_FIRST_USE_CY NULL
+#define OPTION_VAL_ALL_CY NULL
 #define RPCS3_STICK_DEADZONE_LABEL_CY NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_CY NULL
 #define OPTION_VAL_5_CY NULL
@@ -9781,6 +9889,15 @@ struct retro_core_option_v2_definition option_defs_cy[] = {
         { {"stereo", OPTION_VAL_STEREO_CY}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_CY}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_CY}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_CY, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_CY,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_CY}, {"all", OPTION_VAL_ALL_CY}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -10222,6 +10339,10 @@ struct retro_core_options_v2 options_cy = {
 #define OPTION_VAL_STEREO_DA NULL
 #define OPTION_VAL_SURROUND_5_1_DA NULL
 #define OPTION_VAL_SURROUND_7_1_DA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_DA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_DA NULL
+#define OPTION_VAL_FIRST_USE_DA NULL
+#define OPTION_VAL_ALL_DA NULL
 #define RPCS3_STICK_DEADZONE_LABEL_DA NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_DA NULL
 #define OPTION_VAL_5_DA NULL
@@ -10880,6 +11001,15 @@ struct retro_core_option_v2_definition option_defs_da[] = {
         { {"stereo", OPTION_VAL_STEREO_DA}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_DA}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_DA}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_DA, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_DA,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_DA}, {"all", OPTION_VAL_ALL_DA}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -11321,6 +11451,10 @@ struct retro_core_options_v2 options_da = {
 #define OPTION_VAL_STEREO_DE NULL
 #define OPTION_VAL_SURROUND_5_1_DE NULL
 #define OPTION_VAL_SURROUND_7_1_DE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_DE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_DE NULL
+#define OPTION_VAL_FIRST_USE_DE NULL
+#define OPTION_VAL_ALL_DE NULL
 #define RPCS3_STICK_DEADZONE_LABEL_DE "Stick-Deadzone"
 #define RPCS3_STICK_DEADZONE_INFO_0_DE "Wie weit ein Stick geneigt werden kann, bevor das Spiel eine Bewegung erkennt. Innerhalb dieser Zone wird die Stick-Ausgabe auf die Stick-Anti-Deadzone herunterskaliert, statt vollständig unterdrückt zu werden. Dadurch bleibt ein Stick, der in Ruhestellung leicht driftet, nahe der Mitte. Gilt für beide Sticks aller Gamepads; die RetroArch-eigene Analog-Deadzone wird zuvor angewendet."
 #define OPTION_VAL_5_DE "5 %"
@@ -11979,6 +12113,15 @@ struct retro_core_option_v2_definition option_defs_de[] = {
         { {"stereo", OPTION_VAL_STEREO_DE}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_DE}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_DE}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_DE, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_DE,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_DE}, {"all", OPTION_VAL_ALL_DE}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -12420,6 +12563,10 @@ struct retro_core_options_v2 options_de = {
 #define OPTION_VAL_STEREO_EL NULL
 #define OPTION_VAL_SURROUND_5_1_EL NULL
 #define OPTION_VAL_SURROUND_7_1_EL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_EL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_EL NULL
+#define OPTION_VAL_FIRST_USE_EL NULL
+#define OPTION_VAL_ALL_EL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_EL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_EL NULL
 #define OPTION_VAL_5_EL NULL
@@ -13078,6 +13225,15 @@ struct retro_core_option_v2_definition option_defs_el[] = {
         { {"stereo", OPTION_VAL_STEREO_EL}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_EL}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_EL}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_EL, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_EL,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_EL}, {"all", OPTION_VAL_ALL_EL}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -13519,6 +13675,10 @@ struct retro_core_options_v2 options_el = {
 #define OPTION_VAL_STEREO_EN NULL
 #define OPTION_VAL_SURROUND_5_1_EN NULL
 #define OPTION_VAL_SURROUND_7_1_EN NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_EN NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_EN NULL
+#define OPTION_VAL_FIRST_USE_EN NULL
+#define OPTION_VAL_ALL_EN NULL
 #define RPCS3_STICK_DEADZONE_LABEL_EN NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_EN NULL
 #define OPTION_VAL_5_EN NULL
@@ -14177,6 +14337,15 @@ struct retro_core_option_v2_definition option_defs_en[] = {
         { {"stereo", OPTION_VAL_STEREO_EN}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_EN}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_EN}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_EN, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_EN,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_EN}, {"all", OPTION_VAL_ALL_EN}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -14597,7 +14766,7 @@ struct retro_core_options_v2 options_en = {
 #define RPCS3_PERF_OVERLAY_LABEL_EO NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_EO NULL
 #define OPTION_VAL_MINIMAL_EO NULL
-#define OPTION_VAL_MEDIUM_EO "Mezrapida"
+#define OPTION_VAL_MEDIUM_EO "Mezalta"
 #define RPCS3_FRAME_PACING_LABEL_EO NULL
 #define RPCS3_FRAME_PACING_INFO_0_EO NULL
 #define OPTION_VAL_FRONTEND_EO NULL
@@ -14618,6 +14787,10 @@ struct retro_core_options_v2 options_en = {
 #define OPTION_VAL_STEREO_EO "Dukanala"
 #define OPTION_VAL_SURROUND_5_1_EO NULL
 #define OPTION_VAL_SURROUND_7_1_EO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_EO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_EO NULL
+#define OPTION_VAL_FIRST_USE_EO NULL
+#define OPTION_VAL_ALL_EO NULL
 #define RPCS3_STICK_DEADZONE_LABEL_EO NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_EO NULL
 #define OPTION_VAL_5_EO NULL
@@ -15276,6 +15449,15 @@ struct retro_core_option_v2_definition option_defs_eo[] = {
         { {"stereo", OPTION_VAL_STEREO_EO}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_EO}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_EO}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_EO, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_EO,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_EO}, {"all", OPTION_VAL_ALL_EO}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -15717,6 +15899,10 @@ struct retro_core_options_v2 options_eo = {
 #define OPTION_VAL_STEREO_ES "Estéreo"
 #define OPTION_VAL_SURROUND_5_1_ES "5.1 Surround"
 #define OPTION_VAL_SURROUND_7_1_ES "7.1 Surround"
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_ES NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_ES NULL
+#define OPTION_VAL_FIRST_USE_ES NULL
+#define OPTION_VAL_ALL_ES NULL
 #define RPCS3_STICK_DEADZONE_LABEL_ES "Zona muerta de sticks"
 #define RPCS3_STICK_DEADZONE_INFO_0_ES "Indica la distancia que puede recorrer un stick antes de que el juego reconozca su movimiento. Una vez dentro, la señal del stick se escalará hacia la antizona muerta del stick en vez de omitirla, de esta forma, si un stick tiene algo de \"drifting\" (se mueve solo) y no lo mueves, se mantendrá en el centro. Esta opción se aplica a ambos sticks de todos los mandos, la zona muerta analógica de RetroArch se aplicará antes de que esta opción."
 #define OPTION_VAL_5_ES "5 %"
@@ -16375,6 +16561,15 @@ struct retro_core_option_v2_definition option_defs_es[] = {
         { {"stereo", OPTION_VAL_STEREO_ES}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_ES}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_ES}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_ES, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_ES,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_ES}, {"all", OPTION_VAL_ALL_ES}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -16816,6 +17011,10 @@ struct retro_core_options_v2 options_es = {
 #define OPTION_VAL_STEREO_FA NULL
 #define OPTION_VAL_SURROUND_5_1_FA NULL
 #define OPTION_VAL_SURROUND_7_1_FA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_FA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_FA NULL
+#define OPTION_VAL_FIRST_USE_FA NULL
+#define OPTION_VAL_ALL_FA NULL
 #define RPCS3_STICK_DEADZONE_LABEL_FA NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_FA NULL
 #define OPTION_VAL_5_FA NULL
@@ -17474,6 +17673,15 @@ struct retro_core_option_v2_definition option_defs_fa[] = {
         { {"stereo", OPTION_VAL_STEREO_FA}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_FA}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_FA}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_FA, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_FA,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_FA}, {"all", OPTION_VAL_ALL_FA}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -17894,7 +18102,7 @@ struct retro_core_options_v2 options_fa = {
 #define RPCS3_PERF_OVERLAY_LABEL_FI NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_FI NULL
 #define OPTION_VAL_MINIMAL_FI NULL
-#define OPTION_VAL_MEDIUM_FI NULL
+#define OPTION_VAL_MEDIUM_FI "Keskitaso"
 #define RPCS3_FRAME_PACING_LABEL_FI NULL
 #define RPCS3_FRAME_PACING_INFO_0_FI NULL
 #define OPTION_VAL_FRONTEND_FI NULL
@@ -17915,6 +18123,10 @@ struct retro_core_options_v2 options_fa = {
 #define OPTION_VAL_STEREO_FI NULL
 #define OPTION_VAL_SURROUND_5_1_FI NULL
 #define OPTION_VAL_SURROUND_7_1_FI NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_FI NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_FI NULL
+#define OPTION_VAL_FIRST_USE_FI NULL
+#define OPTION_VAL_ALL_FI NULL
 #define RPCS3_STICK_DEADZONE_LABEL_FI NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_FI NULL
 #define OPTION_VAL_5_FI NULL
@@ -18573,6 +18785,15 @@ struct retro_core_option_v2_definition option_defs_fi[] = {
         { {"stereo", OPTION_VAL_STEREO_FI}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_FI}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_FI}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_FI, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_FI,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_FI}, {"all", OPTION_VAL_ALL_FI}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -19014,6 +19235,10 @@ struct retro_core_options_v2 options_fi = {
 #define OPTION_VAL_STEREO_FR "Stéréo"
 #define OPTION_VAL_SURROUND_5_1_FR NULL
 #define OPTION_VAL_SURROUND_7_1_FR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_FR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_FR NULL
+#define OPTION_VAL_FIRST_USE_FR NULL
+#define OPTION_VAL_ALL_FR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_FR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_FR NULL
 #define OPTION_VAL_5_FR NULL
@@ -19672,6 +19897,15 @@ struct retro_core_option_v2_definition option_defs_fr[] = {
         { {"stereo", OPTION_VAL_STEREO_FR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_FR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_FR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_FR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_FR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_FR}, {"all", OPTION_VAL_ALL_FR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -20113,6 +20347,10 @@ struct retro_core_options_v2 options_fr = {
 #define OPTION_VAL_STEREO_GA "Steiréó"
 #define OPTION_VAL_SURROUND_5_1_GA "Fuaim thimpeallach 5.1"
 #define OPTION_VAL_SURROUND_7_1_GA "Fuaim Thimpeallach 7.1"
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_GA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_GA NULL
+#define OPTION_VAL_FIRST_USE_GA NULL
+#define OPTION_VAL_ALL_GA NULL
 #define RPCS3_STICK_DEADZONE_LABEL_GA "Crios Marbh an Luamháin"
 #define RPCS3_STICK_DEADZONE_INFO_0_GA "An méid is féidir slat a chlaonadh sula mbraithfidh an cluiche go bhfuil sí ag gluaiseacht. Laistigh den teorainn seo, déantar aschur na slaite a laghdú de réir an 'Stick Anti-Deadzone' seachas é a ghearradh amach go hiomlán; mar sin, má bhíonn slat ina suí ach go mbíonn sí ag luascadh beagán, fanfaidh sí gar don lár. Baineann sé seo leis an dá shlat ar gach rialtóir; tagann an 'Analog Deadzone' atá ionsuite i RetroArch roimh an socrú seo."
 #define OPTION_VAL_5_GA NULL
@@ -20771,6 +21009,15 @@ struct retro_core_option_v2_definition option_defs_ga[] = {
         { {"stereo", OPTION_VAL_STEREO_GA}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_GA}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_GA}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_GA, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_GA,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_GA}, {"all", OPTION_VAL_ALL_GA}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -21212,6 +21459,10 @@ struct retro_core_options_v2 options_ga = {
 #define OPTION_VAL_STEREO_GL "Estéreo"
 #define OPTION_VAL_SURROUND_5_1_GL NULL
 #define OPTION_VAL_SURROUND_7_1_GL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_GL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_GL NULL
+#define OPTION_VAL_FIRST_USE_GL NULL
+#define OPTION_VAL_ALL_GL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_GL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_GL NULL
 #define OPTION_VAL_5_GL "5 %"
@@ -21870,6 +22121,15 @@ struct retro_core_option_v2_definition option_defs_gl[] = {
         { {"stereo", OPTION_VAL_STEREO_GL}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_GL}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_GL}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_GL, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_GL,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_GL}, {"all", OPTION_VAL_ALL_GL}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -22290,7 +22550,7 @@ struct retro_core_options_v2 options_gl = {
 #define RPCS3_PERF_OVERLAY_LABEL_HE NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_HE NULL
 #define OPTION_VAL_MINIMAL_HE NULL
-#define OPTION_VAL_MEDIUM_HE NULL
+#define OPTION_VAL_MEDIUM_HE "בינונית"
 #define RPCS3_FRAME_PACING_LABEL_HE NULL
 #define RPCS3_FRAME_PACING_INFO_0_HE NULL
 #define OPTION_VAL_FRONTEND_HE NULL
@@ -22311,6 +22571,10 @@ struct retro_core_options_v2 options_gl = {
 #define OPTION_VAL_STEREO_HE NULL
 #define OPTION_VAL_SURROUND_5_1_HE NULL
 #define OPTION_VAL_SURROUND_7_1_HE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_HE NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_HE NULL
+#define OPTION_VAL_FIRST_USE_HE NULL
+#define OPTION_VAL_ALL_HE NULL
 #define RPCS3_STICK_DEADZONE_LABEL_HE NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_HE NULL
 #define OPTION_VAL_5_HE NULL
@@ -22969,6 +23233,15 @@ struct retro_core_option_v2_definition option_defs_he[] = {
         { {"stereo", OPTION_VAL_STEREO_HE}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_HE}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_HE}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_HE, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_HE,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_HE}, {"all", OPTION_VAL_ALL_HE}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -23410,6 +23683,10 @@ struct retro_core_options_v2 options_he = {
 #define OPTION_VAL_STEREO_HR NULL
 #define OPTION_VAL_SURROUND_5_1_HR NULL
 #define OPTION_VAL_SURROUND_7_1_HR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_HR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_HR NULL
+#define OPTION_VAL_FIRST_USE_HR NULL
+#define OPTION_VAL_ALL_HR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_HR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_HR NULL
 #define OPTION_VAL_5_HR NULL
@@ -24068,6 +24345,15 @@ struct retro_core_option_v2_definition option_defs_hr[] = {
         { {"stereo", OPTION_VAL_STEREO_HR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_HR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_HR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_HR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_HR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_HR}, {"all", OPTION_VAL_ALL_HR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -24509,6 +24795,10 @@ struct retro_core_options_v2 options_hr = {
 #define OPTION_VAL_STEREO_HU "Sztereó"
 #define OPTION_VAL_SURROUND_5_1_HU NULL
 #define OPTION_VAL_SURROUND_7_1_HU NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_HU NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_HU NULL
+#define OPTION_VAL_FIRST_USE_HU NULL
+#define OPTION_VAL_ALL_HU NULL
 #define RPCS3_STICK_DEADZONE_LABEL_HU NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_HU NULL
 #define OPTION_VAL_5_HU NULL
@@ -25167,6 +25457,15 @@ struct retro_core_option_v2_definition option_defs_hu[] = {
         { {"stereo", OPTION_VAL_STEREO_HU}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_HU}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_HU}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_HU, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_HU,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_HU}, {"all", OPTION_VAL_ALL_HU}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -25608,6 +25907,10 @@ struct retro_core_options_v2 options_hu = {
 #define OPTION_VAL_STEREO_ID NULL
 #define OPTION_VAL_SURROUND_5_1_ID NULL
 #define OPTION_VAL_SURROUND_7_1_ID NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_ID NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_ID NULL
+#define OPTION_VAL_FIRST_USE_ID NULL
+#define OPTION_VAL_ALL_ID NULL
 #define RPCS3_STICK_DEADZONE_LABEL_ID NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_ID NULL
 #define OPTION_VAL_5_ID NULL
@@ -26266,6 +26569,15 @@ struct retro_core_option_v2_definition option_defs_id[] = {
         { {"stereo", OPTION_VAL_STEREO_ID}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_ID}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_ID}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_ID, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_ID,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_ID}, {"all", OPTION_VAL_ALL_ID}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -26707,6 +27019,10 @@ struct retro_core_options_v2 options_id = {
 #define OPTION_VAL_STEREO_IT NULL
 #define OPTION_VAL_SURROUND_5_1_IT NULL
 #define OPTION_VAL_SURROUND_7_1_IT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_IT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_IT NULL
+#define OPTION_VAL_FIRST_USE_IT NULL
+#define OPTION_VAL_ALL_IT NULL
 #define RPCS3_STICK_DEADZONE_LABEL_IT NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_IT NULL
 #define OPTION_VAL_5_IT NULL
@@ -27365,6 +27681,15 @@ struct retro_core_option_v2_definition option_defs_it[] = {
         { {"stereo", OPTION_VAL_STEREO_IT}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_IT}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_IT}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_IT, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_IT,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_IT}, {"all", OPTION_VAL_ALL_IT}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -27806,6 +28131,10 @@ struct retro_core_options_v2 options_it = {
 #define OPTION_VAL_STEREO_JA "ステレオ"
 #define OPTION_VAL_SURROUND_5_1_JA NULL
 #define OPTION_VAL_SURROUND_7_1_JA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_JA NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_JA NULL
+#define OPTION_VAL_FIRST_USE_JA NULL
+#define OPTION_VAL_ALL_JA NULL
 #define RPCS3_STICK_DEADZONE_LABEL_JA NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_JA NULL
 #define OPTION_VAL_5_JA NULL
@@ -28464,6 +28793,15 @@ struct retro_core_option_v2_definition option_defs_ja[] = {
         { {"stereo", OPTION_VAL_STEREO_JA}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_JA}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_JA}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_JA, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_JA,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_JA}, {"all", OPTION_VAL_ALL_JA}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -28905,6 +29243,10 @@ struct retro_core_options_v2 options_ja = {
 #define OPTION_VAL_STEREO_KO "스테레오"
 #define OPTION_VAL_SURROUND_5_1_KO "서라운드 5.1"
 #define OPTION_VAL_SURROUND_7_1_KO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_KO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_KO NULL
+#define OPTION_VAL_FIRST_USE_KO NULL
+#define OPTION_VAL_ALL_KO NULL
 #define RPCS3_STICK_DEADZONE_LABEL_KO NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_KO NULL
 #define OPTION_VAL_5_KO NULL
@@ -29563,6 +29905,15 @@ struct retro_core_option_v2_definition option_defs_ko[] = {
         { {"stereo", OPTION_VAL_STEREO_KO}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_KO}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_KO}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_KO, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_KO,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_KO}, {"all", OPTION_VAL_ALL_KO}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -30004,6 +30355,10 @@ struct retro_core_options_v2 options_ko = {
 #define OPTION_VAL_STEREO_NL NULL
 #define OPTION_VAL_SURROUND_5_1_NL NULL
 #define OPTION_VAL_SURROUND_7_1_NL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_NL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_NL NULL
+#define OPTION_VAL_FIRST_USE_NL NULL
+#define OPTION_VAL_ALL_NL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_NL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_NL NULL
 #define OPTION_VAL_5_NL NULL
@@ -30662,6 +31017,15 @@ struct retro_core_option_v2_definition option_defs_nl[] = {
         { {"stereo", OPTION_VAL_STEREO_NL}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_NL}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_NL}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_NL, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_NL,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_NL}, {"all", OPTION_VAL_ALL_NL}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -31082,7 +31446,7 @@ struct retro_core_options_v2 options_nl = {
 #define RPCS3_PERF_OVERLAY_LABEL_NO NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_NO NULL
 #define OPTION_VAL_MINIMAL_NO NULL
-#define OPTION_VAL_MEDIUM_NO NULL
+#define OPTION_VAL_MEDIUM_NO "Middels"
 #define RPCS3_FRAME_PACING_LABEL_NO NULL
 #define RPCS3_FRAME_PACING_INFO_0_NO NULL
 #define OPTION_VAL_FRONTEND_NO NULL
@@ -31103,6 +31467,10 @@ struct retro_core_options_v2 options_nl = {
 #define OPTION_VAL_STEREO_NO NULL
 #define OPTION_VAL_SURROUND_5_1_NO NULL
 #define OPTION_VAL_SURROUND_7_1_NO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_NO NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_NO NULL
+#define OPTION_VAL_FIRST_USE_NO NULL
+#define OPTION_VAL_ALL_NO NULL
 #define RPCS3_STICK_DEADZONE_LABEL_NO NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_NO NULL
 #define OPTION_VAL_5_NO NULL
@@ -31761,6 +32129,15 @@ struct retro_core_option_v2_definition option_defs_no[] = {
         { {"stereo", OPTION_VAL_STEREO_NO}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_NO}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_NO}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_NO, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_NO,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_NO}, {"all", OPTION_VAL_ALL_NO}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -32202,6 +32579,10 @@ struct retro_core_options_v2 options_no = {
 #define OPTION_VAL_STEREO_OR NULL
 #define OPTION_VAL_SURROUND_5_1_OR NULL
 #define OPTION_VAL_SURROUND_7_1_OR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_OR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_OR NULL
+#define OPTION_VAL_FIRST_USE_OR NULL
+#define OPTION_VAL_ALL_OR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_OR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_OR NULL
 #define OPTION_VAL_5_OR NULL
@@ -32860,6 +33241,15 @@ struct retro_core_option_v2_definition option_defs_or[] = {
         { {"stereo", OPTION_VAL_STEREO_OR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_OR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_OR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_OR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_OR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_OR}, {"all", OPTION_VAL_ALL_OR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -33301,6 +33691,10 @@ struct retro_core_options_v2 options_or = {
 #define OPTION_VAL_STEREO_PL NULL
 #define OPTION_VAL_SURROUND_5_1_PL NULL
 #define OPTION_VAL_SURROUND_7_1_PL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_PL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_PL NULL
+#define OPTION_VAL_FIRST_USE_PL NULL
+#define OPTION_VAL_ALL_PL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_PL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_PL NULL
 #define OPTION_VAL_5_PL NULL
@@ -33959,6 +34353,15 @@ struct retro_core_option_v2_definition option_defs_pl[] = {
         { {"stereo", OPTION_VAL_STEREO_PL}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_PL}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_PL}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_PL, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_PL,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_PL}, {"all", OPTION_VAL_ALL_PL}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -34400,6 +34803,10 @@ struct retro_core_options_v2 options_pl = {
 #define OPTION_VAL_STEREO_PT_BR "Estéreo"
 #define OPTION_VAL_SURROUND_5_1_PT_BR NULL
 #define OPTION_VAL_SURROUND_7_1_PT_BR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_PT_BR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_PT_BR NULL
+#define OPTION_VAL_FIRST_USE_PT_BR NULL
+#define OPTION_VAL_ALL_PT_BR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_PT_BR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_PT_BR NULL
 #define OPTION_VAL_5_PT_BR NULL
@@ -35058,6 +35465,15 @@ struct retro_core_option_v2_definition option_defs_pt_br[] = {
         { {"stereo", OPTION_VAL_STEREO_PT_BR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_PT_BR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_PT_BR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_PT_BR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_PT_BR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_PT_BR}, {"all", OPTION_VAL_ALL_PT_BR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -35499,6 +35915,10 @@ struct retro_core_options_v2 options_pt_br = {
 #define OPTION_VAL_STEREO_PT_PT NULL
 #define OPTION_VAL_SURROUND_5_1_PT_PT NULL
 #define OPTION_VAL_SURROUND_7_1_PT_PT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_PT_PT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_PT_PT NULL
+#define OPTION_VAL_FIRST_USE_PT_PT NULL
+#define OPTION_VAL_ALL_PT_PT NULL
 #define RPCS3_STICK_DEADZONE_LABEL_PT_PT NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_PT_PT NULL
 #define OPTION_VAL_5_PT_PT NULL
@@ -36157,6 +36577,15 @@ struct retro_core_option_v2_definition option_defs_pt_pt[] = {
         { {"stereo", OPTION_VAL_STEREO_PT_PT}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_PT_PT}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_PT_PT}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_PT_PT, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_PT_PT,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_PT_PT}, {"all", OPTION_VAL_ALL_PT_PT}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -36577,7 +37006,7 @@ struct retro_core_options_v2 options_pt_pt = {
 #define RPCS3_PERF_OVERLAY_LABEL_RU NULL
 #define RPCS3_PERF_OVERLAY_INFO_0_RU NULL
 #define OPTION_VAL_MINIMAL_RU NULL
-#define OPTION_VAL_MEDIUM_RU "Средняя"
+#define OPTION_VAL_MEDIUM_RU "Среднее"
 #define RPCS3_FRAME_PACING_LABEL_RU NULL
 #define RPCS3_FRAME_PACING_INFO_0_RU NULL
 #define OPTION_VAL_FRONTEND_RU NULL
@@ -36598,6 +37027,10 @@ struct retro_core_options_v2 options_pt_pt = {
 #define OPTION_VAL_STEREO_RU "Стерео"
 #define OPTION_VAL_SURROUND_5_1_RU NULL
 #define OPTION_VAL_SURROUND_7_1_RU NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_RU NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_RU NULL
+#define OPTION_VAL_FIRST_USE_RU NULL
+#define OPTION_VAL_ALL_RU NULL
 #define RPCS3_STICK_DEADZONE_LABEL_RU NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_RU NULL
 #define OPTION_VAL_5_RU NULL
@@ -37256,6 +37689,15 @@ struct retro_core_option_v2_definition option_defs_ru[] = {
         { {"stereo", OPTION_VAL_STEREO_RU}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_RU}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_RU}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_RU, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_RU,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_RU}, {"all", OPTION_VAL_ALL_RU}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -37697,6 +38139,10 @@ struct retro_core_options_v2 options_ru = {
 #define OPTION_VAL_STEREO_SK NULL
 #define OPTION_VAL_SURROUND_5_1_SK NULL
 #define OPTION_VAL_SURROUND_7_1_SK NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_SK NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_SK NULL
+#define OPTION_VAL_FIRST_USE_SK NULL
+#define OPTION_VAL_ALL_SK NULL
 #define RPCS3_STICK_DEADZONE_LABEL_SK "Mŕtva zóna páčky"
 #define RPCS3_STICK_DEADZONE_INFO_0_SK "Ako ďaleko sa dá páčka nakloniť, kým hra zaznamená pohyb. Vnútri sa výstup páčky namiesto odrezania zmenší na Anti-mŕtvu zónu páčky, takže páčka v pokoji, ktorá trochu driftuje, ostane blízko stredu. Platí pre obe páčky každého ovládača; vlastná Analógová mŕtva zóna RetroArchu sa uplatní pred ňou."
 #define OPTION_VAL_5_SK NULL
@@ -38355,6 +38801,15 @@ struct retro_core_option_v2_definition option_defs_sk[] = {
         { {"stereo", OPTION_VAL_STEREO_SK}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_SK}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_SK}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_SK, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_SK,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_SK}, {"all", OPTION_VAL_ALL_SK}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -38796,6 +39251,10 @@ struct retro_core_options_v2 options_sk = {
 #define OPTION_VAL_STEREO_SR NULL
 #define OPTION_VAL_SURROUND_5_1_SR NULL
 #define OPTION_VAL_SURROUND_7_1_SR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_SR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_SR NULL
+#define OPTION_VAL_FIRST_USE_SR NULL
+#define OPTION_VAL_ALL_SR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_SR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_SR NULL
 #define OPTION_VAL_5_SR NULL
@@ -39454,6 +39913,15 @@ struct retro_core_option_v2_definition option_defs_sr[] = {
         { {"stereo", OPTION_VAL_STEREO_SR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_SR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_SR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_SR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_SR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_SR}, {"all", OPTION_VAL_ALL_SR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -39895,6 +40363,10 @@ struct retro_core_options_v2 options_sr = {
 #define OPTION_VAL_STEREO_SV NULL
 #define OPTION_VAL_SURROUND_5_1_SV NULL
 #define OPTION_VAL_SURROUND_7_1_SV NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_SV "Anslutna handkontroller"
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_SV "Vilka handkontroller spelet ser. Vid första användning ser spelaren 1 sin handkontroll från start och övriga spelare sina från första knapptryckningen eller styrspaksrörelsen. Spelet räknar då lika många spelare som det finns handkontroller. Alla portar visar alla sju från start, för spel som bara söker efter handkontroller när de startar. En port vars enhetstyp är Ingen i RetroArchs kontrollmeny saknar handkontroll i båda fallen."
+#define OPTION_VAL_FIRST_USE_SV "Vid första användning"
+#define OPTION_VAL_ALL_SV "Alla portar"
 #define RPCS3_STICK_DEADZONE_LABEL_SV "Spakens dödzon"
 #define RPCS3_STICK_DEADZONE_INFO_0_SV "Så långt en spak måste lutas innan spelet uppfattar rörelse. Inom den skalas spakens utsignal ned till spakens antidödzon i stället för att klippas bort, så att en vilande spak med liten avdrift hålls nära mitten. Gäller båda spakarna på alla handkontroller; RetroArchs egen analoga dödzon tillämpas före den."
 #define OPTION_VAL_5_SV "5 %"
@@ -40553,6 +41025,15 @@ struct retro_core_option_v2_definition option_defs_sv[] = {
         { {"stereo", OPTION_VAL_STEREO_SV}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_SV}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_SV}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_SV, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_SV,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_SV}, {"all", OPTION_VAL_ALL_SV}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -40994,6 +41475,10 @@ struct retro_core_options_v2 options_sv = {
 #define OPTION_VAL_STEREO_TH "สเตอริโอ"
 #define OPTION_VAL_SURROUND_5_1_TH NULL
 #define OPTION_VAL_SURROUND_7_1_TH NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_TH NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_TH NULL
+#define OPTION_VAL_FIRST_USE_TH NULL
+#define OPTION_VAL_ALL_TH NULL
 #define RPCS3_STICK_DEADZONE_LABEL_TH NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_TH NULL
 #define OPTION_VAL_5_TH NULL
@@ -41652,6 +42137,15 @@ struct retro_core_option_v2_definition option_defs_th[] = {
         { {"stereo", OPTION_VAL_STEREO_TH}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_TH}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_TH}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_TH, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_TH,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_TH}, {"all", OPTION_VAL_ALL_TH}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -42093,6 +42587,10 @@ struct retro_core_options_v2 options_th = {
 #define OPTION_VAL_STEREO_TR NULL
 #define OPTION_VAL_SURROUND_5_1_TR NULL
 #define OPTION_VAL_SURROUND_7_1_TR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_TR NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_TR NULL
+#define OPTION_VAL_FIRST_USE_TR NULL
+#define OPTION_VAL_ALL_TR NULL
 #define RPCS3_STICK_DEADZONE_LABEL_TR NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_TR NULL
 #define OPTION_VAL_5_TR NULL
@@ -42751,6 +43249,15 @@ struct retro_core_option_v2_definition option_defs_tr[] = {
         { {"stereo", OPTION_VAL_STEREO_TR}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_TR}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_TR}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_TR, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_TR,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_TR}, {"all", OPTION_VAL_ALL_TR}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -43192,6 +43699,10 @@ struct retro_core_options_v2 options_tr = {
 #define OPTION_VAL_STEREO_TT "Стерео"
 #define OPTION_VAL_SURROUND_5_1_TT NULL
 #define OPTION_VAL_SURROUND_7_1_TT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_TT NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_TT NULL
+#define OPTION_VAL_FIRST_USE_TT NULL
+#define OPTION_VAL_ALL_TT NULL
 #define RPCS3_STICK_DEADZONE_LABEL_TT NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_TT NULL
 #define OPTION_VAL_5_TT NULL
@@ -43850,6 +44361,15 @@ struct retro_core_option_v2_definition option_defs_tt[] = {
         { {"stereo", OPTION_VAL_STEREO_TT}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_TT}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_TT}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_TT, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_TT,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_TT}, {"all", OPTION_VAL_ALL_TT}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -44291,6 +44811,10 @@ struct retro_core_options_v2 options_tt = {
 #define OPTION_VAL_STEREO_UK "Cтерео"
 #define OPTION_VAL_SURROUND_5_1_UK NULL
 #define OPTION_VAL_SURROUND_7_1_UK NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_UK NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_UK NULL
+#define OPTION_VAL_FIRST_USE_UK NULL
+#define OPTION_VAL_ALL_UK NULL
 #define RPCS3_STICK_DEADZONE_LABEL_UK NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_UK NULL
 #define OPTION_VAL_5_UK NULL
@@ -44949,6 +45473,15 @@ struct retro_core_option_v2_definition option_defs_uk[] = {
         { {"stereo", OPTION_VAL_STEREO_UK}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_UK}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_UK}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_UK, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_UK,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_UK}, {"all", OPTION_VAL_ALL_UK}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -45390,6 +45923,10 @@ struct retro_core_options_v2 options_uk = {
 #define OPTION_VAL_STEREO_VAL NULL
 #define OPTION_VAL_SURROUND_5_1_VAL NULL
 #define OPTION_VAL_SURROUND_7_1_VAL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_VAL NULL
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_VAL NULL
+#define OPTION_VAL_FIRST_USE_VAL NULL
+#define OPTION_VAL_ALL_VAL NULL
 #define RPCS3_STICK_DEADZONE_LABEL_VAL NULL
 #define RPCS3_STICK_DEADZONE_INFO_0_VAL NULL
 #define OPTION_VAL_5_VAL NULL
@@ -46048,6 +46585,15 @@ struct retro_core_option_v2_definition option_defs_val[] = {
         { {"stereo", OPTION_VAL_STEREO_VAL}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_VAL}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_VAL}, {NULL, NULL} },
         "stereo"
     },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_VAL, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_VAL,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_VAL}, {"all", OPTION_VAL_ALL_VAL}, {NULL, NULL} },
+        "first_use"
+    },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
     {
@@ -46489,6 +47035,10 @@ struct retro_core_options_v2 options_val = {
 #define OPTION_VAL_STEREO_VN NULL
 #define OPTION_VAL_SURROUND_5_1_VN "Âm thanh vòm 5.1"
 #define OPTION_VAL_SURROUND_7_1_VN "Âm thanh vòm 7.1"
+#define RPCS3_CONNECTED_CONTROLLERS_LABEL_VN "Các tay cầm đã kết nối"
+#define RPCS3_CONNECTED_CONTROLLERS_INFO_0_VN "Các tay cầm mà trò chơi nhận diện. Khi sử dụng lần đầu: tay cầm của người chơi 1 được nhận diện ngay từ đầu, các tay cầm còn lại chỉ được nhận diện từ lần nhấn nút hoặc di chuyển cần điều khiển đầu tiên trở đi, để trò chơi xác định số người chơi theo số tay cầm được sử dụng. Tất cả cổng: cả bảy cổng đều được nhận diện ngay từ đầu, dành cho những trò chơi chỉ tìm kiếm tay cầm khi khởi động. Cổng có Loại thiết bị được đặt thành Không trong mục Điều khiển của RetroArch sẽ không có tay cầm trong cả hai trường hợp."
+#define OPTION_VAL_FIRST_USE_VN "Khi sử dụng lần đầu"
+#define OPTION_VAL_ALL_VN "Tất cả cổng"
 #define RPCS3_STICK_DEADZONE_LABEL_VN "Vùng chết cần điều khiển"
 #define RPCS3_STICK_DEADZONE_INFO_0_VN "Độ nghiêng tối thiểu của cần điều khiển trước khi trò chơi nhận biết chuyển động. Trong phạm vi này, tín hiệu đầu ra của cần điều khiển được giảm xuống mức Vùng chống chết cần điều khiển thay vì bị cắt bỏ hoàn toàn, nhờ đó cần điều khiển hơi bị lệch khi ở trạng thái nghỉ vẫn giữ tín hiệu gần vị trí trung tâm. Áp dụng cho cả hai cần điều khiển của mọi tay cầm; Vùng chết cần analog của RetroArch được áp dụng trước thiết lập này."
 #define OPTION_VAL_5_VN NULL
@@ -47146,6 +47696,15 @@ struct retro_core_option_v2_definition option_defs_vn[] = {
         NULL, "core",
         { {"stereo", OPTION_VAL_STEREO_VN}, {"surround_5_1", OPTION_VAL_SURROUND_5_1_VN}, {"surround_7_1", OPTION_VAL_SURROUND_7_1_VN}, {NULL, NULL} },
         "stereo"
+    },
+    /* Default as standalone RPCS3, where player 1 has a controller and the
+     * others none until they are given one */
+    {
+        "rpcs3_connected_controllers", RPCS3_CONNECTED_CONTROLLERS_LABEL_VN, NULL,
+        RPCS3_CONNECTED_CONTROLLERS_INFO_0_VN,
+        NULL, "core",
+        { {"first_use", OPTION_VAL_FIRST_USE_VN}, {"all", OPTION_VAL_ALL_VN}, {NULL, NULL} },
+        "first_use"
     },
     /* Defaults as standalone RPCS3's SDL and XInput pad handlers: a deadzone
      * of 8000 of 32767 (about 25%) and an anti-deadzone of 13% */
